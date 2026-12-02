@@ -1,10 +1,10 @@
 # Expanded 4B experiments
 
-The experiment compares the pinned Qwen3-VL-4B base with two LoRA profiles across seeds 42, 43, and 44. The Chinese profile repeats 98 unique rows to match the bilingual profile's 770 rows per epoch. Both profiles use 291 optimizer updates and the same 193 validation rows. Checkpoint selection uses validation loss at steps 97, 194, and 291.
+Compare the pinned Qwen3-VL-4B base with two LoRA profiles trained with seeds 42, 43, and 44. The Chinese profile repeats its 98 distinct rows until it matches the bilingual profile's 770 rows per epoch. Both profiles use 291 optimizer updates and the same 193 validation rows. Select the checkpoint with the lowest validation loss at steps 97, 194, and 291.
 
 ## Stage the workspace
 
-Start with a fresh experiment directory (`ROOT`) containing the extracted `MemeVLM` folder renamed to `project`. Put the data-preparation environment on `PATH` and restore the images using the [three restoration commands](../README.md#export-training-data). Place the three SemEval archives and `memeqa-test.json` under `ROOT/sources` following the [pinned downloads](../eval/memeqa/README.md#prepare-the-inputs). The following commands start in `ROOT` and use the supplied pilot records:
+Create a fresh experiment directory (`ROOT`) with the `MemeVLM` checkout or extracted project inside it, renamed to `project`. Put the data-preparation environment on `PATH` and [restore the images](../README.md#export-training-data). Download the three pinned SemEval archives and `memeqa-test.json` into `ROOT/sources` as described in the [MemeQA preparation guide](../eval/memeqa/README.md#prepare-the-inputs). Run the following commands from `ROOT` to stage the pilot records and build the inputs.
 
 ```sh
 ROOT="$PWD"
@@ -31,11 +31,16 @@ python "$exp/matched_controls.py" --project "$REPO" prepare \
   --output "$exp/inputs/chinese-control"
 ```
 
-The native manifest contains 1,027 questions on 166 images, including 816 primary questions on 134 images. The original Qwen base and seed-42 mixed ledgers, selection receipt and freeze are bundled. Independently refitting seed 42 uses `training/gpu/launch.py train` in the [base training guide](../README.md), writing a new run in a separate directory.
+The MemeQA manifest covers 1,027 questions on 166 images. The primary subset contains 816 questions on 134 images. The release includes the original base and seed-42 bilingual prediction ledgers, the checkpoint selection receipt, and the evaluation freeze. To train the bilingual seed-42 adapter yourself, run `training/gpu/launch.py train` from the [base training guide](../README.md) with a separate output directory.
 
 ## Train and evaluate
 
-Use the [4B CUDA environment](../README.md#prepare-a-gpu-host) and its pinned Qwen snapshot at `ROOT/model`. For the five remaining arms, run each `(PROFILE, SEED)` on one allocated GPU: `bilingual` for 43/44 and `chinese` for 42/43/44. For bilingual set `ARM=bilingual` and `DATASET="$ROOT/inputs/sft-bilingual"`; for Chinese set `ARM=chinese-replay` and `DATASET="$exp/inputs/chinese-control"`.
+Use the [4B CUDA environment](../README.md#prepare-a-gpu-host) and place the pinned Qwen snapshot at `ROOT/model`. Train each of the five remaining `(PROFILE, SEED)` combinations on one allocated GPU.
+
+| Profile | Seeds | Training arm | Dataset |
+|---|---|---|---|
+| `bilingual` | 43, 44 | `ARM=bilingual` | `DATASET="$ROOT/inputs/sft-bilingual"` |
+| `chinese` | 42, 43, 44 | `ARM=chinese-replay` | `DATASET="$exp/inputs/chinese-control"` |
 
 ```sh
 run="$exp/train-runs/$PROFILE-$SEED"
@@ -43,14 +48,14 @@ python "$exp/matched_controls.py" --project "$REPO" train \
   --arm "$ARM" --seed "$SEED" --dataset "$DATASET" --model "$ROOT/model" --output "$run"
 ```
 
-For each new adapter, use the [paired English evaluator](../eval/README.md) to freeze and run the adapter arm. Write freeze.json and runs/ under final-expansion/synthetic-runs/PROFILE-SEED. The aggregate verifies the original base and bilingual seed-42 ledgers before reusing them.
+For each new adapter, use the [paired English evaluator](../eval/README.md) to freeze its inputs and run the adapter. Write freeze.json and runs/ under final-expansion/synthetic-runs/PROFILE-SEED. The aggregator checks the archived base and bilingual seed-42 ledgers before it reuses their predictions.
 
-Use the expanded runner for each newly trained arm. Then run the aggregator with all seven arms present.
+Run the MemeQA evaluator once per new adapter. Once all seven arms have finished, run the aggregation command once.
 
 ~~~sh
 python -B "$exp/run_native.py" --root "$ROOT" --arm "$PROFILE-$SEED"
 python -B "$exp/aggregate.py" --root "$ROOT"
 ~~~
 
-The final aggregation runs once after all arms complete. It reports all eligible native questions and the primary subset outside the original pilot images. The main reported effects can also be checked directly with `python result-replay/replay.py` from the extracted code, using the published per-question rows.
+The aggregate reports accuracy on all eligible MemeQA questions and on the primary subset, which excludes the original pilot images. To check the paper's main effects from the published per-question rows, run `python result-replay/replay.py` from the project root.
 

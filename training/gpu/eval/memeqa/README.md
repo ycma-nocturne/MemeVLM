@@ -1,10 +1,10 @@
 # MemeQA transfer evaluation
 
-The probe samples 32 unique images from the authors' MemeQA **None− test split** with seed 6000. It keeps one native four-option question per image, preserves question and option wording, and balances gold positions across A–D. Both 4B arms receive the image and question. The runner builds a one-key JSON prompt and scores the exact choice.
+This pilot compares the base 4B model with its adapter on 32 distinct images from the authors' MemeQA **None− test split**. With seed 6000 it selects one four-option question per image, keeps the source wording of each question and option, and balances the correct choices across A to D. Both models receive the same image and question. The runner requests one choice in a single-key JSON object and scores it by exact match.
 
 ## Prepare the inputs
 
-From the repository root, use Python 3.12 and Pillow 13.0.0 in a CPU environment. First [restore the project images](../../README.md#export-training-data) in the extracted project so the overlap check uses all 956 images. The SemEval archives supply the source images for research use.
+Start at the repository root with Python 3.12 and Pillow 13.0.0 on CPU. First [restore the 956 project images](../../README.md#export-training-data) used to check for overlap. The SemEval archives provide the source images for research use.
 
 ~~~sh
 repo="$PWD"
@@ -34,11 +34,11 @@ SHA256
 "$work/prepare-env/bin/python" "$repo/training/gpu/eval/memeqa/prepare.py" "${PROJECT:-$repo}"
 ~~~
 
-The script writes the sample to `frozen/`. By default the overlap check uses the restored checkout. Set `PROJECT` only if your restored project is in a different directory. The manifest records exactly 956 checked project images. Keep generated images and answer keys in the working directory.
+The script writes the sample to `frozen/` and records how many project images it checked. With the restored checkout, the count is 956. If those images are in a different checkout, point `PROJECT` to that directory. Keep the generated images and answer keys in the working directory.
 
 ## Run the comparison
 
-Use the [pinned 4B CUDA environment](../../README.md). Set `REPO` to the checkout, `INPUT` to the prepared `frozen/` directory, `MODEL` to the pinned local model snapshot, and `ADAPTER_RUN` to the selected adapter run. Set `PRIOR_FREEZE` to the [synthetic English evaluation](../README.md) freeze. Choose a new `OUTPUT` directory whose parent exists.
+Use the [pinned 4B CUDA environment](../../README.md). Set `REPO` to the checkout and `INPUT` to the prepared `frozen/` directory. Use the pinned local model snapshot for `MODEL` and the selected adapter run for `ADAPTER_RUN`. Point `PRIOR_FREEZE` to the freeze file from the [paired English evaluation](../README.md). Choose a new `OUTPUT` directory under an existing parent.
 
 ~~~sh
 python -B "$REPO/training/gpu/eval/memeqa/run_memeqa.py" \
@@ -46,12 +46,12 @@ python -B "$REPO/training/gpu/eval/memeqa/run_memeqa.py" \
   --model "$MODEL" --adapter-run "$ADAPTER_RUN" --prior-freeze "$PRIOR_FREEZE"
 ~~~
 
-The runner verifies the model and adapter against the prior freeze. Use the response ledgers and associated scoring files from the team handoff to replay the recorded 13/32 and 17/32 results.
+The runner verifies the base model and adapter against the earlier freeze. In the recorded pilot, the base answered 13 of 32 questions correctly and the adapter answered 17. To recompute those counts from the original responses, use the MemeQA response ledgers and scoring files from the team handoff. To score a run you generated, assemble its files as described below.
 
 ~~~sh
 python -B "$REPO/training/gpu/eval/memeqa/score_saved.py" "$EVIDENCE"
 ~~~
 
-`EVIDENCE` is the MemeQA evidence directory in the team handoff. To replay a new run, copy `gold.jsonl` and `manifest.json` from `INPUT` into `OUTPUT`, name the copied manifest `selection-manifest.json`, and copy the exact `run_memeqa.py` into `OUTPUT`. Then use `OUTPUT` as `EVIDENCE`.
+`EVIDENCE` is the MemeQA evidence directory from the handoff or the scoring directory for your own run. For your own run, copy `gold.jsonl` and `manifest.json` from `INPUT` into `OUTPUT`. Name the copied manifest `selection-manifest.json` and place the exact `run_memeqa.py` used for inference in `OUTPUT`. Use `OUTPUT` as `EVIDENCE` for the command above.
 
 [MemeQA paper](https://aclanthology.org/2025.acl-long.927/) · [Author repository](https://github.com/npnkhoi/memeqa) · [SemEval research terms](https://github.com/di-dimitrov/SEMEVAL-2021-task6-corpus#licensing)

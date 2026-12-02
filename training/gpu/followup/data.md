@@ -1,6 +1,6 @@
 # Data preparation
 
-The comparison uses the original 770-row bilingual export as its control. The real-meme arm replaces eight complete English synthetic families in each of the eight mechanisms with 256 native MemeQA questions on 256 images. Both arms retain all 98 original Chinese examples and share the exact 193-row training validation set.
+The control uses the original 770-row bilingual training set. The real-meme recipe replaces eight English families from each of the eight mechanisms with 256 MemeQA questions on 256 images. Both recipes keep all 98 Chinese training examples and use the same 193 validation records.
 
 | Input | Rows | Images | Groups |
 | --- | ---: | ---: | ---: |
@@ -9,36 +9,16 @@ The comparison uses the original 770-row bilingual export as its control. The re
 | Common training validation | 193 | 153 | 49 |
 | Native checkpoint development | 96 | 96 | 96 |
 
-The retained official questions have one verified answer and four distinct nonempty options. Sampling uses one question per image and favors underrepresented question types. Option positions are balanced at 64 per letter for real training and 24 per letter for native development. The source wording and correct option text are preserved.
+Each selected question has one verified answer and four distinct, nonempty options. We sampled one question per image, giving preference to less common question types, and kept the original question and answer text. The correct option occurs 64 times at each letter in native training and 24 times at each letter in native development.
 
-The filter protects all 190 official MemeQA test images, all 190 official development images during training selection, and 105 image paths used in the original MemeBench study. The prepared receipt records exact decoded RGB and perceptual hash checks, including selected crops and mirrors. The filter removed two candidate training images. Semantic template matches and major edits can evade these comparisons.
+During training selection, we screened candidates against 190 official test images, 190 official development images and the 105 image paths in the original MemeBench study. Two candidate training images failed the overlap check. The selection record includes exact decoded RGB comparisons and perceptual hashes for whole images, selected crops and mirrors. Memes with major edits or a shared template can still pass this check.
 
 ## Rebuild
 
-Use Python 3.12 with Pillow 13.0.0 and NumPy 2.5.4. Run from this directory. Supply the original image archives named `semeval-training.zip`, `semeval-dev.zip` and `semeval-test.zip`. Use the pinned MemeQA test annotation only to identify protected images.
+Follow [Prepare inputs](README.md#prepare-inputs) to rebuild the training exports, the native checkpoint-development set and the held-out confirmation cohort. The commands use Python 3.12, Pillow 13.0.0 and NumPy 2.5.4. Set `--project` to the restored checkout and supply the three pinned SemEval archives, `semeval-training.zip`, `semeval-dev.zip` and `semeval-test.zip`. The training and development annotations supply questions. The test annotation identifies images to protect from overlap.
 
-```sh
-python -B prepare_data.py \
-  --project ../.. \
-  --archives /path/to/semeval-archives \
-  --memeqa-test /path/to/memeqa-test.json \
-  --output /path/to/new-prepared
-```
+The builder checks source hashes before writing and validates the LlamaFactory exports afterward. `prepared/selection-receipt.json` lists the sampled and rejected records and the source revisions. `prepared/native-dev/` holds the inference inputs, a separate answer key and image hashes. Confirmation reads the first stage's prepared output. Each new receipt records its preparation script's hash, and the confirmation receipt also identifies the selection receipt it used.
 
-For the held-out confirmation set, run from the same directory:
-
-```sh
-python -B confirmation/prepare_holdout.py \
-  --project ../.. \
-  --archives /path/to/semeval-archives \
-  --memeqa-test /path/to/memeqa-test.json \
-  --output /path/to/new-confirmation
-```
-
-The commands default to the MemeVLM project root when `--project` is omitted. Rebuilt receipts record the hashes of the current preparation scripts and the selection receipt used for confirmation.
-
-The builder validates source hashes before writing and checks the LlamaFactory exports after writing. `prepared/selection-receipt.json` records the samples, rejections and source revisions. `prepared/native-dev/` contains the native inference inputs, separate answer key and image hashes.
-
-MemeQA annotations are at revision `e48b332a02f7b25e08459dd7dcf69f19b430c621` in the MIT-licensed annotation repository. SemEval images are at revision `796b32fa76b7a5814a48d1870d163058e81e4ce1`. The SemEval source states general research use. Keep the prepared images in private research storage and obtain the original archives from their source.
+The MIT-licensed MemeQA annotations use revision `e48b332a02f7b25e08459dd7dcf69f19b430c621`. The SemEval images use revision `796b32fa76b7a5814a48d1870d163058e81e4ce1`. Obtain the original archives from SemEval and keep prepared images in private research storage under its general research terms.
 
 [MemeQA paper](https://aclanthology.org/2025.acl-long.927/) · [Pinned annotations](https://github.com/npnkhoi/memeqa/tree/e48b332a02f7b25e08459dd7dcf69f19b430c621/data/none_minus) · [SemEval data and terms](https://github.com/di-dimitrov/SEMEVAL-2021-task6-corpus#licensing)

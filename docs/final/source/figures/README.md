@@ -1,6 +1,6 @@
-# Rebuild the research figures
+# Rebuild the archived figures
 
-From this directory, run `sh build.sh` with pdfLaTeX, PGF/TikZ, Latin Modern, and Poppler to render the architecture and matched-training diagrams. Run the plot scripts with Python 3 and Matplotlib.
+Run `sh build.sh` from this directory to render the architecture, matched-training and evaluation diagrams. The script uses pdfLaTeX, PGF/TikZ, Latin Modern and Poppler. The plots below use Python 3 and Matplotlib.
 
 ```sh
 python3 plot_training_diagnostics.py
@@ -16,6 +16,8 @@ done
 rmdir "$replay"
 ```
 
-The training plot uses trailing ten-step means for 1,746 training losses, plus means and sample standard deviations at the three validation checkpoints. The MemeQA plot compares corrected and regressed answers across the 816-question primary cohort. The reference-coverage plots use family-paired differences and intervals.
-
-[Training curves](../../evidence/training-loss/curves.csv) · [MemeQA transitions](memeqa-transitions.json) · [MemeBench aggregates](../../evidence/reference-study/)
+| Plot | What it shows |
+| --- | --- |
+| [Training curves](../../evidence/training-loss/curves.csv) | The training panel smooths 1,746 loss values with a trailing ten-step mean. The validation panel shows the mean and sample standard deviation across seeds at each of three checkpoints. |
+| [MemeQA transitions](memeqa-transitions.json) | Across 816 questions, counts where the mixed-corpus adapter answers correctly and the same-seed replay adapter misses, and where the reverse happens. |
+| [MemeBench reference coverage](../../evidence/reference-study/) | Differences in reference coverage and their intervals, paired within meme families. |

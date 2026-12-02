@@ -1,6 +1,6 @@
 # MemeQA follow-up
 
-The training comparison uses 770 records per epoch. The real-meme recipe replaces 64 complete authored families with 256 four-option questions on distinct images from the official MemeQA None− training split. Both recipes keep the same 98 Chinese examples and 193 training-validation records. The 96-question development set selects checkpoints and the peak learning rate.
+Does replacing authored examples with MemeQA questions improve test accuracy at the same training budget? Both recipes use 770 records per epoch, including the same 98 Chinese examples, and share 193 training-validation records. The real-meme recipe replaces 64 complete authored families with 256 four-option questions, each on a different image from the official MemeQA None− training split. We use a separate 96-question development set to choose checkpoints and the peak learning rate.
 
 [Run the paired image controls](visual/README.md) · [Reproduce the three headline comparisons](../../../result-replay/README.md)
 
@@ -12,17 +12,17 @@ The training comparison uses 770 records per epoch. The real-meme recipe replace
 | Effective batch 4 vs 8 at rank 8 | Confirmation, 433 questions on 77 images | 80.68% vs 78.29% | +2.39 pp [0.61, 4.26] |
 | Rank 16 vs 8 at effective batch 4 | Same confirmation cohort | 82.06% vs 80.68% | +1.39 pp [−0.23, 3.15] |
 
-The confirmation images come from previously unused images in the official MemeQA development split. We screened them against training, checkpoint-development and prior test images. Intervals are 95% paired image-bootstrap intervals from 10,000 draws, conditional on the three fitted seeds. The data comparison measures the complete training recipe, including the change in image source and supervision format.
+We drew the confirmation cohort from previously unused images in the official MemeQA development split and checked for overlap with training, checkpoint development and earlier test images. Each 95% interval uses 10,000 paired bootstrap draws over images and conditions on the three fitted seeds. The first row measures the combined effect of changing the image source and the supervision format.
 
-At fixed `1e-4`, mean development accuracy was 56.25% for the original recipe and 77.43% for the real-meme recipe. The latter scored 71.18% at `5e-5`. On the original test cohort, the four one-factor ablations gave +3.72 pp for batch 4, −2.49 pp for rank 4, +2.33 pp for rank 16 and −3.02 pp for scale 1, each relative to batch 8, rank 8, scale 2. Their aggregate includes Bonferroni-adjusted intervals.
+At `1e-4`, mean development accuracy rose from 56.25% with the original recipe to 77.43% with the real-meme recipe. The real-meme recipe scored 71.18% at `5e-5`. On the original test cohort, we changed one setting at a time from batch 8, rank 8 and scale 2. Batch 4 gained 3.72 pp, rank 4 lost 2.49 pp, rank 16 gained 2.33 pp and scale 1 lost 3.02 pp. The ablation results include Bonferroni-adjusted intervals.
 
-We use the real-meme recipe with peak LR `1e-4`, effective batch 4, and LoRA rank 8, alpha 16. Batch 4 improved all three seeds on the confirmation cohort. The rank-16 combination doubled the adapter size to 33,030,144 parameters and its paired interval included zero.
+We kept the real-meme recipe with peak LR `1e-4`, effective batch size 4, LoRA rank 8 and alpha 16. Batch 4 improved confirmation accuracy at all three seeds. Raising the rank to 16 doubled the adapter to 33,030,144 parameters, and the paired interval for the accuracy gain included zero.
 
 [Development scores](results/development.json) · [Paired data comparison](results/data-test.json) · [One-factor ablations](results/ablation.json) · [Configuration confirmation](results/confirmation.json)
 
 ## Prepare inputs
 
-Use the Python 3.12 data-preparation environment with Pillow 13.0.0 and NumPy 2.5.4. Complete [Stage the workspace](../expansion/README.md#stage-the-workspace) through creation of `final-expansion/native`. That procedure populates `$ROOT/project`, `$ROOT/evaluation/freeze.json` and `$ROOT/final-expansion/protocol.json` from the submitted files. Set up a writable copy of these follow-up scripts (including the ablations and confirmation subdirectories), and fetch the two additional official annotation splits:
+Use Python 3.12, Pillow 13.0.0 and NumPy 2.5.4 for data preparation. Follow [Stage the workspace](../expansion/README.md#stage-the-workspace) until you have created `final-expansion/native`. This step populates `$ROOT/project`, `$ROOT/evaluation/freeze.json` and `$ROOT/final-expansion/protocol.json`. The commands below copy the training, ablation and confirmation scripts to a writable directory and download the official training and development annotations.
 
 ```sh
 WORK="$ROOT/followup"
@@ -41,7 +41,7 @@ for split in train dev; do
 done
 ```
 
-The preparation scripts verify both sources and preserve the original question and option wording.
+Build the matched training sets, then prepare the confirmation cohort. The scripts verify both annotation sources and keep the original wording of each question and option.
 
 ```sh
 python -B "$WORK/prepare_data.py" --project "$ROOT/project" \
@@ -57,14 +57,14 @@ Keep the generated images, answer keys and per-question response ledgers in your
 
 ## Train and evaluate
 
-Use `$ROOT/model` for the pinned Qwen3-VL-4B-Instruct snapshot and `$ROOT/.venv-cuda` for the [CUDA environment](../README.md). The Slurm `bootstrap.sbatch` script can provision both inside `$ROOT`. Create the log directories before launch. Set the account and partition for your cluster.
+The Slurm script `bootstrap.sbatch` can provision both dependencies under `$ROOT`. It places the pinned Qwen3-VL-4B-Instruct snapshot at `$ROOT/model` and the [CUDA environment](../README.md) at `$ROOT/.venv-cuda`. Set the account and partition for your cluster. Create the log directories before submitting the bootstrap job.
 
 ```sh
 mkdir -p "$WORK/logs" "$WORK/ablations/logs" "$WORK/confirmation/logs"
 sbatch --output="$WORK/logs/bootstrap-%j.log" "$WORK/bootstrap.sbatch" "$ROOT" "$WORK"
 ```
 
-Run each of the following jobs after the preceding stage succeeds. These resource flags provide three single-GPU lanes on a node. Adjust the resource request to the cluster.
+Wait for each job to finish successfully before submitting the next. Each example requests three tasks on one node with one GPU per task. Adjust the resource request for your cluster.
 
 ```sh
 sbatch --nodes=1 --ntasks=3 --cpus-per-task=4 --mem=120G --gres=gpu:3 --time=01:30:00 \
@@ -75,18 +75,20 @@ sbatch --nodes=1 --ntasks=3 --cpus-per-task=4 --mem=120G --gres=gpu:3 --time=01:
   --output="$WORK/logs/confirmation-%j.log" "$WORK/confirmation/run.sbatch" "$ROOT" "$WORK" select-current
 ```
 
-All stages pair seeds 42, 43 and 44 and execute one epoch. Batch 8 checkpoints are steps 25, 50, 75 and 97 under the 291-step schedule. Batch 4 checkpoints are steps 50, 100, 150 and 193 under the 579-step schedule. The smaller batch uses more updates at 770 presentations. Select by development accuracy and break ties toward earlier checkpoints. For the learning rate, ties retain `1e-4`. The confirmation stage reuses the selected rank-8 checkpoints. The confirmation command uses `select-current` to select from the newly produced development ledgers and receipts. Use `select` when replaying the original selection against the archived receipts. The primary training job writes its compact per-item bundle to `$WORK/results/compact-results.json.gz`.
+Each training run uses one epoch of 770 examples. The two arms share seeds 42, 43 and 44. With effective batch 8, evaluate steps 25, 50, 75 and 97 of the 291-step schedule. Batch 4 fits more updates into the same epoch. Evaluate steps 50, 100, 150 and 193 of its 579-step schedule.
+
+Select the checkpoint with the highest development accuracy and take the earlier step on a tie. A learning-rate tie retains `1e-4`. For confirmation, `select-current` reads the new development predictions and selection records. Use `select` with the archived records to replay the original selection. Confirmation reuses the selected rank-8 checkpoints. The primary training job writes its per-question predictions to `$WORK/results/compact-results.json.gz`.
 
 ## Score saved predictions
 
-After a fresh GPU run, score its native test predictions and labels:
+After a GPU run, score the new test predictions against the native test labels.
 
 ```sh
 python -B "$WORK/score.py" --runs "$WORK/test-runs" --frozen "$ROOT/final-expansion" \
   --selection "$WORK/selection.json" --output "$WORK/recomputed-data.json"
 ```
 
-To replay the published ablation and confirmation results on CPU, complete **Prepare inputs**, then use the submitted compact bundles below. To analyze a fresh GPU run instead, set `bundles="$WORK"`. Each output directory must be new.
+For a CPU replay of the published ablations and confirmation experiment, finish the input preparation above and use the archived predictions below. To score your own GPU run, set `bundles="$WORK"`. Give each command a new output directory.
 
 ```sh
 bundles="$src"

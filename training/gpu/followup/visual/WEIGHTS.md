@@ -1,6 +1,6 @@
 # Checkpoints for the visual-input comparison
 
-The historical comparison uses the baseline and native-data adapters for seeds 42, 43 and 44. Both arms used effective batch size 8, rank 8 and peak learning rate `1e-4`. The batch-4, rank-8 adapter is the separate demonstration model. All seven run on `Qwen/Qwen3-VL-4B-Instruct`, revision `ebb281ec70b05090aa6165b016eac8ec08e71b17`.
+The image controls compare two adapters at each of three seeds (42, 43 and 44). Both the baseline and native-data recipes used effective batch size 8, rank 8 and peak learning rate `1e-4`. The batch-4, rank-8 checkpoint in the last row is for the separate demo. All seven checkpoints use `Qwen/Qwen3-VL-4B-Instruct` at revision `ebb281ec70b05090aa6165b016eac8ec08e71b17`.
 
 | Arm | Seed | Selected step | SHA-256 of adapter_model.safetensors |
 | --- | ---: | ---: | --- |
@@ -14,15 +14,17 @@ The historical comparison uses the baseline and native-data adapters for seeds 4
 
 ## Recover on the original SuperPOD account
 
-The November 25 Slurm jobs for the matched comparison, ablations and confirmation were 812860, 812892 and 812942. On the cluster, retrieve the submitted command and the directory in which it ran.
+Use Slurm accounting to find the working directory and submission command for the November 25 jobs. Job 812860 ran the matched comparison, 812892 ran the ablations and 812942 ran confirmation.
 
 ```sh
 sacct -X -j 812860,812892,812942 -n -P -o JobID,State,WorkDir%200,SubmitLine%400
 ```
 
-The first two arguments passed to the original `packed.sbatch` are the experiment root and follow-up directory. The frozen base is at `<experiment-root>/model`. Relative to the follow-up directory, the six adapters are at `runs/<arm>-<seed>/trainer/checkpoint-<step>/`; the demo is at `ablations/runs/batch4-42/trainer/checkpoint-193/`. If accounting records have expired, inspect the course project storage area indicated by `base_model_name_or_path` in the pilot's archived adapter config and locate `runs/baseline-42/trainer/checkpoint-75`. The pilot config identifies the older experiment; the November 25 directory needs confirmation from disk.
+The first two arguments to `packed.sbatch` identify the experiment root and follow-up directory. Look for the frozen base under `<experiment-root>/model`. From the follow-up directory, the six matched checkpoints are at `runs/<arm>-<seed>/trainer/checkpoint-<step>/`, and the demo is at `ablations/runs/batch4-42/trainer/checkpoint-193/`.
 
-To check a candidate tree, set `RUN_DIR` to that follow-up directory and `RECEIPTS` to the directory containing the archived `results/` and `ablations/` evidence. The command checks both required files and reports all missing or mismatched checkpoints in one pass. It uses Python 3.11 or newer.
+If the Slurm records have expired, the pilot adapter's archived `base_model_name_or_path` identifies the older experiment's storage area. Search that area for `runs/baseline-42/trainer/checkpoint-75` and verify the November 25 files on disk.
+
+Set `RUN_DIR` to the follow-up directory and `RECEIPTS` to the directory that contains the archived `results/` and `ablations/`. The script checks the weights and configuration for every checkpoint, lists all missing files and mismatches, and requires Python 3.11 or newer.
 
 ```sh
 python3 - "$RUN_DIR" "$RECEIPTS" <<'PY'
@@ -58,10 +60,12 @@ PY
 
 ## If a historical adapter is unavailable
 
-Use a separate run directory for the reproduction. Rebuild the original two 770-row training exports and the 96 native development questions according to [data preparation](../data.md). On an allocated CUDA node follow the archived `train.sbatch` tasks 0–5 for `baseline` and `real`; they use seeds 42–44, run one 97-step epoch on the original 291-step schedule, and generate development answers at steps 25/50/75/97. Run `select.py --stage data --work "$RUN_DIR"` on those outputs. The resulting `data-dev-comparison.json` supplies the fresh checkpoint steps and adapter/config hashes. Evaluate all image conditions, including correct images, for the newly fitted models. Preserve these scores as a distinct reproduction alongside the historical comparison.
+Start in a fresh run directory. Follow [data preparation](../data.md) to rebuild the two 770-row training exports and the 96 native development questions. On a CUDA node, run the archived `train.sbatch` tasks 0 to 5 for `baseline` and `real`. Each arm trains at seeds 42, 43 and 44 for one 97-step epoch on the original 291-step schedule and generates development answers at steps 25, 50, 75 and 97.
 
-For the demonstration recipe, `ablations/lane.sh` task 0 trains and evaluates `batch4-42` in phase `dev`. Select its best of 50/100/150/193 by the same 96-question accuracy rule, with earlier checkpoints winning ties. Record the selected step, weight and config hashes with the new inference outputs.
+Run `select.py --stage data --work "$RUN_DIR"` on those outputs. Use the selected steps and weight and configuration hashes in `data-dev-comparison.json` for every image condition. Regenerate the correct-image answers with these same adapters and keep the new scores alongside the historical comparison as a separate reproduction.
+
+For the demo, task 0 of `ablations/lane.sh` trains and evaluates `batch4-42` in phase `dev`. Compare steps 50, 100, 150 and 193 on the same 96 development questions. Select the highest accuracy, take the earlier step on a tie, and record the selected step and both file hashes with the new outputs.
 
 ## Recovery status, November 30
 
-The project, its local consolidation copy and project-related temporary archives contained the early English pilot adapter with digest `f47f9eabe1c9c04a62e90c9f5de5a8b6fa8fd712251cbc10838a805b7c84e88d`. None supplied the seven selected adapter files above. The local Hugging Face cache had no copy of the pinned 4B base. This Mac had no mounted SuperPOD project filesystem or CUDA allocation. The read-only SSH probe for `superpod.ust.hk` stopped at DNS resolution, before authentication. Verification of the original cluster files and a live model run remain pending.
+The November 30 search of the local project, consolidation copy and temporary project archives recovered the early English pilot adapter, SHA-256 `f47f9eabe1c9c04a62e90c9f5de5a8b6fa8fd712251cbc10838a805b7c84e88d`. The seven selected adapters were absent, as was the pinned 4B base in the local Hugging Face cache. The machine performing the check had no mounted SuperPOD filesystem or CUDA allocation. DNS resolution for `superpod.ust.hk` failed before SSH authentication, so the original cluster checkpoints and live inference remained unverified at that date.

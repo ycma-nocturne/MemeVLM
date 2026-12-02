@@ -1,9 +1,9 @@
 # Build the proposal
 
-Run with TeX Live or MacTeX from this directory.
+To rebuild the original course proposal, run this command from this directory with TeX Live or MacTeX.
 
 ```sh
 latexmk -pdf -interaction=nonstopmode -halt-on-error -outdir=build proposal.tex
 ```
 
-The compiled PDF is `build/proposal.pdf`.
+The output is `build/proposal.pdf`. You can also read the [archived PDF](../../Proposal.pdf).
