@@ -4,8 +4,12 @@ umask 077
 root=$(realpath -e "${1:?provide the experiment directory}")
 work=$(realpath -e "${2:?provide the follow-up directory}")
 [[ "$work" = "$root"/* ]] || exit 2
+# Optional third argument: select-current binds independently regenerated development ledgers.
+selection_mode=${3:-select}
+case "$selection_mode" in select|select-current) ;; *) echo "Expected select or select-current" >&2; exit 2 ;; esac
 study="$work/confirmation"
 cd "$study"
+mkdir -p logs
 id=${SLURM_JOB_ID:?run within a Slurm allocation}
 export PYTHONNOUSERSITE=1 PYTHONDONTWRITEBYTECODE=1 SLURM_EXPORT_ENV=ALL
 unset SLURM_GPUS SLURM_GPUS_PER_NODE SLURM_GPUS_PER_SOCKET SLURM_GPUS_PER_TASK
@@ -27,7 +31,7 @@ run_wave() {
 
 printf 'Starting combined configuration training, job %s\n' "$id"
 run_wave dev combined
-"$python" -B "$study/confirm_eval.py" select --root "$root" --work "$work"
+"$python" -B "$study/confirm_eval.py" "$selection_mode" --root "$root" --work "$work"
 for arm in real batch4 combined; do
     printf 'Starting independent holdout evaluation for %s\n' "$arm"
     run_wave test "$arm"

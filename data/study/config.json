@@ -1,0 +1,123 @@
+{
+  "protocol_id": "reference_reuse_v1",
+  "metadata": {
+    "revision": "d421198c5fd8108b17d336a5d1e8a7c229bd2b1f",
+    "sha256": "9abb2951ea6f2e681207e4b2917514f69e4c5b45426ef9fbc5326bbdfa837010"
+  },
+  "model_ids": [
+    "Qwen/Qwen3-VL-4B-Instruct",
+    "Qwen/Qwen3-VL-8B-Instruct"
+  ],
+  "judge_model": "OpenGVLab/InternVL3-9B",
+  "design": {
+    "families": 60,
+    "dev": 20,
+    "test": 40,
+    "paired_families": 15,
+    "paired_dev": 5,
+    "paired_test": 10,
+    "planned_calls": 830,
+    "attempt_cap": 913
+  },
+  "token_caps": {
+    "tested": 512,
+    "judge": 768
+  },
+  "budget": {
+    "planned_h100_card_hours": 32,
+    "max_h100_card_hours": 48,
+    "profile_hours_included": 4,
+    "hkd_per_card_hour": 12
+  },
+  "audit": {
+    "dev": 10,
+    "test": 20,
+    "raters": 2,
+    "test_per_model": {
+      "image_only": 4,
+      "hinted": 3,
+      "ocr_only": 3
+    }
+  },
+  "input_policy": "A uses exact public source images and OCR; B uses cleaned project triples as a separate task. No A-vs-B causal contrast.",
+  "model_revision_status": "Qwen pinned revisions available in legacy backend; judge revision and GPU runtime require verification before inference",
+  "source_errata": {
+    "schema": "project_reference_errata_v1",
+    "metadata_sha256": "9abb2951ea6f2e681207e4b2917514f69e4c5b45426ef9fbc5326bbdfa837010",
+    "source_revision": "d421198c5fd8108b17d336a5d1e8a7c229bd2b1f",
+    "entries": [
+      {
+        "source_id": 176,
+        "source_record_sha256": "6c06689ddabc6a863fd47df4915d2dc518e09823b29fe3c26ffd465cf271c7dd",
+        "field": "reference.explanation",
+        "before": "用“丢掉昂贵手办、痴迷捏泡泡纸”的主次反转，表现了《电锯人》中玛奇玛对于波奇塔和电次的夸张反差，借成本错位与圈内梗（配件才是本体）制造笑点。",
+        "after": "用“丢掉昂贵手办、珍视波奇塔配件”的主次反转，表现了《电锯人》中玛奇玛对于波奇塔和电次的夸张反差，借成本错位与圈内梗（配件才是本体）制造笑点。",
+        "reason": "图中拥抱小狗状配件，而非泡泡纸；波奇塔身份沿用公开注释。",
+        "evidence": "review/reference-v2-2026-10-28/wording-candidates.json"
+      },
+      {
+        "source_id": 204,
+        "source_record_sha256": "d5432a31da8a49799c7ed23dcd5ea3b96c651e367c68eebfe8c6398f3a4fdae7",
+        "field": "reference.explanation",
+        "before": "以苹果手机背面有夸张的32个镜头，嘲讽苹果手机每次更新，都会增加摄像头的个数这样的简单粗暴地堆料，频繁小升级与高溢价，让消费者对“又多一个镜头”的说辞麻木。嘲讽智能手机在影像卖点上的“数量崇拜”和军备竞赛，把“更好的拍照=更多的镜头”的荒诞逻辑直接可视化，形成对消费升级疲劳与美学失衡的幽默解构。",
+        "after": "以苹果手机背面有夸张的32个镜头，嘲讽智能手机以增加摄像头数量作为卖点的堆料趋势，以及频繁小升级让消费者对“又多一个镜头”的说辞麻木。嘲讽智能手机在影像卖点上的“数量崇拜”和军备竞赛，把“更好的拍照=更多的镜头”的荒诞逻辑直接可视化，形成对消费升级疲劳与美学失衡的幽默解构。",
+        "reason": "删去每次更新均增加镜头的绝对概括与图中不足以支持的高溢价，保留镜头堆叠与升级疲劳的讽刺。",
+        "evidence": "review/reference-v2-2026-10-28/wording-candidates.json"
+      },
+      {
+        "source_id": 330,
+        "source_record_sha256": "e8a71ac09634b96774cd7ed3afcace8f30d97fda99089e0742908c1f028016e1",
+        "field": "reference.explanation",
+        "before": "先用“指人三指向己”的自省箴言立规矩，再用乌鸡哥“整掌直指”的替代手势钻空子，把道德隐喻变成手势学，从而以字面主义与耍赖逻辑制造反鸡汤笑点：我不反思，我换个姿势就行了。",
+        "after": "先用“指人三指向己”的自省箴言立规矩，再用乌鸦哥“整掌直指”的替代手势钻空子，把道德隐喻变成手势学，从而以字面主义与耍赖逻辑制造反鸡汤笑点：我不反思，我换个姿势就行了。",
+        "reason": "同一来源事实、提示和 I001 均为乌鸦哥，修正解释中的内部命名笔误。",
+        "evidence": "review/reference-v2-2026-10-28/wording-candidates.json"
+      },
+      {
+        "source_id": 761,
+        "source_record_sha256": "15f1e18eded28950bf09bc985bf45adfa6962c7dc41a10e4a855e9e250d7d8dd",
+        "field": "reference.explanation",
+        "before": "把“外星人首次接触”降格为“来地球刷AR手游”，只是为了捕捉手机游戏里的宝可梦。用角色互换和预期颠覆把人类变成被捕捉的“怪”，嘲讽数字凝视、消费式到访与人类中心主义的自恋。",
+        "after": "把“外星人首次接触”降格为“来地球刷AR手游”，只是为了捕捉手机游戏里的宝可梦。用外星人捕捉宝可梦后离去的情节颠覆人类对首次接触的预期，嘲讽数字凝视、消费式到访与人类中心主义的自恋。",
+        "reason": "手机显示宝可梦，末格人群仍在；人类被捕捉缺乏画面支持。",
+        "evidence": "review/reference-v2-2026-10-28/wording-candidates.json"
+      },
+      {
+        "source_id": 788,
+        "source_record_sha256": "611550cf9590555d980425b471532dfcda181bd91da9c00dae784e89a46b5c63",
+        "field": "reference.explanation",
+        "before": "把独眼/戴眼罩的《星穹铁道》角色景元和刃丢进视力检查——按规再遮一只眼=两眼全遮，只能说“我看不到”惹娜塔莎生气。利用体检流程与角色设定的规则错位、字面化反差和C字表的生活锚点，制造“中二遇上体检”的荒诞笑点。",
+        "after": "把一眼被发型遮挡的《星穹铁道》角色景元和刃丢进视力检查——按规再遮一只眼=两眼全遮，只能说“我看不到”惹娜塔莎生气。利用体检流程与角色设定的规则错位、字面化反差和C字表的生活锚点，制造“中二遇上体检”的荒诞笑点。",
+        "reason": "画面中另一眼由手持遮眼板遮住；不能据此断言人物独眼或固有地戴眼罩。",
+        "evidence": "review/reference-v2-2026-10-28/wording-candidates.json"
+      },
+      {
+        "source_id": 1046,
+        "source_record_sha256": "a71375ccc5b5c0c25a2a2f642d7e2c81a349713db9ba8e416fe8780d5b55c56f",
+        "field": "reference.explanation",
+        "before": "将面试比作哥斯拉与金刚的史诗级对决，象征求职者与考官之间的高强度博弈；而上班则被解构为两只穿恐龙服的人在雪中铲雪，以荒诞反差揭示职场现实：用怪兽电影的宏大叙事调侃打工人从“巅峰对决”到“后勤打扫”的身份落差，揭示入职前的激烈竞争宏大叙事与入职后的小打小闹日常琐碎，形成强烈对比。",
+        "after": "将面试比作哥斯拉与金刚的史诗级对决，象征求职者与考官之间的高强度博弈；而上班则被解构为多名穿恐龙服的人在雪中铲雪，以荒诞反差揭示职场现实：用怪兽电影的宏大叙事调侃打工人从“巅峰对决”到“后勤打扫”的身份落差，揭示入职前的激烈竞争宏大叙事与入职后的小打小闹日常琐碎，形成强烈对比。",
+        "reason": "前景两人之外背景还可见第三人，使用不限定人数的表述。",
+        "evidence": "review/reference-v2-2026-10-28/wording-candidates.json"
+      },
+      {
+        "source_id": 1142,
+        "source_record_sha256": "1ef0ae4d87b9d2d72f001b54aa5411b05db63779b97e72c3c36831bed322e98b",
+        "field": "ocr_text",
+        "before": "null",
+        "after": null,
+        "reason": "来源使用字符串null表示缺失；图像不含该转录文本，旧编译器误将其作正文。保留原字段，只适配已核对记录。",
+        "evidence": "review/terra-all-materials-2026-10-27/OCR_SENTINEL_FINDING.json"
+      },
+      {
+        "source_id": 405,
+        "source_record_sha256": "cff3065ded76c649b0a4df8cf62c96297f4699c142ccc495597b8df6e675ad91",
+        "field": "ocr_text",
+        "before": "null",
+        "after": null,
+        "reason": "已核对原图，不含字面null；该来源缺失占位符此前漏适配。保留公开源值，以勘误映射为缺失转录。",
+        "evidence": "evidence/protocol/v4/ocr405-correction.json"
+      }
+    ]
+  }
+}

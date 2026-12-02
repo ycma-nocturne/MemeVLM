@@ -1,6 +1,6 @@
 # English synthetic meme corpus
 
-The private course handoff contains 240 English scenarios written with generative AI for this project. Each family has its own setup and readings. The eight mechanisms are literal interpretation, automation errors, understatement, role reversal, tradeoffs, misplaced priorities, timing, and context mismatch. Four layouts show the scenarios as comics, status screens, chats, or posters. The handoff includes the renderer's DejaVu fonts and their license.
+The corpus contains 240 English scenarios written with generative AI for this project. Each family has its own setup and readings. The eight mechanisms are literal interpretation, automation errors, understatement, role reversal, tradeoffs, misplaced priorities, timing, and context mismatch. Four layouts show the scenarios as comics, status screens, chats, or posters. The renderer draws the graphics and uses the bundled DejaVu fonts under [their license](source/fonts/LICENSE_DEJAVU).
 
 | Split | Families | PNGs | Explanation rows | Paired rows |
 |---|---:|---:|---:|---:|
@@ -16,12 +16,13 @@ The task relies on visual text and simple pictograms. The held-out set measures 
 
 ## Reproduce
 
-Use `source/scenes.txt` and the fonts from the private handoff. From this directory, run:
+From this directory, render the 240 scenes in [scenes.txt](source/scenes.txt) and check the generated manifests against the recorded experiment:
 
 ```sh
 python -m pip install Pillow==13.0.0
 python source/render.py
 python source/render.py --check
+shasum -a 256 -c source/manifests.sha256
 ```
 
-The released PNGs were rendered with Pillow 13.0.0, FreeType 2.14.3, and zlib-ng 1.3.1. The check regenerates the manifests and pixels and compares the PNG files byte for byte. Font rasterization and PNG compression can vary with native library builds. Use the released PNGs and hashes when reproducing evaluation.
+The released PNGs were rendered with Pillow 13.0.0, FreeType 2.14.3, and zlib reported as 1.3.1.zlib-ng. The check regenerates the manifests and pixels and compares the PNG files byte for byte. Font rasterization and PNG compression can vary with native library builds. The four frozen manifest hashes also bind the PNG digest for every stimulus.

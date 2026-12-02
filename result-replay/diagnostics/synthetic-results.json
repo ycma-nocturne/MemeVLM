@@ -1,0 +1,103 @@
+{
+  "frozen_test_case_sha256": "d46b89cf9dfbe6dbbdab52267e1eacd0a01cb27b49104940c2d6d7e898cc5791",
+  "training_families": 168,
+  "choices_appearing_in_every_training_family": [
+    "The image changes the subject instead of responding to the setup.",
+    "The image repeats the instruction without showing what happened."
+  ],
+  "models": {
+    "base": {
+      "responses": 96,
+      "cue_correct": 96,
+      "relation_correct": 63,
+      "joint_correct": 63,
+      "families": 32,
+      "strict_triples": 12,
+      "generic_distractor_errors": 14,
+      "exact_visible_outcome_sentences": 0,
+      "incorrect_cue_case_ids": []
+    },
+    "bilingual-42": {
+      "responses": 96,
+      "cue_correct": 96,
+      "relation_correct": 92,
+      "joint_correct": 92,
+      "families": 32,
+      "strict_triples": 30,
+      "generic_distractor_errors": 0,
+      "exact_visible_outcome_sentences": 96,
+      "incorrect_cue_case_ids": []
+    },
+    "bilingual-43": {
+      "responses": 96,
+      "cue_correct": 96,
+      "relation_correct": 93,
+      "joint_correct": 93,
+      "families": 32,
+      "strict_triples": 30,
+      "generic_distractor_errors": 1,
+      "exact_visible_outcome_sentences": 96,
+      "incorrect_cue_case_ids": []
+    },
+    "bilingual-44": {
+      "responses": 96,
+      "cue_correct": 96,
+      "relation_correct": 92,
+      "joint_correct": 92,
+      "families": 32,
+      "strict_triples": 29,
+      "generic_distractor_errors": 1,
+      "exact_visible_outcome_sentences": 96,
+      "incorrect_cue_case_ids": []
+    },
+    "chinese-42": {
+      "responses": 96,
+      "cue_correct": 96,
+      "relation_correct": 73,
+      "joint_correct": 73,
+      "families": 32,
+      "strict_triples": 19,
+      "generic_distractor_errors": 9,
+      "exact_visible_outcome_sentences": 0,
+      "incorrect_cue_case_ids": []
+    },
+    "chinese-43": {
+      "responses": 96,
+      "cue_correct": 96,
+      "relation_correct": 73,
+      "joint_correct": 73,
+      "families": 32,
+      "strict_triples": 19,
+      "generic_distractor_errors": 10,
+      "exact_visible_outcome_sentences": 0,
+      "incorrect_cue_case_ids": []
+    },
+    "chinese-44": {
+      "responses": 96,
+      "cue_correct": 96,
+      "relation_correct": 70,
+      "joint_correct": 70,
+      "families": 32,
+      "strict_triples": 17,
+      "generic_distractor_errors": 11,
+      "exact_visible_outcome_sentences": 0,
+      "incorrect_cue_case_ids": []
+    }
+  },
+  "full_image_ocr": {
+    "tesseract": "tesseract 5.5.4",
+    "psm": 11,
+    "responses": 96,
+    "cue_correct": 94,
+    "relation_correct": 76,
+    "joint_correct": 76,
+    "families": 32,
+    "strict_triples": 25,
+    "generic_distractor_errors": 0,
+    "exact_visible_outcome_sentences": 0,
+    "incorrect_cue_case_ids": [
+      "en-007/original",
+      "en-007/sham"
+    ]
+  }
+}

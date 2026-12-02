@@ -1,0 +1,516 @@
+{
+  "checked_project_image_files_for_exact_decoded_rgb_overlap": 956,
+  "duplicate_rgb_images_skipped": [],
+  "eligible_questions_by_type": {
+    "Conditional Action Identification": 88,
+    "Derivation Completion": 344,
+    "Intent Completion": 548,
+    "Intent Identification": 47
+  },
+  "eligible_unique_filenames_before_image_validation": 166,
+  "gold_sha256": "8f956e18281c203a837b26c5d7a913ba43fa06a5b22a4ece830446f65499e2aa",
+  "inputs_sha256": "cc9b588ac3d946e05fd93261b22be01901d181bf74ecacd8f23c8ff5c2688ed0",
+  "invalid_image_formats_skipped": [],
+  "n_images": 32,
+  "prepare_sha256": "9cdc16d25c28779f3c2a6870fdc16a5d478fbfe638736dcd8742d53a31465535",
+  "preselection_model_outputs_seen": 0,
+  "protocol": "memeqa-native-none-minus-transfer-v1",
+  "purpose": "Separate English multiple-choice transfer probe. Research evaluation only.",
+  "sample_provenance": [
+    {
+      "decoded_rgb_sha256": "b6d0485175c8400e440b97ef90071908b06f38eee4ea17e261f7f657c0328842",
+      "id": "mqa-001",
+      "image_format": "JPEG",
+      "image_sha256": "c2da88e844f097760f40d4741719426a8d2461d064b859ad24a3e8c447b7ab61",
+      "source_archive_split": "training",
+      "source_image_size": [
+        960,
+        932
+      ],
+      "source_member": "training_set_task3/683_image_batch_2.png",
+      "source_question_id": "cond_act_id/683_image_batch_2/Trump ",
+      "subtask": "Conditional Action Identification"
+    },
+    {
+      "decoded_rgb_sha256": "d87a5268336b4d2a456e122f877b37054d60813836ec397525fe46b2adabc1d7",
+      "id": "mqa-002",
+      "image_format": "JPEG",
+      "image_sha256": "b8281dd4a7f2f76821a864d62f306555f752b0d0d320e5809b4cf6b2f5a4edbe",
+      "source_archive_split": "dev",
+      "source_image_size": [
+        549,
+        558
+      ],
+      "source_member": "dev_set_task3_labeled/155_image_batch_2.png",
+      "source_question_id": "deriv_comp/155_image_batch_2/we can then say that the meme is trying to convey that unvaccinated people are more susceptible to near extinct and ____ preventable disease/maskstart116_maskend122",
+      "subtask": "Derivation Completion"
+    },
+    {
+      "decoded_rgb_sha256": "e3533b54fbff25ae224646ca53411db357cc8030228153c50ff373f0fa1d4428",
+      "id": "mqa-003",
+      "image_format": "JPEG",
+      "image_sha256": "8ca832b487639e845ed6b7c81df75889ed9245ca923f10084d8e6fcd0a78d5ce",
+      "source_archive_split": "training",
+      "source_image_size": [
+        960,
+        720
+      ],
+      "source_member": "training_set_task3/398_image_batch_2.png",
+      "source_question_id": "intent_comp/398_image_batch_2/maskstart55_maskend61",
+      "subtask": "Intent Completion"
+    },
+    {
+      "decoded_rgb_sha256": "97be1ef18e74c49d03658339b197374278e930ad6393669daccf5a6b429685b0",
+      "id": "mqa-004",
+      "image_format": "JPEG",
+      "image_sha256": "6ccb8f1a1ce511df2fd5082dfd9c72ae41058ea37c26691122df1d89798b14a9",
+      "source_archive_split": "training",
+      "source_image_size": [
+        750,
+        863
+      ],
+      "source_member": "training_set_task3/316_image_batch_2.png",
+      "source_question_id": "cond_act_id/316_image_batch_2/Trump ",
+      "subtask": "Conditional Action Identification"
+    },
+    {
+      "decoded_rgb_sha256": "d5a82160b26a71ea4f3272fd720cf425bbf162abb8ff8c4bd9b0805bb9364af3",
+      "id": "mqa-005",
+      "image_format": "JPEG",
+      "image_sha256": "67e3e0c458ad67a580fde92dc9059d4968a176edc2d36ef6260bc3ae14f6e7c5",
+      "source_archive_split": "test",
+      "source_image_size": [
+        720,
+        720
+      ],
+      "source_member": "test_set_task3/808_image_batch_2.png",
+      "source_question_id": "deriv_comp/808_image_batch_2/Big Bird needs to teach Pennsylvania to count properly because the ____ interference is what caused the votes for Democrats to be incorrectly higher than the votes for Republicans/maskstart67_maskend76",
+      "subtask": "Derivation Completion"
+    },
+    {
+      "decoded_rgb_sha256": "dbd8a686c21aad2b8e2d71e2d1354a6a0ecf4037c2b1ab2f840616feff2f0808",
+      "id": "mqa-006",
+      "image_format": "JPEG",
+      "image_sha256": "4ad15bde23859a6f3e5aa3cb9d8179c4611741144b81c57839265a8d58e07aa2",
+      "source_archive_split": "dev",
+      "source_image_size": [
+        905,
+        912
+      ],
+      "source_member": "dev_set_task3_labeled/172_image_batch_2.png",
+      "source_question_id": "deriv_comp/172_image_batch_2/Bill Gates does not actually ____ a murderous plan/maskstart29_maskend33",
+      "subtask": "Derivation Completion"
+    },
+    {
+      "decoded_rgb_sha256": "df94736730a85a7a5d7bba2a4384f1b77920db251836349071c3d4d081fe9c11",
+      "id": "mqa-007",
+      "image_format": "JPEG",
+      "image_sha256": "41859f0d962757435e2f35b03b6311166fce14bc8675bffe2a903dcd290e2c60",
+      "source_archive_split": "training",
+      "source_image_size": [
+        480,
+        558
+      ],
+      "source_member": "training_set_task3/77_image_batch_2.png",
+      "source_question_id": "intent_comp/77_image_batch_2/maskstart115_maskend124",
+      "subtask": "Intent Completion"
+    },
+    {
+      "decoded_rgb_sha256": "ea9e3116d4521834c3cf9d8596aed0709a5f3e002d1ab38b3db91cab919e417b",
+      "id": "mqa-008",
+      "image_format": "JPEG",
+      "image_sha256": "5f6855e97945a78799b30fae378b63c030378e50039d91e2f6b4a1438cd09f3d",
+      "source_archive_split": "training",
+      "source_image_size": [
+        750,
+        776
+      ],
+      "source_member": "training_set_task3/262_image_batch_2.png",
+      "source_question_id": "deriv_comp/262_image_batch_2/american athletes are ____ while american soldiers are/maskstart22_maskend33",
+      "subtask": "Derivation Completion"
+    },
+    {
+      "decoded_rgb_sha256": "c4965f31c42859a94f534c034b9e624359811be8d66783ab768755aafa779686",
+      "id": "mqa-009",
+      "image_format": "JPEG",
+      "image_sha256": "f5fe7be49fc3634b576a5569d62f03fcf187603ae1985a03011a51159f7d5881",
+      "source_archive_split": "training",
+      "source_image_size": [
+        679,
+        483
+      ],
+      "source_member": "training_set_task3/868_image_batch_2.png",
+      "source_question_id": "intent_comp/868_image_batch_2/maskstart58_maskend64",
+      "subtask": "Intent Completion"
+    },
+    {
+      "decoded_rgb_sha256": "84ddcec2f2f88c9a581a3de67da6d2509bfe16a45112dd5836083a96957034ce",
+      "id": "mqa-010",
+      "image_format": "JPEG",
+      "image_sha256": "3f0efc1a51c87cc3e4d07a11cac6c2ad3c6fd2cd420fbd7b13a5c8483c7b020f",
+      "source_archive_split": "training",
+      "source_image_size": [
+        500,
+        613
+      ],
+      "source_member": "training_set_task3/21_image.png",
+      "source_question_id": "deriv_comp/21_image/the meme accuses ____ of burning flags/maskstart17_maskend31",
+      "subtask": "Derivation Completion"
+    },
+    {
+      "decoded_rgb_sha256": "b07ec8969d8ac32cdfabee943bf6b4786dc88f69047a3c432b79225bbee49fa7",
+      "id": "mqa-011",
+      "image_format": "JPEG",
+      "image_sha256": "6a42687fe4e7ca74f70377537b1308fd7f93ba1d7d53652f970f33bf1aba1048",
+      "source_archive_split": "training",
+      "source_image_size": [
+        960,
+        720
+      ],
+      "source_member": "training_set_task3/225_image_batch_2.png",
+      "source_question_id": "intent_comp/225_image_batch_2/maskstart45_maskend50",
+      "subtask": "Intent Completion"
+    },
+    {
+      "decoded_rgb_sha256": "e82169a07630d76ebbab090106517516bffdcd7c834887c7bdb4bcdf4513bb2e",
+      "id": "mqa-012",
+      "image_format": "JPEG",
+      "image_sha256": "be8095022d7214d6c3770fd93368bf8e4c62f41abfb007021c1f189641ea54a0",
+      "source_archive_split": "dev",
+      "source_image_size": [
+        960,
+        661
+      ],
+      "source_member": "dev_set_task3_labeled/91_image_batch_2.png",
+      "source_question_id": "intent_comp/91_image_batch_2/maskstart38_maskend44",
+      "subtask": "Intent Completion"
+    },
+    {
+      "decoded_rgb_sha256": "47d1751fb4b82b5a741d8a621464bbb962e5f1f9112edebe551cc5f9c6b6fae8",
+      "id": "mqa-013",
+      "image_format": "JPEG",
+      "image_sha256": "efdcf58c838415fc6ff4a3f844e6754a3df4c0d1e4e3577dc0fbe0dcd7719dba",
+      "source_archive_split": "test",
+      "source_image_size": [
+        640,
+        640
+      ],
+      "source_member": "test_set_task3/760_image_batch_2.png",
+      "source_question_id": "cond_act_id/760_image_batch_2/Trump",
+      "subtask": "Conditional Action Identification"
+    },
+    {
+      "decoded_rgb_sha256": "f83d4a0752b5c16f1ae23f8e56dc3b72ce9195772ad51c8b2fe626f705b90823",
+      "id": "mqa-014",
+      "image_format": "JPEG",
+      "image_sha256": "67151e35c978a3894c5cef3409b1fa311ff6064b45ff31041a7d47cae70ee6e4",
+      "source_archive_split": "training",
+      "source_image_size": [
+        630,
+        960
+      ],
+      "source_member": "training_set_task3/233_image_batch_2.png",
+      "source_question_id": "intent_comp/233_image_batch_2/maskstart54_maskend61",
+      "subtask": "Intent Completion"
+    },
+    {
+      "decoded_rgb_sha256": "83e8c6732fbf5e5049f4b258c94d6868f3745b6dfbdd22ca01bf036e510d239e",
+      "id": "mqa-015",
+      "image_format": "JPEG",
+      "image_sha256": "9b07e53889a9db71f362fddd4ce2ce1870ed9307b78dfb05603760a1056b10c3",
+      "source_archive_split": "training",
+      "source_image_size": [
+        635,
+        675
+      ],
+      "source_member": "training_set_task3/376_image_batch_2.png",
+      "source_question_id": "intent_comp/376_image_batch_2/maskstart94_maskend101",
+      "subtask": "Intent Completion"
+    },
+    {
+      "decoded_rgb_sha256": "6e2998dec260eda0c2502d19746fb766a764f1c2eeaebdb987c9910e3724a69f",
+      "id": "mqa-016",
+      "image_format": "JPEG",
+      "image_sha256": "e9112233503b10a1c5f0cefb1ea956bd00659b6008e8a243dc1b704d5e5d27eb",
+      "source_archive_split": "training",
+      "source_image_size": [
+        500,
+        518
+      ],
+      "source_member": "training_set_task3/615_image_batch_2.png",
+      "source_question_id": "cond_act_id/615_image_batch_2/COVID regulations",
+      "subtask": "Conditional Action Identification"
+    },
+    {
+      "decoded_rgb_sha256": "5554b3a053170a72f035d9ca1e84e18fff5b024718fa4d20b010265aed392491",
+      "id": "mqa-017",
+      "image_format": "JPEG",
+      "image_sha256": "024b68ca9a50364a8db3017ffff93a66b39455192c7fd91b1d2170138acaf909",
+      "source_archive_split": "dev",
+      "source_image_size": [
+        720,
+        807
+      ],
+      "source_member": "dev_set_task3_labeled/115_image_batch_2.png",
+      "source_question_id": "intent_comp/115_image_batch_2/maskstart9_maskend14",
+      "subtask": "Intent Completion"
+    },
+    {
+      "decoded_rgb_sha256": "4dd3f51f7ffb6f2e2de61b6b75d0d0f1157fbf54fd808c48512caf26cfb280aa",
+      "id": "mqa-018",
+      "image_format": "JPEG",
+      "image_sha256": "d1208f584f4b1d276b2f66c422525bdd20ad8fee95767b06f63bec0f7b3e5d44",
+      "source_archive_split": "training",
+      "source_image_size": [
+        540,
+        960
+      ],
+      "source_member": "training_set_task3/544_image_batch_2.png",
+      "source_question_id": "intent_comp/544_image_batch_2/maskstart46_maskend52",
+      "subtask": "Intent Completion"
+    },
+    {
+      "decoded_rgb_sha256": "fd8c356de9f98e8eb1b8aaf534218160cc43f61df7fff05db81b39e312b94cc0",
+      "id": "mqa-019",
+      "image_format": "JPEG",
+      "image_sha256": "44d72a12187805b7cdbf77d854d26a2f787c31f4adf121823675397fcb963d9a",
+      "source_archive_split": "training",
+      "source_image_size": [
+        779,
+        500
+      ],
+      "source_member": "training_set_task3/554_image_batch_2.png",
+      "source_question_id": "intent_comp/554_image_batch_2/maskstart37_maskend46",
+      "subtask": "Intent Completion"
+    },
+    {
+      "decoded_rgb_sha256": "ace542d4b92e8a0b99f78103c531fb06679d7a74ae687d0b111ed18a65226357",
+      "id": "mqa-020",
+      "image_format": "JPEG",
+      "image_sha256": "b43c665b6afc5c5bbb6347dab873ddec3ae1e5c197871546be7d792cab21ba6b",
+      "source_archive_split": "training",
+      "source_image_size": [
+        714,
+        483
+      ],
+      "source_member": "training_set_task3/310_image_batch_2.png",
+      "source_question_id": "intent_comp/310_image_batch_2/maskstart208_maskend219",
+      "subtask": "Intent Completion"
+    },
+    {
+      "decoded_rgb_sha256": "1ba443b69c17bd62fcf47d7495e4818e9bba92a743a5b1ca7d452586d6bf7fe6",
+      "id": "mqa-021",
+      "image_format": "JPEG",
+      "image_sha256": "82e3a0f2e32bcb5c7199b77a5cb51c19d80c468fe9a560694fd3cce3f90c6cbb",
+      "source_archive_split": "test",
+      "source_image_size": [
+        720,
+        657
+      ],
+      "source_member": "test_set_task3/739_image_batch_2.png",
+      "source_question_id": "intent_comp/739_image_batch_2/maskstart52_maskend56",
+      "subtask": "Intent Completion"
+    },
+    {
+      "decoded_rgb_sha256": "f8d4078f21fd1a96cc496746ffb9aa36c9a4f4313b3ee2f71511dd0442b8bf04",
+      "id": "mqa-022",
+      "image_format": "JPEG",
+      "image_sha256": "a1348ab7f3e5d883df8d5d0e294d92c205925a66e36b286172822ffb3f98527c",
+      "source_archive_split": "training",
+      "source_image_size": [
+        2617,
+        1308
+      ],
+      "source_member": "training_set_task3/370_image_batch_2.png",
+      "source_question_id": "intent_comp/370_image_batch_2/maskstart50_maskend62",
+      "subtask": "Intent Completion"
+    },
+    {
+      "decoded_rgb_sha256": "54c77bd62e0b86c423739989d88ebe2a420f73d5294d7956e46084496df2fe4e",
+      "id": "mqa-023",
+      "image_format": "PNG",
+      "image_sha256": "1119439f3af181906550acbd480dbf2695ed859199936214f8bfbf4e6cea3b8f",
+      "source_archive_split": "dev",
+      "source_image_size": [
+        960,
+        720
+      ],
+      "source_member": "dev_set_task3_labeled/142_image_batch_2.png",
+      "source_question_id": "deriv_comp/142_image_batch_2/the meme uses over-____ villainy to sarcastically pretend vaccines are poisonous/maskstart19_maskend26",
+      "subtask": "Derivation Completion"
+    },
+    {
+      "decoded_rgb_sha256": "641df57a00ffccecb8e1af2129ab3d81b91e1142dc939debc387337b97debd8f",
+      "id": "mqa-024",
+      "image_format": "JPEG",
+      "image_sha256": "bd3d5fe62468ca03d33a604b50dbccf6b8e3b470671e30a3dd00585468731514",
+      "source_archive_split": "training",
+      "source_image_size": [
+        961,
+        1452
+      ],
+      "source_member": "training_set_task3/595_image_batch_2.png",
+      "source_question_id": "deriv_comp/595_image_batch_2/the meme mocks normal people for ____ masks/maskstart33_maskend40",
+      "subtask": "Derivation Completion"
+    },
+    {
+      "decoded_rgb_sha256": "9f46098b82e4ff005486b8f0d54c9c708ffd554c2ad523442e5a0ba3b4c5fc4a",
+      "id": "mqa-025",
+      "image_format": "JPEG",
+      "image_sha256": "ccb2cd9cc7400480de99ca8daec6cd3c46d8beefacd9622d8be82314af2093d4",
+      "source_archive_split": "test",
+      "source_image_size": [
+        622,
+        960
+      ],
+      "source_member": "test_set_task3/514_image_batch_2.png",
+      "source_question_id": "cond_act_id/514_image_batch_2/guns",
+      "subtask": "Conditional Action Identification"
+    },
+    {
+      "decoded_rgb_sha256": "d0ab4a44dcf475d4746e1e9aac20231d0e294c0b39c831d231e66c9cdd681181",
+      "id": "mqa-026",
+      "image_format": "JPEG",
+      "image_sha256": "71556a7d199469f78e58221ba5d9c261ba39bf4a82814cef1a29b281daef490e",
+      "source_archive_split": "training",
+      "source_image_size": [
+        620,
+        354
+      ],
+      "source_member": "training_set_task3/320_image_batch_2.png",
+      "source_question_id": "intent_comp/320_image_batch_2/maskstart32_maskend42",
+      "subtask": "Intent Completion"
+    },
+    {
+      "decoded_rgb_sha256": "e164d76121109d665155e3fc702c4d14b6de5d303cee3eacd923f1bbb7e672a5",
+      "id": "mqa-027",
+      "image_format": "JPEG",
+      "image_sha256": "7f2d9cc807f61682be2fc917f59411b5258b7266ee38df9965f72f6935ef43b9",
+      "source_archive_split": "training",
+      "source_image_size": [
+        960,
+        828
+      ],
+      "source_member": "training_set_task3/688_image_batch_2.png",
+      "source_question_id": "cond_act_id/688_image_batch_2/Jack Dorsey",
+      "subtask": "Conditional Action Identification"
+    },
+    {
+      "decoded_rgb_sha256": "73ee5a86720c81438e996237d0965d310860d003e2fa782f3cf32298b5aae4ba",
+      "id": "mqa-028",
+      "image_format": "PNG",
+      "image_sha256": "f9b389e11d3fd55ccdfd010fcc81e79e2daaecbc249be01966b42310d308df4f",
+      "source_archive_split": "training",
+      "source_image_size": [
+        750,
+        429
+      ],
+      "source_member": "training_set_task3/161_image.png",
+      "source_question_id": "deriv_comp/161_image/the meme attacks ____ for being not cool/maskstart17_maskend41",
+      "subtask": "Derivation Completion"
+    },
+    {
+      "decoded_rgb_sha256": "b3fe6fef167668856a68d5095c065b123e6eef97897e3dc96912eefaf5e6acf6",
+      "id": "mqa-029",
+      "image_format": "JPEG",
+      "image_sha256": "c9fbc5b4436b2441670dc34ea8365aa08c516efd83efc5e2e8138e396a3df9ed",
+      "source_archive_split": "dev",
+      "source_image_size": [
+        960,
+        640
+      ],
+      "source_member": "dev_set_task3_labeled/95_image_batch_2.png",
+      "source_question_id": "intent_comp/95_image_batch_2/maskstart71_maskend77",
+      "subtask": "Intent Completion"
+    },
+    {
+      "decoded_rgb_sha256": "59f54b25e36b58ff36dde3ad117127126f0f8348d62bb0a52ed45dc89cd767c0",
+      "id": "mqa-030",
+      "image_format": "JPEG",
+      "image_sha256": "9aff0590c6ad16f46c25f9d09fe1d9ce13ab1e26e45e984d1c90304adcb0e93c",
+      "source_archive_split": "training",
+      "source_image_size": [
+        636,
+        507
+      ],
+      "source_member": "training_set_task3/786_image_batch_2.png",
+      "source_question_id": "intent_comp/786_image_batch_2/maskstart33_maskend46",
+      "subtask": "Intent Completion"
+    },
+    {
+      "decoded_rgb_sha256": "d8588992d6a3d3effe1eab2e72f789f0c9cbe62dbefeccadec65425a7ad88dba",
+      "id": "mqa-031",
+      "image_format": "JPEG",
+      "image_sha256": "b06286452c96ee0d765eba318cdfdacb6ea75e4a1052b6c6d659d0d59c445976",
+      "source_archive_split": "training",
+      "source_image_size": [
+        684,
+        1246
+      ],
+      "source_member": "training_set_task3/65_image.png",
+      "source_question_id": "deriv_comp/65_image/The dog and ____ have similar expressions./maskstart12_maskend34",
+      "subtask": "Derivation Completion"
+    },
+    {
+      "decoded_rgb_sha256": "a6debcb58524d1ca7ed5f4a8b5dded6df7355add78c0eab296189d998ab6a84f",
+      "id": "mqa-032",
+      "image_format": "JPEG",
+      "image_sha256": "f0bd883bd06356f81a1b3b2fe3fbc620793190bf497ed823f126fb3201981cc3",
+      "source_archive_split": "training",
+      "source_image_size": [
+        888,
+        499
+      ],
+      "source_member": "training_set_task3/666_image_batch_2.png",
+      "source_question_id": "deriv_comp/666_image_batch_2/The author of the meme claims that ____ is the people that eat the junk food that are at fault regarding America's obesity problem/maskstart35_maskend37",
+      "subtask": "Derivation Completion"
+    }
+  ],
+  "scorer": {
+    "control": "Optional question+choices without image. Reuse the identical prompt and denominator.",
+    "description": "Exact choice-letter accuracy on the fixed 32-image denominator",
+    "parse": "strip outside whitespace, then accept exactly one uppercase A/B/C/D"
+  },
+  "seed": 6000,
+  "selected_image_formats": {
+    "JPEG": 30,
+    "PNG": 2
+  },
+  "selected_question_types": {
+    "Conditional Action Identification": 6,
+    "Derivation Completion": 10,
+    "Intent Completion": 16
+  },
+  "selected_source_splits": {
+    "dev": 6,
+    "test": 4,
+    "training": 22
+  },
+  "selection": [
+    "Official MemeQA none_minus/test.json only",
+    "Native single-answer questions with four unique options and position-independent wording",
+    "MemeQA supplies the experimental test split. SemEval archives only supply source pixels.",
+    "Seeded ordering by source image filename, omit repeated decoded RGB, and select first 32",
+    "One question per image by seeded source-question-ID rank",
+    "Seeded placement of eight gold answers per letter, with independently seeded distractor ordering",
+    "Questions and choice texts retain native wording. No moderation exclusions from the upstream research corpus."
+  ],
+  "source_annotations": {
+    "license": "MIT",
+    "n_questions": 1887,
+    "n_referenced_images": 190,
+    "sha256": "ca22300a959293a0ff32206855151499ab22e8ba1065800b33cfcef303ef2a2e",
+    "url": "https://github.com/npnkhoi/memeqa/blob/e48b332a02f7b25e08459dd7dcf69f19b430c621/data/none_minus/test.json"
+  },
+  "source_images": {
+    "archives": {
+      "dev": "83fc1fa124a2132bafadd78e6557bd2bd7bac3628a2d0bf276bed1becfb675e5",
+      "test": "6200b07851798e99a06a3ab499dab24f711e06fd4ad7e4ba3f41d3d59b69fe88",
+      "training": "402de437a0952fb1b6bdb578d8eb42b08cb78809de60a494abcd55d093a9dcf9"
+    },
+    "project": "https://github.com/di-dimitrov/SEMEVAL-2021-task6-corpus",
+    "revision": "796b32fa76b7a5814a48d1870d163058e81e4ce1",
+    "terms_publication": "https://github.com/di-dimitrov/SEMEVAL-2021-task6-corpus#licensing",
+    "usage": "General research use"
+  }
+}

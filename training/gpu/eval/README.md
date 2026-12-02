@@ -6,7 +6,7 @@ One family has original, edited, and sham images. The edited image changes the t
 
 ## Run
 
-Use the CUDA environment in [GPU training](../README.md). The recorded comparison used BF16 and greedy decoding with the model's sampling defaults disabled. Run from the extracted project root with the private English corpus in `training/bilingual/`. Set `MODEL` to the verified local Qwen snapshot, `DATASET` to the verified trainer export, and `ADAPTER_RUN` to the completed GPU training output containing `selected-adapter.json` and `trainer/`.
+Use the CUDA environment in [GPU training](../README.md). The recorded comparison used BF16 and greedy decoding with the model's sampling defaults disabled. Run from the extracted project root after reconstructing the [English corpus](../../bilingual/README.md) in `training/bilingual/`. Set `MODEL` to the verified local Qwen snapshot, `DATASET` to the verified trainer export, and `ADAPTER_RUN` to the completed GPU training output containing `selected-adapter.json` and `trainer/`.
 
 ```sh
 eval_script=training/gpu/eval/run_eval.py
@@ -36,11 +36,14 @@ Each response supplies a yes/no cue, an A–D relation, and a short explanation 
 
 ## Replay saved scores
 
-Use the original freeze and response ledgers from the team handoff with the same corpus. Run the `score` command above with a new output path. It runs on CPU with the dependencies in `code/requirements-cpu.txt`.
+The original freeze and the two test ledgers are in `training/gpu/expansion/records/evaluation/`. Run the `score` command above with a new output path. It runs on CPU with the dependencies in `code/requirements-cpu.txt`.
 
-The supplementary scorer removes a single enclosing JSON code fence before applying the same scoring. To replay it, stage a copy of the original `evaluation/` records in a fresh working directory. Set `REPO` to the checkout, `EVIDENCE` to the handoff's English evaluation directory, and `CORPUS` to the handoff's `implementation/training/bilingual` directory.
+The supplementary scorer removes a single enclosing JSON code fence before applying the same scoring. To replay it, stage a copy of the original `evaluation/` records in a fresh working directory. Use the three paths below from the extracted project root.
 
 ~~~sh
+REPO="$PWD"
+EVIDENCE="$REPO/training/gpu/expansion/records/evaluation"
+CORPUS="$REPO/training/bilingual"
 work=$(mktemp -d)
 mkdir "$work/evaluation"
 ln -s "$REPO" "$work/project"

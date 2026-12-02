@@ -4,12 +4,20 @@ Complete [setup](../../README.md#set-up) and run from the extracted project root
 
 ## Export training data
 
-Use Python 3.12. The preparation scripts require Pillow.
+Use Python 3.12 and Pillow 13.0.0 for reconstruction. From the extracted project root, run:
 
-```bash
-python -m pip install pillow==11.3.0
+```sh
+uv venv --python 3.12 .venv-prep
+uv pip install --python .venv-prep/bin/python Pillow==13.0.0 numpy==2.5.4
+. .venv-prep/bin/activate
+python training/bilingual/source/render.py
+(cd training/bilingual && shasum -a 256 -c source/manifests.sha256)
+python training/source/restore_chinese.py
+python data/restore_memebench.py
 python training/gpu/prepare_data.py export --profile bilingual --output work/sft-bilingual
 ```
+
+The English renderer builds 720 PNGs from the bundled scenes and DejaVu fonts. The Chinese renderer builds 128 originals with the bundled Twemoji artwork and downloads the pinned Noto CJK font and three MemeXGen examples. The formal study restores its public originals and applies the course edits for the overlap check. The restored inputs give 770 training and 193 validation rows, with bilingual export SHA-256 `8c8973952c8eb68367d56673c97ecaf5c1a76e96e0ac1cf094d96e365d8ad2a3`. `restore_chinese.py --font FILE --memexgen-images DIR` and `restore_memebench.py --mirror DIR` use existing authorized source copies. [Twemoji graphics license](../source/twemoji/LICENSE-GRAPHICS) · [MemeXGen image provenance](../source/memexgen-provenance.json) · [Formal study inputs](../../docs/reproduce.md)
 
 The export is portable with its `images/` directory and `dataset-manifest.json`.
 

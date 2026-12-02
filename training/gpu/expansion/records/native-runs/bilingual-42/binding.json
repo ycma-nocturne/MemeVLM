@@ -1,0 +1,51 @@
+{
+  "adaptation": {
+    "adapter_sha256": "f47f9eabe1c9c04a62e90c9f5de5a8b6fa8fd712251cbc10838a805b7c84e88d",
+    "selected_receipt_sha256": "1800e5b186b283cb84006daae7ebb9d9992a7ece2155fc4ee576301eeda69404"
+  },
+  "arm": "bilingual-42",
+  "generation_policy": {
+    "adapter_autocast_dtype": true,
+    "attention": "sdpa",
+    "batch_size": 1,
+    "cublas_workspace_config": ":4096:8",
+    "deterministic_algorithms": true,
+    "dtype": "bfloat16",
+    "generation": {
+      "bos_token_id": 151643,
+      "do_sample": false,
+      "eos_token_id": [
+        151645,
+        151643
+      ],
+      "num_beams": 1,
+      "num_return_sequences": 1,
+      "output_scores": false,
+      "pad_token_id": 151643,
+      "repetition_penalty": 1.0,
+      "return_dict_in_generate": false,
+      "use_cache": true
+    },
+    "image_pixels": {
+      "longest_edge": 1310720,
+      "shortest_edge": 262144
+    },
+    "max_new_tokens": 512,
+    "model_id": "Qwen/Qwen3-VL-4B-Instruct",
+    "model_revision": "ebb281ec70b05090aa6165b016eac8ec08e71b17",
+    "seed": 6000,
+    "trust_remote_code": false,
+    "use_model_defaults": false,
+    "versions": {
+      "Pillow": "11.3.0",
+      "accelerate": "1.11.0",
+      "huggingface-hub": "0.36.0",
+      "peft": "0.18.1",
+      "torch": "2.8.0+cu128",
+      "torchvision": "0.23.0+cu128",
+      "transformers": "4.57.1"
+    }
+  },
+  "label_prompt": "Answer the multiple-choice question about this meme. Select one option. Return one JSON object with exactly one key \"answer\" and a value of \"A\", \"B\", \"C\", or \"D\".",
+  "protocol_sha256": "782d2ac96097fc8cc038e8396ad8cc71bb56aaa54f179faa158bc1733a25d599"
+}

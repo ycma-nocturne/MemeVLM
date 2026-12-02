@@ -1,0 +1,83 @@
+{
+  "arms": [
+    {
+      "adapter_run": null,
+      "name": "base"
+    },
+    {
+      "adapter_run": "output/bilingual",
+      "name": "bilingual-42"
+    },
+    {
+      "adapter_run": "final-expansion/train-runs/bilingual-43",
+      "name": "bilingual-43"
+    },
+    {
+      "adapter_run": "final-expansion/train-runs/bilingual-44",
+      "name": "bilingual-44"
+    },
+    {
+      "adapter_run": "final-expansion/train-runs/chinese-42",
+      "name": "chinese-42"
+    },
+    {
+      "adapter_run": "final-expansion/train-runs/chinese-43",
+      "name": "chinese-43"
+    },
+    {
+      "adapter_run": "final-expansion/train-runs/chinese-44",
+      "name": "chinese-44"
+    }
+  ],
+  "bootstrap": {
+    "draws": 10000,
+    "interval": "Percentile CI conditional on these trained seeds.",
+    "seed": 6000,
+    "unit": "paired image family across all seeds and questions"
+  },
+  "code": {
+    "aggregate.py": "7c94071163214f497a76414432259f292f740381fbcc9b77fb977e35e5ad7835",
+    "native.sbatch": "21495ebd788a1456e1d844faa29ef914e4dc4ba4cab5d49468b035388a72b232",
+    "run_memeqa.py": "d00ce2668be5a9117968c3470d9d97d862bf14717fa2cb38d2c1bcba479edd5b",
+    "run_native.py": "9e9e1775b1428bd1213bab1d74d365b707dc69d81868772e1c295452e30e5997",
+    "synthetic.sbatch": "aed95ada3d71aaea2cdba1c40f5093009f74ae2db0d1d7881f39846c2c4f53ef"
+  },
+  "native": {
+    "gold_sha256": "975a59399c82940647812ed42b1bf42a2339bb21a580fa3cc66ff810f0f16c76",
+    "images": 166,
+    "inputs_sha256": "ad20424f2400c34a5da36717f0f7e10dda6118db2ce769e528a095fc38f6630f",
+    "manifest_sha256": "956ad89938142473a397f020a30d8b438c3e281238af4464620a65773bdb6610",
+    "new_images": 134,
+    "new_questions": 816,
+    "primary": "Exact option accuracy on every eligible question from images outside the 32-image pilot.",
+    "questions": 1027,
+    "secondary": "All eligible native four-option questions. Inputs are held out from adapter training."
+  },
+  "prior_freeze_sha256": "9ee3aaf7269cddcaa0261007860491e37bfca997a066328545e241fc4e2b3bfe",
+  "study": "memevlm-4b-matched-budget-replication-v1",
+  "synthetic": {
+    "base": "Use the original byte-bound base ledger once, across comparisons.",
+    "families": 32,
+    "primary": "Strict original/target/sham triple accuracy",
+    "prior_exposure": "Seed 42 bilingual vs base results were previously observed.",
+    "questions": 96
+  },
+  "training": {
+    "bilingual_unique_train_rows": 770,
+    "chinese_unique_train_rows": 98,
+    "matched_train_rows_per_epoch": 770,
+    "optimizer_steps": 291,
+    "seeds": [
+      42,
+      43,
+      44
+    ],
+    "selection": "Lowest loss on the common bilingual validation set. Replicate seed 42 already exists.",
+    "shared_validation_rows": 193,
+    "validation_steps": [
+      97,
+      194,
+      291
+    ]
+  }
+}

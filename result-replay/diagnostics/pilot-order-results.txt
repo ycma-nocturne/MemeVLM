@@ -1,0 +1,24 @@
+{
+  "arms": {
+    "base": {
+      "correct_expanded_on_pilot": 18,
+      "correct_pilot": 13,
+      "right_to_wrong": 0,
+      "same_semantic_reordered": 24,
+      "same_semantic_unchanged": 2,
+      "wrong_to_right": 5
+    },
+    "bilingual-42": {
+      "correct_expanded_on_pilot": 15,
+      "correct_pilot": 17,
+      "right_to_wrong": 2,
+      "same_semantic_reordered": 24,
+      "same_semantic_unchanged": 2,
+      "wrong_to_right": 0
+    }
+  },
+  "both_arms_same_semantic_among_reordered": 19,
+  "gold_position_changed": 23,
+  "items": 32,
+  "order_changed": 30
+}

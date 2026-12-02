@@ -1,0 +1,19 @@
+{
+  "arm": "bilingual-42",
+  "binding_sha256": "515984c6344ef2155d1dcd8ba647f00c290c741117c6dc4f5b0bb212e096fb96",
+  "cases": 1027,
+  "hardware": {
+    "capability": [
+      9,
+      0
+    ],
+    "cuda": "12.8",
+    "cudnn": 91002,
+    "device": "cuda:0",
+    "name": "NVIDIA H800",
+    "pillow": "11.3.0",
+    "python": "3.12.12"
+  },
+  "ledger_sha256": "9305cc8520a4eba1e34c5d82a40be71078faa10e9e8f7514890c1fc466fc14bf",
+  "valid": 1027
+}

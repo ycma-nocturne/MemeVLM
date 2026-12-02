@@ -1,0 +1,1346 @@
+{
+  "dev-mb-0007": {
+    "source_id": 7,
+    "source_record_sha256": "01b75978dba4ff3d49cbe2164f39b63f4a62e6851d3a6c802c99f3ccc4163080",
+    "source_fact_indices": [
+      0,
+      1
+    ],
+    "text": "《原神》中的角色七七设定上是个僵尸，并且有着非常严重的记忆力减退和健忘症。\n初代奥特曼头部没有角状装饰，而泰罗·奥特曼（Taro）的显著特征是头部有显眼的角。",
+    "preparation_note": "AI-assisted reading of source knowledge and target relation: retain independent definitions, fictional settings or facts; no image-to-punchline mapping is added. Source language is retained. This is not a human acceptance record.",
+    "excluded_facts": [
+      {
+        "source_fact_index": 2,
+        "text": "“生日快乐 泰罗”的意思是祝贺名为“泰罗”的对象生日快乐。",
+        "reason": "Supplementary detail, duplicate context, or broad meme commentary not needed for the bounded factual hint"
+      }
+    ],
+    "origin": "adapted_selection_of_public_facts",
+    "human_rating": null
+  },
+  "dev-mb-0017": {
+    "source_id": 17,
+    "source_record_sha256": "2dec89514039f03beaeb83837b9dc57c84928657df426f63da124af9509fd573",
+    "source_fact_indices": [
+      0,
+      1
+    ],
+    "text": "美团外卖 (Meituan) and 饿了么 (Ele.me) are the two dominant and fiercely competitive food delivery platforms in China, often viewed as rival factions.\nIn the Marvel Cinematic Universe, specifically 'Avengers: Endgame', Captain America finds himself in a crowded elevator surrounded by rival Hydra agents and diffuses the tension by whispering 'Hail Hydra' (九头蛇万岁).",
+    "preparation_note": "AI-assisted reading of source knowledge and target relation: retain independent definitions, fictional settings or facts; no image-to-punchline mapping is added. Source language is retained. This is not a human acceptance record.",
+    "excluded_facts": [
+      {
+        "source_fact_index": 2,
+        "text": "Captain America's iconic design includes a star on his chest and/or helmet.",
+        "reason": "Supplementary detail, duplicate context, or broad meme commentary not needed for the bounded factual hint"
+      }
+    ],
+    "origin": "adapted_selection_of_public_facts",
+    "human_rating": null
+  },
+  "dev-mb-0023": {
+    "source_id": 23,
+    "source_record_sha256": "dd75d68460b3fb806c7218fb89910f6ef3f568fb616e7c14845337147c3d48f5",
+    "source_fact_indices": [
+      0,
+      1
+    ],
+    "text": "双截棍是一种传统武器，一般由两根短棍通过链条或绳索连接而成，用于打击、防御和缠绕等多种技法。\niPhone 5 是苹果公司于2012年发布的智能手机机型，相较于前代产品 iPhone 4S，其机身和屏幕显著变得更长。",
+    "preparation_note": "AI-assisted reading of source knowledge and target relation: retain independent definitions, fictional settings or facts; no image-to-punchline mapping is added. Source language is retained. This is not a human acceptance record.",
+    "excluded_facts": [
+      {
+        "source_fact_index": 2,
+        "text": "iPhone 5 采用了4英寸、16:9比例的长屏设计，这是苹果首次在 iPhone 系列中拉长屏幕尺寸以适应更宽的纵向显示内容。",
+        "reason": "Supplementary detail, duplicate context, or broad meme commentary not needed for the bounded factual hint"
+      },
+      {
+        "source_fact_index": 3,
+        "text": "在中文互联网语境中，“iPhone 变长梗”通常指网友围绕 iPhone 机型迭代中机身或屏幕不断拉长的想象和调侃。",
+        "reason": "Names the exact iPhone length meme"
+      }
+    ],
+    "origin": "adapted_selection_of_public_facts",
+    "human_rating": null
+  },
+  "candidate-mb-0044": {
+    "source_id": 44,
+    "source_record_sha256": "e826905e711b2e548a78fb0e4f1e82656ba97a7fb7eaf1a7fd6e25b9a83547e4",
+    "source_fact_indices": [
+      0,
+      1,
+      2
+    ],
+    "text": "在《JOJO的奇妙冒险》中，石鬼面是一种能激发大脑潜能、将佩戴者变成吸血鬼的道具。\n在《彻夜之歌》中，七草荠的角色设定是一名吸血鬼。\n阿库娅和七草荠的动画配音员（声优）都是雨宫天。",
+    "preparation_note": "AI-assisted reading of source knowledge and target relation: retain independent definitions, fictional settings or facts; no image-to-punchline mapping is added. Source language is retained. This is not a human acceptance record.",
+    "excluded_facts": [],
+    "origin": "adapted_selection_of_public_facts",
+    "human_rating": null
+  },
+  "candidate-mb-0054": {
+    "source_id": 54,
+    "source_record_sha256": "9076df8f67f0684f0f917207610f43bfc1150b2b46ebce31aede33afcb69ade5",
+    "source_fact_indices": [
+      0,
+      1
+    ],
+    "text": "波风水门是《火影忍者》中的重要角色之一，外号为“黄色闪光”，以金色刺猬头发型和木叶护额作为标志性特征。\n螺旋丸是《火影忍者》系列中的代表性忍术之一，由第四代火影波风水门开发，后来成为主角漩涡鸣人的招牌技能。",
+    "preparation_note": "AI-assisted reading of source knowledge and target relation: retain independent definitions, fictional settings or facts; no image-to-punchline mapping is added. Source language is retained. This is not a human acceptance record.",
+    "excluded_facts": [
+      {
+        "source_fact_index": 2,
+        "text": "漩涡鸣人是《火影忍者》的主人公，以金色刺猬头、橙色服装和木叶护额等造型为特征，并以螺旋丸等忍术闻名。",
+        "reason": "Supplementary detail, duplicate context, or broad meme commentary not needed for the bounded factual hint"
+      },
+      {
+        "source_fact_index": 3,
+        "text": "在ACG文化中，“二次元与三次元的缝合”通常指把动画、漫画、游戏等虚拟形象与现实人物或场景进行混合或拼贴的创作方式。",
+        "reason": "Supplementary detail, duplicate context, or broad meme commentary not needed for the bounded factual hint"
+      }
+    ],
+    "origin": "adapted_selection_of_public_facts",
+    "human_rating": null
+  },
+  "candidate-mb-0105": {
+    "source_id": 105,
+    "source_record_sha256": "4d6f32c7661b47c9f1aa3dd8712a09743219db891905c6de74be0f10148601f9",
+    "source_fact_indices": [
+      1,
+      2
+    ],
+    "text": "“大家闺秀”是一个汉语成语，指出身名门大户、受过良好教养、举止得体的年轻女子。\n在中文里，“龟”与“闺秀”中的“闺”同音，常被用来制造谐音双关。",
+    "preparation_note": "AI-assisted reading of source knowledge and target relation: retain independent definitions, fictional settings or facts; no image-to-punchline mapping is added. Source language is retained. This is not a human acceptance record.",
+    "excluded_facts": [
+      {
+        "source_fact_index": 0,
+        "text": "《原神》角色神里绫华在设定中出身高门望族，被官方与玩家形容为举止端庄、优雅得体。",
+        "reason": "Supplementary detail, duplicate context, or broad meme commentary not needed for the bounded factual hint"
+      }
+    ],
+    "origin": "adapted_selection_of_public_facts",
+    "human_rating": null
+  },
+  "dev-mb-0111": {
+    "source_id": 111,
+    "source_record_sha256": "e8b15c8109452f9f1f812c697385410c47b4de86318acb1d2f25937b31a22c80",
+    "source_fact_indices": [
+      0,
+      1
+    ],
+    "text": "在《西游记》的“真假美猴王”情节中，冒充孙悟空的是“六耳猕猴”，顾名思义拥有六只耳朵。\n在原著故事中，诸神皆无法分辨真假，最终是如来佛祖识破了六耳猕猴的真身并用佛掌将其镇压。",
+    "preparation_note": "AI-assisted reading of source knowledge and target relation: retain independent definitions, fictional settings or facts; no image-to-punchline mapping is added. Source language is retained. This is not a human acceptance record.",
+    "excluded_facts": [],
+    "origin": "adapted_selection_of_public_facts",
+    "human_rating": null
+  },
+  "dev-mb-0118": {
+    "source_id": 118,
+    "source_record_sha256": "66972f2414c0a8dd0c6f33c0c5dbbf20fa37f877f09862a35947adeabf22fd75",
+    "source_fact_indices": [
+      1,
+      2
+    ],
+    "text": "ZUN, whose real name is Jun'ya Ōta, is a Japanese video game designer, programmer, composer and illustrator best known as the sole creator of the 'Touhou Project' series.\nZUN develops and publishes the 'Touhou Project' games under the independent dōjin circle name 'Team Shanghai Alice' (上海アリス幻樂団 / 上海爱丽丝幻乐团), which despite its name consists only of himself.",
+    "preparation_note": "AI-assisted reading of source knowledge and target relation: retain independent definitions, fictional settings or facts; no image-to-punchline mapping is added. Source language is retained. This is not a human acceptance record.",
+    "excluded_facts": [
+      {
+        "source_fact_index": 0,
+        "text": "Tom is a fictional anthropomorphic cat and one of the two title characters in the American animated series 'Tom and Jerry', created by William Hanna and Joseph Barbera for Metro-Goldwyn-Mayer in 1940.",
+        "reason": "Supplementary detail, duplicate context, or broad meme commentary not needed for the bounded factual hint"
+      },
+      {
+        "source_fact_index": 3,
+        "text": "ZUN is commonly depicted by fans wearing a distinctive brown flat cap, often referred to as the 'ZUN hat' or 'ZUN cap', which has become a recognizable part of his public image.",
+        "reason": "Supplementary detail, duplicate context, or broad meme commentary not needed for the bounded factual hint"
+      }
+    ],
+    "origin": "adapted_selection_of_public_facts",
+    "human_rating": null
+  },
+  "candidate-mb-0130": {
+    "source_id": 130,
+    "source_record_sha256": "6bad99b38246cda453beafa96b0cd124f75ecbf5574bbee30370f79f6a24b507",
+    "source_fact_indices": [
+      0,
+      2
+    ],
+    "text": "In Marvel Comics, Peter Parker becomes the superhero Spider-Man after being bitten by a radioactive spider, which grants him superhuman abilities such as enhanced strength, agility, and the ability to cling to surfaces.\nGolden Frieza is a powerful transformation of Frieza introduced in the Dragon Ball Z: Resurrection 'F' film and later in Dragon Ball Super, characterized by a golden-colored body and greatly enhanced strength.",
+    "preparation_note": "AI-assisted reading of source knowledge and target relation: retain independent definitions, fictional settings or facts; no image-to-punchline mapping is added. Source language is retained. This is not a human acceptance record.",
+    "excluded_facts": [
+      {
+        "source_fact_index": 1,
+        "text": "Son Goku is the main protagonist of the Dragon Ball series created by Akira Toriyama, known for his Saiyan heritage and extraordinary combat abilities.",
+        "reason": "Supplementary detail, duplicate context, or broad meme commentary not needed for the bounded factual hint"
+      },
+      {
+        "source_fact_index": 3,
+        "text": "The 'Bite → Transformation' narrative pattern is a common fictional trope in which a character gains powers or undergoes a major change after being bitten by an animal, monster, or other being.",
+        "reason": "Supplementary detail, duplicate context, or broad meme commentary not needed for the bounded factual hint"
+      }
+    ],
+    "origin": "adapted_selection_of_public_facts",
+    "human_rating": null
+  },
+  "dev-mb-0151": {
+    "source_id": 151,
+    "source_record_sha256": "13f4613a2d39e2187950e069cfe4a4a19818ab677659893999e2fe4a005726b6",
+    "source_fact_indices": [
+      1,
+      2
+    ],
+    "text": "In classical Chinese, the term '面刺' (miàn cì) means to frankly criticize someone's faults to their face.\nHistorically, Roman dictator Julius Caesar was assassinated on the Ides of March in 44 BC by a group of rebellious Roman senators who literally stabbed him to death.",
+    "preparation_note": "AI-assisted reading of source knowledge and target relation: retain independent definitions, fictional settings or facts; no image-to-punchline mapping is added. Source language is retained. This is not a human acceptance record.",
+    "excluded_facts": [
+      {
+        "source_fact_index": 0,
+        "text": "The classical Chinese phrase '能面刺寡人之过者，受上赏' comes from the text 'Zou Ji Satirizes the King of Qi to Accept Advice' and translates to 'He who can criticize my faults to my face will receive the highest reward'.",
+        "reason": "Supplementary detail, duplicate context, or broad meme commentary not needed for the bounded factual hint"
+      }
+    ],
+    "origin": "adapted_selection_of_public_facts",
+    "human_rating": null
+  },
+  "candidate-mb-0159": {
+    "source_id": 159,
+    "source_record_sha256": "8e9a90b2e120d304a401f1aa86d392c62113571ec15412e3efb335d50860771a",
+    "source_fact_indices": [
+      1,
+      2
+    ],
+    "text": "雪王是蜜雪冰城的官方卡通吉祥物形象，通常被描绘成戴着皇冠、拿着冰淇淋的雪人。\n东方明珠广播电视塔位于中国上海市浦东新区陆家嘴，是上海的地标性建筑之一。",
+    "preparation_note": "AI-assisted reading of source knowledge and target relation: retain independent definitions, fictional settings or facts; no image-to-punchline mapping is added. Source language is retained. This is not a human acceptance record.",
+    "excluded_facts": [
+      {
+        "source_fact_index": 0,
+        "text": "蜜雪冰城是起源于中国河南省的连锁茶饮和冰淇淋品牌，以价格亲民著称。",
+        "reason": "Supplementary detail, duplicate context, or broad meme commentary not needed for the bounded factual hint"
+      },
+      {
+        "source_fact_index": 3,
+        "text": "东方明珠塔集广播电视发射、旅游观光、餐饮娱乐等功能于一体，是重要的城市旅游景点。",
+        "reason": "Supplementary detail, duplicate context, or broad meme commentary not needed for the bounded factual hint"
+      }
+    ],
+    "origin": "adapted_selection_of_public_facts",
+    "human_rating": null
+  },
+  "candidate-mb-0166": {
+    "source_id": 166,
+    "source_record_sha256": "21760a16c766fdeb1b9bdc622941c0b9ec314f2c67d9929828f3170ee73f9695",
+    "source_fact_indices": [
+      0,
+      1
+    ],
+    "text": "在日本动漫与漫画中，常见的套路之一是角色在雨天发现被遗弃在纸箱中的小动物，并将其带回家收养，这一情节被称为“纸箱里待领养”与“捡回家”套路。\n莫妮卡是轻小说与动画《沉默魔女的秘密》（也有译作《沉默魔女的秘密》相关作品）中的角色之一，以性格腼腆、胆小、容易被误解而著称。",
+    "preparation_note": "AI-assisted reading of source knowledge and target relation: retain independent definitions, fictional settings or facts; no image-to-punchline mapping is added. Source language is retained. This is not a human acceptance record.",
+    "excluded_facts": [
+      {
+        "source_fact_index": 2,
+        "text": "莫妮卡常被描绘在可怜或惹人怜爱的处境中，这种人物塑造强化了其“需要被保护”的角色形象。",
+        "reason": "Supplementary detail, duplicate context, or broad meme commentary not needed for the bounded factual hint"
+      },
+      {
+        "source_fact_index": 3,
+        "text": "并向藤在作品中多次与流浪动物产生交集，其对待流浪动物的态度体现出角色内心的温柔与责任感。",
+        "reason": "Supplementary detail, duplicate context, or broad meme commentary not needed for the bounded factual hint"
+      }
+    ],
+    "origin": "adapted_selection_of_public_facts",
+    "human_rating": null
+  },
+  "candidate-mb-0176": {
+    "source_id": 176,
+    "source_record_sha256": "6c06689ddabc6a863fd47df4915d2dc518e09823b29fe3c26ffd465cf271c7dd",
+    "source_fact_indices": [
+      0,
+      1
+    ],
+    "text": "玛奇玛是《电锯人》中的主要角色之一，身份为公安对魔特别课所属的高级恶魔猎人，真实身份是掌握支配之力的支配之恶魔。\n在剧情设定中，玛奇玛关注的是作为“电锯人”的电次所承载的电锯恶魔力量，而不是电次作为普通少年的个体。",
+    "preparation_note": "AI-assisted reading of source knowledge and target relation: retain independent definitions, fictional settings or facts; no image-to-punchline mapping is added. Source language is retained. This is not a human acceptance record.",
+    "excluded_facts": [
+      {
+        "source_fact_index": 2,
+        "text": "在角色关系的设定里，玛奇玛对电锯之恶魔波奇塔有异常强烈的兴趣和执着，并试图通过电次与其接触和支配。",
+        "reason": "Supplementary detail, duplicate context, or broad meme commentary not needed for the bounded factual hint"
+      },
+      {
+        "source_fact_index": 3,
+        "text": "网络用语“配件才是本体”源于对某些商品的调侃，指商品本体反而不如随附配件更受关注或更有价值。",
+        "reason": "Names accessory-as-main-object punchline"
+      }
+    ],
+    "origin": "adapted_selection_of_public_facts",
+    "human_rating": null
+  },
+  "candidate-mb-0191": {
+    "source_id": 191,
+    "source_record_sha256": "097a46e5f3e47e462d6a7bfdc407135a5ec4ae62ceabae0cfd7734e17500d187",
+    "source_fact_indices": [
+      0,
+      1
+    ],
+    "text": "In 'The Mask', Stanley Ipkiss is depicted as a shy and timid bank clerk before encountering the magical mask.\nWithin the fiction of 'The Mask', the mask is a magical artifact that grants its wearer reality-bending powers and drastically alters their personality.",
+    "preparation_note": "AI-assisted reading of source knowledge and target relation: retain independent definitions, fictional settings or facts; no image-to-punchline mapping is added. Source language is retained. This is not a human acceptance record.",
+    "excluded_facts": [
+      {
+        "source_fact_index": 2,
+        "text": "在中文互联网语境中，“打工人格”常用来指人在职场或打工环境中表现出的与私下不同的职业化、克制或迎合型人格。",
+        "reason": "Supplementary detail, duplicate context, or broad meme commentary not needed for the bounded factual hint"
+      },
+      {
+        "source_fact_index": 3,
+        "text": "一些社会学与心理学讨论中会将“打工人格”视为个体在工作情境下出于生计或职业发展而形成的角色化自我表现。",
+        "reason": "Supplementary detail, duplicate context, or broad meme commentary not needed for the bounded factual hint"
+      }
+    ],
+    "origin": "adapted_selection_of_public_facts",
+    "human_rating": null
+  },
+  "candidate-mb-0192": {
+    "source_id": 192,
+    "source_record_sha256": "0f04d37ff43cd3169ae513222f38e98730d2f06fb6eb0284f827fbf19d4511d3",
+    "source_fact_indices": [
+      1,
+      2
+    ],
+    "text": "雀丘利·潘兰杞是《机动战士高达 水星的魔女》中的角色，昵称通常被称为“丘丘”（Chuchu）。\n雀丘利·潘兰杞在作品中是以粉色头发和两侧巨大圆形发髻为特征的学生兼机师，她的发型常被粉丝形容为像棉花糖。",
+    "preparation_note": "AI-assisted reading of source knowledge and target relation: retain independent definitions, fictional settings or facts; no image-to-punchline mapping is added. Source language is retained. This is not a human acceptance record.",
+    "excluded_facts": [
+      {
+        "source_fact_index": 0,
+        "text": "《机动战士高达 水星的魔女》是高达系列的电视动画作品，于2022年首播。",
+        "reason": "Supplementary detail, duplicate context, or broad meme commentary not needed for the bounded factual hint"
+      },
+      {
+        "source_fact_index": 3,
+        "text": "苏莱塔·墨丘利是《机动战士高达 水星的魔女》的女主角之一，来自水星。",
+        "reason": "Supplementary detail, duplicate context, or broad meme commentary not needed for the bounded factual hint"
+      }
+    ],
+    "origin": "adapted_selection_of_public_facts",
+    "human_rating": null
+  },
+  "candidate-mb-0204": {
+    "source_id": 204,
+    "source_record_sha256": "d5432a31da8a49799c7ed23dcd5ea3b96c651e367c68eebfe8c6398f3a4fdae7",
+    "source_fact_indices": [
+      0,
+      1
+    ],
+    "text": "In the smartphone industry, manufacturers increasingly add rear camera lenses on flagship models to promote new features, creating an expectation that 'better' equals 'more lenses'.\nApple's iPhone product line often emphasizes camera module changes and lens additions as a key selling point for new generations.",
+    "preparation_note": "AI-assisted reading of source knowledge and target relation: retain independent definitions, fictional settings or facts; no image-to-punchline mapping is added. Source language is retained. This is not a human acceptance record.",
+    "excluded_facts": [
+      {
+        "source_fact_index": 2,
+        "text": "The phrase '科技圈军备竞赛' (tech industry arms race) describes how tech companies continuously stack hardware specs to compete, often leading to consumer fatigue.",
+        "reason": "Supplementary detail, duplicate context, or broad meme commentary not needed for the bounded factual hint"
+      },
+      {
+        "source_fact_index": 3,
+        "text": "The concept of '挤牙膏' (squeezing toothpaste) is used by tech consumers to mock companies that release extremely minor, incremental upgrades instead of true innovation.",
+        "reason": "Supplementary detail, duplicate context, or broad meme commentary not needed for the bounded factual hint"
+      }
+    ],
+    "origin": "adapted_selection_of_public_facts",
+    "human_rating": null
+  },
+  "candidate-mb-0242": {
+    "source_id": 242,
+    "source_record_sha256": "c249edaec885e0110abdbddf6d634695ed9da4c5ba82f679730c736e2543f5b0",
+    "source_fact_indices": [
+      0,
+      2
+    ],
+    "text": "Isekai is a genre of Japanese anime, manga, and light novels in which characters are transported or reincarnated into another world, often a fantasy setting.\nDeath by being hit by a truck has become a well-known cliché plot device in isekai-themed Japanese light novels, manga, and anime.",
+    "preparation_note": "AI-assisted reading of source knowledge and target relation: retain independent definitions, fictional settings or facts; no image-to-punchline mapping is added. Source language is retained. This is not a human acceptance record.",
+    "excluded_facts": [
+      {
+        "source_fact_index": 1,
+        "text": "In many isekai works, the protagonist's transition to another world is triggered by their death in the real world.",
+        "reason": "Supplementary detail, duplicate context, or broad meme commentary not needed for the bounded factual hint"
+      }
+    ],
+    "origin": "adapted_selection_of_public_facts",
+    "human_rating": null
+  },
+  "candidate-mb-0250": {
+    "source_id": 250,
+    "source_record_sha256": "10fbf5d0d558c1c802fe40ab85d9ffd8721654fa4c54fbde9d715e6c06f4e839",
+    "source_fact_indices": [
+      0,
+      1
+    ],
+    "text": "In 'Puella Magi Madoka Magica', Homura Akemi is a quiet, aloof student who appears cold and distant.\nHomura Akemi famously utilizes a massive hidden arsenal of modern firearms and explosives in combat.",
+    "preparation_note": "AI-assisted reading of source knowledge and target relation: retain independent definitions, fictional settings or facts; no image-to-punchline mapping is added. Source language is retained. This is not a human acceptance record.",
+    "excluded_facts": [
+      {
+        "source_fact_index": 2,
+        "text": "The phrase 'quiet kid' is an internet meme/stereotype humorously or darkly portraying introverted students as secretly dangerous, often implying they are heavily armed.",
+        "reason": "Explains the quiet-kid hidden-weapon stereotype used as the target joke"
+      }
+    ],
+    "origin": "adapted_selection_of_public_facts",
+    "human_rating": null
+  },
+  "candidate-mb-0281": {
+    "source_id": 281,
+    "source_record_sha256": "1e566b8e18ab38a1ba7fb57545d5a55d0749a6dc04f61013e89c0e3c3691af40",
+    "source_fact_indices": [
+      0,
+      2
+    ],
+    "text": "In Chinese battle royale gaming culture (like PUBG), '成盒' (becoming a box) means a player has been killed and turned into a loot box.\nCalling out compass directions (e.g., '185方向') is standard tactical communication in team-based shooter games to indicate enemy positions.",
+    "preparation_note": "AI-assisted reading of source knowledge and target relation: retain independent definitions, fictional settings or facts; no image-to-punchline mapping is added. Source language is retained. This is not a human acceptance record.",
+    "excluded_facts": [
+      {
+        "source_fact_index": 1,
+        "text": "The term '大佬' is Chinese internet slang for a highly skilled or respected player.",
+        "reason": "Supplementary detail, duplicate context, or broad meme commentary not needed for the bounded factual hint"
+      }
+    ],
+    "origin": "adapted_selection_of_public_facts",
+    "human_rating": null
+  },
+  "candidate-mb-0304": {
+    "source_id": 304,
+    "source_record_sha256": "0ddfc53b19863a943642405130cc95acc0d478a1a0b9a2912ed61898ace12414",
+    "source_fact_indices": [
+      0,
+      1
+    ],
+    "text": "在《进击的巨人》背景设定中，超大型巨人是能破坏城墙、带来末日般恐惧的毁灭性怪物。\n兽之巨人在原作设定中浑身覆盖浓密毛发，类似巨大的猿猴。",
+    "preparation_note": "AI-assisted reading of source knowledge and target relation: retain independent definitions, fictional settings or facts; no image-to-punchline mapping is added. Source language is retained. This is not a human acceptance record.",
+    "excluded_facts": [],
+    "origin": "adapted_selection_of_public_facts",
+    "human_rating": null
+  },
+  "candidate-mb-0313": {
+    "source_id": 313,
+    "source_record_sha256": "e6385d9a24ed407577c4913fc5d35f8fbbbe3babf8f911da401c0405ff430d45",
+    "source_fact_indices": [
+      0,
+      1
+    ],
+    "text": "Domestic cats (Felis catus) are often kept as companion animals and are known for their agility, curiosity, and ability to squeeze into small or unusual spaces.\nIntroversion is a personality trait characterized by a preference for solitary activities, lower need for social stimulation, and a tendency to feel drained after prolonged social interaction.",
+    "preparation_note": "AI-assisted reading of source knowledge and target relation: retain independent definitions, fictional settings or facts; no image-to-punchline mapping is added. Source language is retained. This is not a human acceptance record.",
+    "excluded_facts": [
+      {
+        "source_fact_index": 2,
+        "text": "Social anxiety disorder is a mental health condition marked by intense fear or anxiety in social situations where a person may be exposed to possible scrutiny by others.",
+        "reason": "Supplementary detail, duplicate context, or broad meme commentary not needed for the bounded factual hint"
+      },
+      {
+        "source_fact_index": 3,
+        "text": "Many people report experiencing mild social discomfort or avoidance behaviors when unexpectedly encountering acquaintances in public places such as supermarkets.",
+        "reason": "Supplementary detail, duplicate context, or broad meme commentary not needed for the bounded factual hint"
+      }
+    ],
+    "origin": "adapted_selection_of_public_facts",
+    "human_rating": null
+  },
+  "dev-mb-0330": {
+    "source_id": 330,
+    "source_record_sha256": "e8a71ac09634b96774cd7ed3afcace8f30d97fda99089e0742908c1f028016e1",
+    "source_fact_indices": [
+      0,
+      1
+    ],
+    "text": "“当你用一根手指指责别人时，有三根手指指向自己”是一句中文常见格言，用来提醒人在批评他人之前应当自省。\n“乌鸦哥”是香港电影《古惑仔》系列中由张耀扬饰演的反派角色，形象狂妄、乖张，常以嚣张的姿态示人。",
+    "preparation_note": "AI-assisted reading of source knowledge and target relation: retain independent definitions, fictional settings or facts; no image-to-punchline mapping is added. Source language is retained. This is not a human acceptance record.",
+    "excluded_facts": [
+      {
+        "source_fact_index": 2,
+        "text": "在华语互联网语境中，“反鸡汤”指的是与传统“心灵鸡汤”式励志语录相对的表达方式，通常以冷峻、直白甚至消极的语气看待现实问题。",
+        "reason": "Supplementary detail, duplicate context, or broad meme commentary not needed for the bounded factual hint"
+      },
+      {
+        "source_fact_index": 3,
+        "text": "“心灵鸡汤”一词在中文语境中常用来指代那些试图以简洁句式提供心理安慰或励志鼓励的文字或语录。",
+        "reason": "Supplementary detail, duplicate context, or broad meme commentary not needed for the bounded factual hint"
+      }
+    ],
+    "origin": "adapted_selection_of_public_facts",
+    "human_rating": null
+  },
+  "candidate-mb-0333": {
+    "source_id": 333,
+    "source_record_sha256": "de2c2c2edc17f6037501284c37744e404d95653a3b3889dac690718b1b3c4f67",
+    "source_fact_indices": [
+      1,
+      2
+    ],
+    "text": "In the Mainland China release, Mickey Mouse Clubhouse is officially translated as 《米奇妙妙屋》, literally meaning \"Mickey's wonderful house\".\nA rat trap is a mechanical or adhesive device designed to capture or kill rats and other small rodents, typically for the purposes of pest control.",
+    "preparation_note": "AI-assisted reading of source knowledge and target relation: retain independent definitions, fictional settings or facts; no image-to-punchline mapping is added. Source language is retained. This is not a human acceptance record.",
+    "excluded_facts": [
+      {
+        "source_fact_index": 0,
+        "text": "The series Mickey Mouse Clubhouse features Mickey Mouse and his friends as they engage in problem-solving adventures using basic concepts of math and logic.",
+        "reason": "Supplementary detail, duplicate context, or broad meme commentary not needed for the bounded factual hint"
+      },
+      {
+        "source_fact_index": 3,
+        "text": "Common types of rat traps include snap traps, electronic traps, live-catch cages, and glue boards, each using different mechanisms to restrain or kill rodents.",
+        "reason": "Supplementary detail, duplicate context, or broad meme commentary not needed for the bounded factual hint"
+      }
+    ],
+    "origin": "adapted_selection_of_public_facts",
+    "human_rating": null
+  },
+  "candidate-mb-0372": {
+    "source_id": 372,
+    "source_record_sha256": "fb460cdb8eb16e8027cdba2037d6963937c09d6c65aaecbd1f295d4e535efef2",
+    "source_fact_indices": [
+      0,
+      1
+    ],
+    "text": "在《魔法少女小圆》中，契约的代价是少女的灵魂被抽出并封印在名为“灵魂宝石”（Soul Gem）的宝石状物体中。\n灵魂宝石在作品中通常以戒指、胸针等形式佩戴，是魔法少女变身和使用魔法力量的核心媒介。",
+    "preparation_note": "AI-assisted reading of source knowledge and target relation: retain independent definitions, fictional settings or facts; no image-to-punchline mapping is added. Source language is retained. This is not a human acceptance record.",
+    "excluded_facts": [
+      {
+        "source_fact_index": 2,
+        "text": "在《魔法少女小圆》的世界观中，灵魂宝石就是魔法少女本人的灵魂与真正意义上的“身体”所在。",
+        "reason": "Supplementary detail, duplicate context, or broad meme commentary not needed for the bounded factual hint"
+      },
+      {
+        "source_fact_index": 3,
+        "text": "在设定中，当灵魂宝石完全被绝望与污秽侵蚀时，魔法少女会崩坏并转化为“魔女”。",
+        "reason": "Supplementary detail, duplicate context, or broad meme commentary not needed for the bounded factual hint"
+      }
+    ],
+    "origin": "adapted_selection_of_public_facts",
+    "human_rating": null
+  },
+  "candidate-mb-0405": {
+    "source_id": 405,
+    "source_record_sha256": "cff3065ded76c649b0a4df8cf62c96297f4699c142ccc495597b8df6e675ad91",
+    "source_fact_indices": [
+      1,
+      2
+    ],
+    "text": "普罗修特是《JOJO的奇妙冒险：黄金之风》中的反派替身使者，隶属于组织暗杀小队。\n普罗修特在作品中性格冷酷果断，同时对搭档贝西具有明显的师徒式关照和教导关系。",
+    "preparation_note": "AI-assisted reading of source knowledge and target relation: retain independent definitions, fictional settings or facts; no image-to-punchline mapping is added. Source language is retained. This is not a human acceptance record.",
+    "excluded_facts": [
+      {
+        "source_fact_index": 0,
+        "text": "《JOJO的奇妙冒险：黄金之风》是日本漫画家荒木飞吕彦创作的《JOJO的奇妙冒险》第五部，故事发生在意大利，讲述乔鲁诺·乔巴拿在黑帮中崛起的经历。",
+        "reason": "Supplementary detail, duplicate context, or broad meme commentary not needed for the bounded factual hint"
+      },
+      {
+        "source_fact_index": 3,
+        "text": "贝西是《JOJO的奇妙冒险：黄金之风》中的替身使者，同样隶属于暗杀小队，是普罗修特的搭档。",
+        "reason": "Supplementary detail, duplicate context, or broad meme commentary not needed for the bounded factual hint"
+      }
+    ],
+    "origin": "adapted_selection_of_public_facts",
+    "human_rating": null
+  },
+  "candidate-mb-0432": {
+    "source_id": 432,
+    "source_record_sha256": "8407dd1dbf69348588968a54fc11d3d5fed5f42b0539b28af4273f7234c09c4e",
+    "source_fact_indices": [
+      0,
+      2
+    ],
+    "text": "Bruce Wayne's origin story is defined by the murder of his parents, Thomas and Martha Wayne, during his childhood, which motivates his war on crime.\nThe loss of her magically-created children is a pivotal event in Wanda Maximoff's storyline in the Marvel Cinematic Universe and contributes significantly to her emotional breakdown.",
+    "preparation_note": "AI-assisted reading of source knowledge and target relation: retain independent definitions, fictional settings or facts; no image-to-punchline mapping is added. Source language is retained. This is not a human acceptance record.",
+    "excluded_facts": [
+      {
+        "source_fact_index": 1,
+        "text": "In the Marvel Cinematic Universe, Wanda Maximoff creates twin sons, Billy and Tommy, through her reality-warping powers in the series 'WandaVision'.",
+        "reason": "Supplementary detail, duplicate context, or broad meme commentary not needed for the bounded factual hint"
+      },
+      {
+        "source_fact_index": 3,
+        "text": "Batman belongs to the DC Comics continuity, while Wanda Maximoff belongs to the Marvel Comics continuity, which are separate fictional universes owned by different companies.",
+        "reason": "Supplementary detail, duplicate context, or broad meme commentary not needed for the bounded factual hint"
+      }
+    ],
+    "origin": "adapted_selection_of_public_facts",
+    "human_rating": null
+  },
+  "candidate-mb-0498": {
+    "source_id": 498,
+    "source_record_sha256": "fb3699c62e35a5538d7b2375b163d00742a7813c805150b7d28cc87c42792f56",
+    "source_fact_indices": [
+      0
+    ],
+    "text": "Within 'Spy × Family', Yor Forger is canonically exceptionally skilled in assassination but notably inept at ordinary domestic tasks, especially cooking.",
+    "preparation_note": "AI-assisted reading of source knowledge and target relation: retain independent definitions, fictional settings or facts; no image-to-punchline mapping is added. Source language is retained. This is not a human acceptance record.",
+    "excluded_facts": [
+      {
+        "source_fact_index": 1,
+        "text": "There is an internet joke where standard cooking instructions involving 'cups' (units of volume) are absurdly misinterpreted by placing physical drinking cups directly into the cooking pot.",
+        "reason": "Directly explains the cups-unit versus physical-cups misreading"
+      }
+    ],
+    "origin": "adapted_selection_of_public_facts",
+    "human_rating": null
+  },
+  "candidate-mb-0500": {
+    "source_id": 500,
+    "source_record_sha256": "90425950d517dedc2b4b951b46b39f0761ac58d865635328496d05fcf0bf62c0",
+    "source_fact_indices": [
+      1,
+      2
+    ],
+    "text": "吴京是中国内地男演员、导演和制片人，以动作片和爱国题材电影著称。\n普通话水平测试是中国大陆用于评定公民普通话（现代标准汉语）口语水平的标准化考试。",
+    "preparation_note": "AI-assisted reading of source knowledge and target relation: retain independent definitions, fictional settings or facts; no image-to-punchline mapping is added. Source language is retained. This is not a human acceptance record.",
+    "excluded_facts": [
+      {
+        "source_fact_index": 0,
+        "text": "《战狼2》是由吴京自导自演的一部中国动作战争片，2017年在中国内地上映并获得极高票房。",
+        "reason": "Supplementary detail, duplicate context, or broad meme commentary not needed for the bounded factual hint"
+      },
+      {
+        "source_fact_index": 3,
+        "text": "普通话水平测试合格后会颁发相应等级的《普通话水平测试等级证书》，在一些教师、公务员和播音主持等职业中具有资格参考作用。",
+        "reason": "Supplementary detail, duplicate context, or broad meme commentary not needed for the bounded factual hint"
+      }
+    ],
+    "origin": "adapted_selection_of_public_facts",
+    "human_rating": null
+  },
+  "candidate-mb-0544": {
+    "source_id": 544,
+    "source_record_sha256": "d2fc875a4fafdb574f162d17360fb8295bde9fd0e5e0c2eb23b343922aa958bf",
+    "source_fact_indices": [
+      1,
+      2
+    ],
+    "text": "在《一拳超人》的设定中，埼玉因为过度训练而脱发，成为一个彻底的光头形象，这是角色最显著的外观特征之一。\n拿尼加是寄宿在亚路嘉·揍敌客体内的神秘实体，拥有实现愿望的能力。",
+    "preparation_note": "AI-assisted reading of source knowledge and target relation: retain independent definitions, fictional settings or facts; no image-to-punchline mapping is added. Source language is retained. This is not a human acceptance record.",
+    "excluded_facts": [
+      {
+        "source_fact_index": 0,
+        "text": "埼玉是日本漫画《一拳超人》中的主角，以通过艰苦训练获得无与伦比的战斗力而著称。",
+        "reason": "Supplementary detail, duplicate context, or broad meme commentary not needed for the bounded factual hint"
+      },
+      {
+        "source_fact_index": 3,
+        "text": "在《全职猎人》中，拿尼加可以实现几乎任何愿望，但在实现愿望前会向他人提出数个请求。",
+        "reason": "Supplementary detail, duplicate context, or broad meme commentary not needed for the bounded factual hint"
+      }
+    ],
+    "origin": "adapted_selection_of_public_facts",
+    "human_rating": null
+  },
+  "candidate-mb-0551": {
+    "source_id": 551,
+    "source_record_sha256": "3704d8d13ce57bcd332488b96b7fb54c8b273ac6365d9936ae7a0681ebc55e4f",
+    "source_fact_indices": [
+      0,
+      2
+    ],
+    "text": "在《哈利·波特》系列中，伏地魔成年后的形象以苍白的皮肤、猩红色的眼睛和扁平、蛇状的脸部特征为标志，其中包括几乎没有明显的鼻子，只剩下两个鼻孔。\n在《木偶奇遇记》中，匹诺曹每当说谎时，他的木制鼻子就会变长，这一设定成为该角色最广为人知的特征之一。",
+    "preparation_note": "AI-assisted reading of source knowledge and target relation: retain independent definitions, fictional settings or facts; no image-to-punchline mapping is added. Source language is retained. This is not a human acceptance record.",
+    "excluded_facts": [
+      {
+        "source_fact_index": 1,
+        "text": "匹诺曹是意大利作家卡洛·科洛迪创作的儿童文学作品《木偶奇遇记》中的木偶主人公。",
+        "reason": "Supplementary detail, duplicate context, or broad meme commentary not needed for the bounded factual hint"
+      },
+      {
+        "source_fact_index": 3,
+        "text": "《木偶奇遇记》最初于1881年以连载形式发表，后来结集出版，被视为世界儿童文学经典之一。",
+        "reason": "Supplementary detail, duplicate context, or broad meme commentary not needed for the bounded factual hint"
+      }
+    ],
+    "origin": "adapted_selection_of_public_facts",
+    "human_rating": null
+  },
+  "dev-mb-0576": {
+    "source_id": 576,
+    "source_record_sha256": "ca9cde549d352e953ec9a43294626f7b3d199ed9fc76ec0170b55d5d742126bf",
+    "source_fact_indices": [
+      0
+    ],
+    "text": "In international and cryptocurrency markets, a red line or candlestick (大阴线) represents a decline in asset prices.",
+    "preparation_note": "AI-assisted reading of source knowledge and target relation: retain independent definitions, fictional settings or facts; no image-to-punchline mapping is added. Source language is retained. This is not a human acceptance record.",
+    "excluded_facts": [
+      {
+        "source_fact_index": 1,
+        "text": "The phrase '跌破地板' (dropping through the floor) is slang for a catastrophic price drop breaking through strong support levels.",
+        "reason": "Supplementary detail, duplicate context, or broad meme commentary not needed for the bounded factual hint"
+      },
+      {
+        "source_fact_index": 2,
+        "text": "'瀑布行情' (waterfall market) or flash crash describes a sudden, vertical drop in financial markets that often liquidates traders' positions.",
+        "reason": "Supplementary detail, duplicate context, or broad meme commentary not needed for the bounded factual hint"
+      }
+    ],
+    "origin": "adapted_selection_of_public_facts",
+    "human_rating": null
+  },
+  "candidate-mb-0678": {
+    "source_id": 678,
+    "source_record_sha256": "a1dccb5b08181a3ea907afe942fddaece6ef1344571281cfa393229b5481afa3",
+    "source_fact_indices": [
+      1,
+      3
+    ],
+    "text": "若陀龙王在《原神》的背景故事中曾与岩神摩拉克斯交好，后因立场分歧与记忆衰退而反目成仇，并被摩拉克斯镇压封印。\n在《原神》的过场剧情与台词中，若陀龙王对摩拉克斯心怀怨恨，认为自己遭到背叛，因而多次表现出要向摩拉克斯清算旧账的意图。",
+    "preparation_note": "AI-assisted reading of source knowledge and target relation: retain independent definitions, fictional settings or facts; no image-to-punchline mapping is added. Source language is retained. This is not a human acceptance record.",
+    "excluded_facts": [
+      {
+        "source_fact_index": 0,
+        "text": "在游戏《原神》中，若陀龙王是一位具有强大岩元素力量的远古龙形魔神级存在，是层岩巨渊封印地下的世界 Boss 之一。",
+        "reason": "Specific location claim is unnecessary and potentially inaccurate; use relationship/backstory instead"
+      },
+      {
+        "source_fact_index": 2,
+        "text": "在《原神》的游戏战斗中，若陀龙王拥有多阶段形态与能切换元素属性的机制，被视为高难度 Boss 战之一。",
+        "reason": "Supplementary detail, duplicate context, or broad meme commentary not needed for the bounded factual hint"
+      }
+    ],
+    "origin": "adapted_selection_of_public_facts",
+    "human_rating": null
+  },
+  "candidate-mb-0692": {
+    "source_id": 692,
+    "source_record_sha256": "ed74d9609c963e3e23e7f9492b3f90e0e79b0af78810e9c2c7afaa60a5e968b2",
+    "source_fact_indices": [
+      1,
+      2
+    ],
+    "text": "The basic zombie, often referred to as the \"ordinary\" or \"regular\" zombie in Plants vs. Zombies, slowly advances in a straight line and consumes plants that block its path.\nThe game field in Plants vs. Zombies is typically represented as a grid composed of several horizontal lanes, commonly five lanes on the standard daytime front yard level.",
+    "preparation_note": "AI-assisted reading of source knowledge and target relation: retain independent definitions, fictional settings or facts; no image-to-punchline mapping is added. Source language is retained. This is not a human acceptance record.",
+    "excluded_facts": [
+      {
+        "source_fact_index": 0,
+        "text": "Plants vs. Zombies is a tower defense video game developed and originally published by PopCap Games, in which players place various types of plants to prevent waves of zombies from reaching their house.",
+        "reason": "Supplementary detail, duplicate context, or broad meme commentary not needed for the bounded factual hint"
+      },
+      {
+        "source_fact_index": 3,
+        "text": "The concept of \"using 100% of the brain\" is a popular pseudoscientific trope in science fiction and popular culture, often associated with the notion that humans normally use only a small fraction of their brain capacity.",
+        "reason": "Supplementary detail, duplicate context, or broad meme commentary not needed for the bounded factual hint"
+      }
+    ],
+    "origin": "adapted_selection_of_public_facts",
+    "human_rating": null
+  },
+  "candidate-mb-0708": {
+    "source_id": 708,
+    "source_record_sha256": "a865e7b1a73c41f398896153e1ad6654868309c912b3d8d9c78199242f31f7c1",
+    "source_fact_indices": [
+      0
+    ],
+    "text": "陆家嘴三件套通常指位于中国上海浦东新区陆家嘴金融贸易区的三座超高层摩天大楼：上海中心大厦、上海环球金融中心和金茂大厦。",
+    "preparation_note": "AI-assisted reading of source knowledge and target relation: retain independent definitions, fictional settings or facts; no image-to-punchline mapping is added. Source language is retained. This is not a human acceptance record.",
+    "excluded_facts": [
+      {
+        "source_fact_index": 1,
+        "text": "陆家嘴是上海的重要金融商务区，聚集了大量银行、证券公司和跨国企业总部，是中国现代城市天际线的代表区域之一。",
+        "reason": "Supplementary detail, duplicate context, or broad meme commentary not needed for the bounded factual hint"
+      },
+      {
+        "source_fact_index": 2,
+        "text": "上海中心大厦高约632米，是中国已建成高度最高的摩天大楼之一，也是陆家嘴三件套中最高的一座。",
+        "reason": "Supplementary detail, duplicate context, or broad meme commentary not needed for the bounded factual hint"
+      },
+      {
+        "source_fact_index": 3,
+        "text": "上海环球金融中心因顶部的梯形开孔造型被大众昵称为“开瓶器”，是一座集办公、酒店和观光于一体的超高层建筑。",
+        "reason": "Supplementary detail, duplicate context, or broad meme commentary not needed for the bounded factual hint"
+      }
+    ],
+    "origin": "adapted_selection_of_public_facts",
+    "human_rating": null
+  },
+  "candidate-mb-0714": {
+    "source_id": 714,
+    "source_record_sha256": "0446cbc575122fda2f338dcd1a3ee18ee7c56c1823167d3f425860546272a7e4",
+    "source_fact_indices": [
+      0,
+      3
+    ],
+    "text": "佩恩（Pain）是日本漫画和动画作品《火影忍者》中的重要反派角色之一，隶属于犯罪组织“晓”。\n佩恩在发动大规模神罗天征时，会漂浮在高空，以便将斥力覆盖更广范围，这一场景在作品中极具标志性。",
+    "preparation_note": "AI-assisted reading of source knowledge and target relation: retain independent definitions, fictional settings or facts; no image-to-punchline mapping is added. Source language is retained. This is not a human acceptance record.",
+    "excluded_facts": [
+      {
+        "source_fact_index": 1,
+        "text": "神罗天征（Shinra Tensei）是佩恩使用的一种强力忍术，属于通过轮回眼发动的万有引力与斥力类能力。",
+        "reason": "Supplementary detail, duplicate context, or broad meme commentary not needed for the bounded factual hint"
+      },
+      {
+        "source_fact_index": 2,
+        "text": "在故事情节中，佩恩曾使用大范围的神罗天征摧毁木叶隐村，造成极为严重的破坏。",
+        "reason": "Supplementary detail, duplicate context, or broad meme commentary not needed for the bounded factual hint"
+      }
+    ],
+    "origin": "adapted_selection_of_public_facts",
+    "human_rating": null
+  },
+  "candidate-mb-0717": {
+    "source_id": 717,
+    "source_record_sha256": "7d20821e4d3e871cf6e6201b5116b713cb40494e8315f6775a2436a09a1aa3e5",
+    "source_fact_indices": [
+      0,
+      1
+    ],
+    "text": "Pokémon Go is a location-based augmented reality mobile game released in 2016 by Niantic in collaboration with Nintendo and The Pokémon Company.\nIn Pokémon Go, players use their smartphones' GPS and camera to locate, encounter, and capture virtual creatures called Pokémon that are superimposed onto the real-world environment.",
+    "preparation_note": "AI-assisted reading of source knowledge and target relation: retain independent definitions, fictional settings or facts; no image-to-punchline mapping is added. Source language is retained. This is not a human acceptance record.",
+    "excluded_facts": [
+      {
+        "source_fact_index": 2,
+        "text": "Pokémon Go became a global cultural phenomenon shortly after its release, leading to widespread public gatherings of players in parks, streets, and other landmarks.",
+        "reason": "Supplementary detail, duplicate context, or broad meme commentary not needed for the bounded factual hint"
+      }
+    ],
+    "origin": "adapted_selection_of_public_facts",
+    "human_rating": null
+  },
+  "dev-mb-0750": {
+    "source_id": 750,
+    "source_record_sha256": "3004d28dba188c47b2c644318ee0a9340c955ffcf692eb70b202b48fefea5050",
+    "source_fact_indices": [
+      0,
+      2
+    ],
+    "text": "在现代汉语中，“敞开心扉”是一个常用比喻，指的是向他人袒露真实想法和情感、表现出情感上的开放与信任。\n仙人掌是一类多肉植物，通常全株布满坚硬尖刺，这些刺能够减少水分蒸发并起到防御作用。",
+    "preparation_note": "AI-assisted reading of source knowledge and target relation: retain independent definitions, fictional settings or facts; no image-to-punchline mapping is added. Source language is retained. This is not a human acceptance record.",
+    "excluded_facts": [
+      {
+        "source_fact_index": 1,
+        "text": "门在建筑学和日常生活中通常被视为内外空间的边界和屏障，用于控制进出和保护隐私与安全。",
+        "reason": "Supplementary detail, duplicate context, or broad meme commentary not needed for the bounded factual hint"
+      },
+      {
+        "source_fact_index": 3,
+        "text": "仙人掌的刺如果刺入皮肤会引起疼痛，因此在园艺和室内摆放时需要小心接触。",
+        "reason": "Supplementary detail, duplicate context, or broad meme commentary not needed for the bounded factual hint"
+      }
+    ],
+    "origin": "adapted_selection_of_public_facts",
+    "human_rating": null
+  },
+  "candidate-mb-0761": {
+    "source_id": 761,
+    "source_record_sha256": "15f1e18eded28950bf09bc985bf45adfa6962c7dc41a10e4a855e9e250d7d8dd",
+    "source_fact_indices": [
+      0,
+      1
+    ],
+    "text": "Pokémon GO is an augmented reality mobile game developed by Niantic in collaboration with Nintendo and The Pokémon Company, released in July 2016.\nIn Pokémon GO, players use mobile devices with GPS to locate, capture, train, and battle virtual creatures called Pokémon that appear in real-world locations.",
+    "preparation_note": "AI-assisted reading of source knowledge and target relation: retain independent definitions, fictional settings or facts; no image-to-punchline mapping is added. Source language is retained. This is not a human acceptance record.",
+    "excluded_facts": [
+      {
+        "source_fact_index": 2,
+        "text": "Pokémon in Pokémon GO are captured using virtual items called Poké Balls, which are depicted as red and white spherical devices.",
+        "reason": "Supplementary detail, duplicate context, or broad meme commentary not needed for the bounded factual hint"
+      },
+      {
+        "source_fact_index": 3,
+        "text": "Following its release, Pokémon GO became a global cultural phenomenon, drawing large crowds of players to specific locations to catch rare Pokémon and participate in in-game events.",
+        "reason": "Supplementary detail, duplicate context, or broad meme commentary not needed for the bounded factual hint"
+      }
+    ],
+    "origin": "adapted_selection_of_public_facts",
+    "human_rating": null
+  },
+  "candidate-mb-0788": {
+    "source_id": 788,
+    "source_record_sha256": "611550cf9590555d980425b471532dfcda181bd91da9c00dae784e89a46b5c63",
+    "source_fact_indices": [
+      0,
+      1,
+      3
+    ],
+    "text": "景元在《崩坏：星穹铁道》中的立绘和建模设计有长发垂落遮挡一只眼睛的特征。\n刃在《崩坏：星穹铁道》中的角色形象常被描绘为身上缠有绷带，部分遮挡面部与一只眼睛。\n在标准视力检查中，被检查者通常需要用遮眼板或手遮住一只眼睛，以分别测试双眼视力。",
+    "preparation_note": "AI-assisted reading of source knowledge and target relation: retain independent definitions, fictional settings or facts; no image-to-punchline mapping is added. Source language is retained. This is not a human acceptance record.",
+    "excluded_facts": [
+      {
+        "source_fact_index": 2,
+        "text": "娜塔莎是《崩坏：星穹铁道》中贝洛伯格下城区的医生角色，同时也是孤儿院的负责人之一。",
+        "reason": "Supplementary detail, duplicate context, or broad meme commentary not needed for the bounded factual hint"
+      }
+    ],
+    "origin": "adapted_selection_of_public_facts",
+    "human_rating": null
+  },
+  "candidate-mb-0831": {
+    "source_id": 831,
+    "source_record_sha256": "7a271ca3a5b26126817d80356a0a90de15be1fe13d89e4408b00662c38f93e99",
+    "source_fact_indices": [
+      2,
+      3
+    ],
+    "text": "尤里·布莱尔是《间谍过家家》中的配角，是约尔的亲弟弟，表面职业为外交官，真实身份是秘密警察组织“国家保安局”的成员。\n在《间谍过家家》中，尤里·布莱尔被设定为对其姐姐约尔有极端的依恋与保护欲，经常表现出强烈的“姐控”特征。",
+    "preparation_note": "AI-assisted reading of source knowledge and target relation: retain independent definitions, fictional settings or facts; no image-to-punchline mapping is added. Source language is retained. This is not a human acceptance record.",
+    "excluded_facts": [
+      {
+        "source_fact_index": 0,
+        "text": "阿尼亚·福杰是《间谍过家家》中的女童角色，拥有读心能力，是洛伊德为执行任务而收养的孤儿。",
+        "reason": "Supplementary detail, duplicate context, or broad meme commentary not needed for the bounded factual hint"
+      },
+      {
+        "source_fact_index": 1,
+        "text": "邦德·福杰是《间谍过家家》中的狗，具有预知未来的能力，后来被福杰一家收养。",
+        "reason": "Supplementary detail, duplicate context, or broad meme commentary not needed for the bounded factual hint"
+      }
+    ],
+    "origin": "adapted_selection_of_public_facts",
+    "human_rating": null
+  },
+  "candidate-mb-0872": {
+    "source_id": 872,
+    "source_record_sha256": "b55e106f986afc248ce43f60487cb83523798a4049b599565ac8b214b9dc773f",
+    "source_fact_indices": [
+      0,
+      1
+    ],
+    "text": "柳莺是一类小型鸣禽，隶属于雀形目莺科柳莺属，许多物种在外观上极为相似，被认为是鸟类观测中较难鉴别的类群之一。\n鸟类图鉴是一种以图像和文字相结合的方式系统介绍各种鸟类特征的参考书，用于帮助读者根据外形、羽色、体型等特征识别鸟种。",
+    "preparation_note": "AI-assisted reading of source knowledge and target relation: retain independent definitions, fictional settings or facts; no image-to-punchline mapping is added. Source language is retained. This is not a human acceptance record.",
+    "excluded_facts": [
+      {
+        "source_fact_index": 2,
+        "text": "在中文里，“请认清自己”是一种劝诫性表达，用来提醒他人对自己的处境、能力或身份有清醒的认识。",
+        "reason": "Supplementary detail, duplicate context, or broad meme commentary not needed for the bounded factual hint"
+      }
+    ],
+    "origin": "adapted_selection_of_public_facts",
+    "human_rating": null
+  },
+  "candidate-mb-0901": {
+    "source_id": 901,
+    "source_record_sha256": "12d28c529b352d77595bb606fd5eb1da64a7e722cb7424b11d1e06996bb624b3",
+    "source_fact_indices": [
+      0,
+      2
+    ],
+    "text": "在中国和其他华语地区，装有现金的红包（“红包”或“红封包”）常用作婚礼、春节和其他庆祝活动中的礼金形式。\n伍佰的艺名写作“伍佰”，在汉语中与数字“五百”的读音相同。",
+    "preparation_note": "AI-assisted reading of source knowledge and target relation: retain independent definitions, fictional settings or facts; no image-to-punchline mapping is added. Source language is retained. This is not a human acceptance record.",
+    "excluded_facts": [
+      {
+        "source_fact_index": 1,
+        "text": "“两千”在现代汉语口语中常用来指代金额两千元人民币或新台币等货币单位。",
+        "reason": "Supplementary detail, duplicate context, or broad meme commentary not needed for the bounded factual hint"
+      },
+      {
+        "source_fact_index": 3,
+        "text": "“谐音梗”是汉语网络文化中常见的一种语言现象，指利用发音相同或相近的词语制造双关或戏谑效果。",
+        "reason": "Supplementary detail, duplicate context, or broad meme commentary not needed for the bounded factual hint"
+      }
+    ],
+    "origin": "adapted_selection_of_public_facts",
+    "human_rating": null
+  },
+  "dev-mb-0903": {
+    "source_id": 903,
+    "source_record_sha256": "7955576fd1206827483abccc24253d7322474c94a22c3cd1fffd72450d920f57",
+    "source_fact_indices": [
+      0,
+      1
+    ],
+    "text": "In China, improper parking such as occupying multiple parking spaces is widely criticized as a form of uncivilized driving behavior.\n理想汽车（Li Auto）是一家成立于2015年的中国新能源车企，主要生产增程式与纯电动智能汽车。",
+    "preparation_note": "AI-assisted reading of source knowledge and target relation: retain independent definitions, fictional settings or facts; no image-to-punchline mapping is added. Source language is retained. This is not a human acceptance record.",
+    "excluded_facts": [
+      {
+        "source_fact_index": 2,
+        "text": "理想汽车的目标客户群体以中国城市中的中产家庭为主，车型设计通常强调空间、舒适性和智能配置。",
+        "reason": "Supplementary detail, duplicate context, or broad meme commentary not needed for the bounded factual hint"
+      },
+      {
+        "source_fact_index": 3,
+        "text": "在中国互联网文化中，部分汽车品牌的车主群体会被赋予固定印象或刻板印象，这类现象被统称为“车主刻板印象”。",
+        "reason": "Supplementary detail, duplicate context, or broad meme commentary not needed for the bounded factual hint"
+      }
+    ],
+    "origin": "adapted_selection_of_public_facts",
+    "human_rating": null
+  },
+  "candidate-mb-0908": {
+    "source_id": 908,
+    "source_record_sha256": "f9fed471a4e743080f630695659c684c57cae789af0a4a1856183fa08001f509",
+    "source_fact_indices": [
+      0,
+      1
+    ],
+    "text": "在《来自深渊》的剧情中，瓦兹强将伊鲁缪伊因深界诅咒产下的畸形子代做成肉汤，喂给贝拉芙等探窟队员以治疗致命传染病。\n《倒牛奶的女人》（The Milkmaid）是维米尔的经典名画，以宁静、祥和的生活气息著称。",
+    "preparation_note": "AI-assisted reading of source knowledge and target relation: retain independent definitions, fictional settings or facts; no image-to-punchline mapping is added. Source language is retained. This is not a human acceptance record.",
+    "excluded_facts": [],
+    "origin": "adapted_selection_of_public_facts",
+    "human_rating": null
+  },
+  "candidate-mb-0960": {
+    "source_id": 960,
+    "source_record_sha256": "ac7d751c00d154d4325d7b8a43dd94f2769e9c38cd54ccdf0764e5c85fb77605",
+    "source_fact_indices": [
+      1,
+      2
+    ],
+    "text": "In Greek mythology, Medusa is one of the Gorgons, often depicted with living venomous snakes for hair.\nAccording to most classical sources, anyone who looked directly at Medusa's face or eyes would be turned into stone.",
+    "preparation_note": "AI-assisted reading of source knowledge and target relation: retain independent definitions, fictional settings or facts; no image-to-punchline mapping is added. Source language is retained. This is not a human acceptance record.",
+    "excluded_facts": [
+      {
+        "source_fact_index": 0,
+        "text": "In many modern legal systems, a lawyer is a professional who is qualified to advise clients about legal rights and responsibilities and to represent them in courts and other legal proceedings.",
+        "reason": "Supplementary detail, duplicate context, or broad meme commentary not needed for the bounded factual hint"
+      },
+      {
+        "source_fact_index": 3,
+        "text": "In Greek mythology, petrification is a supernatural transformation in which a living being is turned into stone, often as the result of a curse or divine punishment.",
+        "reason": "Supplementary detail, duplicate context, or broad meme commentary not needed for the bounded factual hint"
+      }
+    ],
+    "origin": "adapted_selection_of_public_facts",
+    "human_rating": null
+  },
+  "candidate-mb-0974": {
+    "source_id": 974,
+    "source_record_sha256": "bd50a1e46365732b215caa77835639c3c662d9d361d765c8a109213b6aea958f",
+    "source_fact_indices": [
+      1,
+      2
+    ],
+    "text": "芙莉莲是《葬送的芙莉莲》的主角，是一名外表为少女的精灵魔法使，拥有极长的寿命和高超的魔法能力。\n“Furry”（福瑞）是一个次文化圈层，核心是对具有人格化特征的拟人化动物角色的兴趣。",
+    "preparation_note": "AI-assisted reading of source knowledge and target relation: retain independent definitions, fictional settings or facts; no image-to-punchline mapping is added. Source language is retained. This is not a human acceptance record.",
+    "excluded_facts": [
+      {
+        "source_fact_index": 0,
+        "text": "《葬送的芙莉莲》是由山田钟人原作、阿部司作画的日本奇幻漫画，后被改编为电视动画。",
+        "reason": "Supplementary detail, duplicate context, or broad meme commentary not needed for the bounded factual hint"
+      },
+      {
+        "source_fact_index": 3,
+        "text": "在中文互联网语境中，“Furry”常被音译为“福瑞”，用于指代相关圈子与文化。",
+        "reason": "Supplementary detail, duplicate context, or broad meme commentary not needed for the bounded factual hint"
+      }
+    ],
+    "origin": "adapted_selection_of_public_facts",
+    "human_rating": null
+  },
+  "candidate-mb-1045": {
+    "source_id": 1045,
+    "source_record_sha256": "a96c78eb70c8a1b1345a4b0c6ae206393af7a9f1a87a6e3e0eb2a223274783b9",
+    "source_fact_indices": [
+      1,
+      3
+    ],
+    "text": "在法国大革命期间，路易十六被以叛国罪名审判，并于1793年在巴黎革命广场被送上断头台执行死刑。\n电视购物（Infomercial）是一种电视节目形式，通过长时段广告的方式展示和推销商品，常伴随夸张的功能介绍和销售话术。",
+    "preparation_note": "AI-assisted reading of source knowledge and target relation: retain independent definitions, fictional settings or facts; no image-to-punchline mapping is added. Source language is retained. This is not a human acceptance record.",
+    "excluded_facts": [
+      {
+        "source_fact_index": 0,
+        "text": "路易十六（Louis XVI，1754－1793）是法国波旁王朝国王，自1774年起统治法国，直至在法国大革命中被推翻并处决。",
+        "reason": "Supplementary detail, duplicate context, or broad meme commentary not needed for the bounded factual hint"
+      },
+      {
+        "source_fact_index": 2,
+        "text": "在法国大革命时期，断头台成为所谓“恐怖统治”阶段最具象征性的处决工具之一。",
+        "reason": "Supplementary detail, duplicate context, or broad meme commentary not needed for the bounded factual hint"
+      }
+    ],
+    "origin": "adapted_selection_of_public_facts",
+    "human_rating": null
+  },
+  "candidate-mb-1046": {
+    "source_id": 1046,
+    "source_record_sha256": "a71375ccc5b5c0c25a2a2f642d7e2c81a349713db9ba8e416fe8780d5b55c56f",
+    "source_fact_indices": [
+      0,
+      2
+    ],
+    "text": "《哥斯拉大战金刚》（Godzilla vs. Kong）是一部于2021年上映的怪兽电影，由传奇影业和华纳兄弟影片公司发行，属于“怪兽宇宙”系列的一部分。\n充气恐龙服是一种以霸王龙等恐龙形象为原型制作的充气玩偶服装，常用于聚会、表演或网络视频创作。",
+    "preparation_note": "AI-assisted reading of source knowledge and target relation: retain independent definitions, fictional settings or facts; no image-to-punchline mapping is added. Source language is retained. This is not a human acceptance record.",
+    "excluded_facts": [
+      {
+        "source_fact_index": 1,
+        "text": "在《哥斯拉大战金刚》中，哥斯拉与金刚分别代表两股强大的怪兽力量，在城市与海洋等场景展开对决。",
+        "reason": "Supplementary detail, duplicate context, or broad meme commentary not needed for the bounded factual hint"
+      },
+      {
+        "source_fact_index": 3,
+        "text": "穿着充气恐龙服的人在行动时往往显得笨拙滑稽，因此这种服装在短视频平台和社交媒体上广受欢迎。",
+        "reason": "Supplementary detail, duplicate context, or broad meme commentary not needed for the bounded factual hint"
+      }
+    ],
+    "origin": "adapted_selection_of_public_facts",
+    "human_rating": null
+  },
+  "candidate-mb-1079": {
+    "source_id": 1079,
+    "source_record_sha256": "d9be324fc725905ac1a1be7a0ac34cccf923a69ff9677a1438ce16cf1f4fb157",
+    "source_fact_indices": [
+      1,
+      2
+    ],
+    "text": "在《塞尔达传说：旷野之息》中，玩家扮演的林克需要击败灾厄加农并拯救陷于海拉鲁城堡中的塞尔达公主。\n《塞尔达传说：旷野之息》以高度自由的开放世界设计著称，玩家可以在广阔的海拉鲁大陆中自由探索、攀爬、滑翔和解谜。",
+    "preparation_note": "AI-assisted reading of source knowledge and target relation: retain independent definitions, fictional settings or facts; no image-to-punchline mapping is added. Source language is retained. This is not a human acceptance record.",
+    "excluded_facts": [
+      {
+        "source_fact_index": 0,
+        "text": "《塞尔达传说：旷野之息》是一款由任天堂开发并发行的开放世界动作冒险游戏，于2017年在Nintendo Switch和Wii U平台上推出。",
+        "reason": "Supplementary detail, duplicate context, or broad meme commentary not needed for the bounded factual hint"
+      },
+      {
+        "source_fact_index": 3,
+        "text": "在《塞尔达传说：旷野之息》的设定中，塞尔达公主长期在海拉鲁城堡中使用自身力量压制灾厄加农的本体。",
+        "reason": "Supplementary detail, duplicate context, or broad meme commentary not needed for the bounded factual hint"
+      }
+    ],
+    "origin": "adapted_selection_of_public_facts",
+    "human_rating": null
+  },
+  "candidate-mb-1087": {
+    "source_id": 1087,
+    "source_record_sha256": "1bd3ac646df7fa5747c1aa9ff15c8da0da5e01d00a5facc1b21c0790c4738932",
+    "source_fact_indices": [
+      1,
+      2
+    ],
+    "text": "Android is a mobile operating system based on a modified version of the Linux kernel and other open-source software, primarily designed for touchscreen mobile devices such as smartphones and tablets.\nThe iPhone is a line of smartphones designed and marketed by Apple Inc., running the proprietary iOS operating system.",
+    "preparation_note": "AI-assisted reading of source knowledge and target relation: retain independent definitions, fictional settings or facts; no image-to-punchline mapping is added. Source language is retained. This is not a human acceptance record.",
+    "excluded_facts": [
+      {
+        "source_fact_index": 0,
+        "text": "The Android logo, sometimes referred to as the \"Bugdroid,\" is the official mascot of the Android operating system developed by Google.",
+        "reason": "Supplementary detail, duplicate context, or broad meme commentary not needed for the bounded factual hint"
+      },
+      {
+        "source_fact_index": 3,
+        "text": "iOS is a mobile operating system created and developed by Apple Inc. exclusively for its hardware, including the iPhone and iPad.",
+        "reason": "Supplementary detail, duplicate context, or broad meme commentary not needed for the bounded factual hint"
+      }
+    ],
+    "origin": "adapted_selection_of_public_facts",
+    "human_rating": null
+  },
+  "candidate-mb-1088": {
+    "source_id": 1088,
+    "source_record_sha256": "2c1cfb8bdc157c25012a8015aed2a93b8efbd74eb6ce1dda14a93396f84bd9bf",
+    "source_fact_indices": [
+      0,
+      1,
+      2
+    ],
+    "text": "在摄影圈中，常有“摄影是用光的艺术”这一说法，强调光线在摄影创作中的核心作用。\n中文里“用光”一词既可以指对光线的运用，也可以表示把钱或资源花光、用尽。\n摄影器材（如相机机身、镜头、灯光设备等）价格普遍较高，在业余爱好中属于投入成本较大的类型。",
+    "preparation_note": "AI-assisted reading of source knowledge and target relation: retain independent definitions, fictional settings or facts; no image-to-punchline mapping is added. Source language is retained. This is not a human acceptance record.",
+    "excluded_facts": [
+      {
+        "source_fact_index": 3,
+        "text": "汉语网络流行语“单反毁一生，摄影穷三代”用夸张的方式形容购买单反相机及相关器材开销巨大，容易造成沉重经济负担。",
+        "reason": "States a ready-made photography impoverishment joke"
+      }
+    ],
+    "origin": "adapted_selection_of_public_facts",
+    "human_rating": null
+  },
+  "candidate-mb-1104": {
+    "source_id": 1104,
+    "source_record_sha256": "df428659d2e12779b0fae15b83363454c86abbc993b9a3c5873bc949b51884b9",
+    "source_fact_indices": [
+      2,
+      3
+    ],
+    "text": "作品设定中，鬼会在阳光照射下灼烧并化为灰烬，因此通常只能在夜间活动。\n为了保护变成鬼的祢豆子免受阳光伤害，炭治郎背着专门制作的木箱用来让她在白天躲藏。",
+    "preparation_note": "AI-assisted reading of source knowledge and target relation: retain independent definitions, fictional settings or facts; no image-to-punchline mapping is added. Source language is retained. This is not a human acceptance record.",
+    "excluded_facts": [
+      {
+        "source_fact_index": 0,
+        "text": "灶门炭治郎是《鬼灭之刃》的男主角，出身于一个烧炭人家，性格温柔坚韧、嗅觉敏锐。",
+        "reason": "Supplementary detail, duplicate context, or broad meme commentary not needed for the bounded factual hint"
+      },
+      {
+        "source_fact_index": 1,
+        "text": "在《鬼灭之刃》中，炭治郎的家人被鬼袭击，仅妹子灶门祢豆子幸存但被变成鬼。",
+        "reason": "Supplementary detail, duplicate context, or broad meme commentary not needed for the bounded factual hint"
+      }
+    ],
+    "origin": "adapted_selection_of_public_facts",
+    "human_rating": null
+  },
+  "candidate-mb-1119": {
+    "source_id": 1119,
+    "source_record_sha256": "28afe0bb48b6e7c3e2b291fb2c20b61bfda4b932fefdf1f2325da8fc653532e1",
+    "source_fact_indices": [
+      2,
+      3
+    ],
+    "text": "上条恭介是《魔法少女小圆》中的配角，是一名小提琴少年，也是美树沙耶香的青梅竹马。\n在《魔法少女小圆》的后续情节中，上条恭介接受了志筑仁美的告白，两人成为情侣。",
+    "preparation_note": "AI-assisted reading of source knowledge and target relation: retain independent definitions, fictional settings or facts; no image-to-punchline mapping is added. Source language is retained. This is not a human acceptance record.",
+    "excluded_facts": [
+      {
+        "source_fact_index": 0,
+        "text": "美树沙耶香是动画《魔法少女小圆》中的主要角色之一，是鹿目圆香的同班同学兼好友。",
+        "reason": "Supplementary detail, duplicate context, or broad meme commentary not needed for the bounded factual hint"
+      },
+      {
+        "source_fact_index": 1,
+        "text": "志筑仁美是《魔法少女小圆》中美树沙耶香和鹿目圆香的同班同学，出身良好家庭，举止优雅。",
+        "reason": "Supplementary detail, duplicate context, or broad meme commentary not needed for the bounded factual hint"
+      }
+    ],
+    "origin": "adapted_selection_of_public_facts",
+    "human_rating": null
+  },
+  "candidate-mb-1134": {
+    "source_id": 1134,
+    "source_record_sha256": "1684dff82689e6d7221cd9c7aab2335e8bee45be9667ffb27d33bb897154e9f8",
+    "source_fact_indices": [
+      1,
+      2
+    ],
+    "text": "传统意义上的天津煎饼果子通常以绿豆面或杂粮面摊成薄饼，抹上酱料，加入鸡蛋和油条或薄脆等经典配料，再卷起食用。\n部分天津本地消费者和美食爱好者强调煎饼果子的“正宗性”，主张只使用鸡蛋配油条或薄脆等传统配料，反对加入过多新式食材。",
+    "preparation_note": "AI-assisted reading of source knowledge and target relation: retain independent definitions, fictional settings or facts; no image-to-punchline mapping is added. Source language is retained. This is not a human acceptance record.",
+    "excluded_facts": [
+      {
+        "source_fact_index": 0,
+        "text": "煎饼果子是起源于中国天津的传统街头小吃，一般被视为天津地方特色代表之一。",
+        "reason": "Supplementary detail, duplicate context, or broad meme commentary not needed for the bounded factual hint"
+      },
+      {
+        "source_fact_index": 3,
+        "text": "“天津煎饼果子保卫战”是中国互联网上的一个流行说法，用来指围绕煎饼果子配料是否“正宗”“变味”的争论和讨论。",
+        "reason": "Supplementary detail, duplicate context, or broad meme commentary not needed for the bounded factual hint"
+      }
+    ],
+    "origin": "adapted_selection_of_public_facts",
+    "human_rating": null
+  },
+  "candidate-mb-1142": {
+    "source_id": 1142,
+    "source_record_sha256": "1ef0ae4d87b9d2d72f001b54aa5411b05db63779b97e72c3c36831bed322e98b",
+    "source_fact_indices": [
+      0,
+      2
+    ],
+    "text": "广濑夏子是《全修》中的角色之一，其身份与工作与动画制作及美术创作相关。\n在《奥特曼》系列中，主人公通常通过举起变身器并摆出固定姿势来完成变身。",
+    "preparation_note": "AI-assisted reading of source knowledge and target relation: retain independent definitions, fictional settings or facts; no image-to-punchline mapping is added. Source language is retained. This is not a human acceptance record.",
+    "excluded_facts": [
+      {
+        "source_fact_index": 1,
+        "text": "《奥特曼》是日本圆谷制作公司出品的特摄系列作品，以巨大英雄与怪兽战斗为特色。",
+        "reason": "Supplementary detail, duplicate context, or broad meme commentary not needed for the bounded factual hint"
+      },
+      {
+        "source_fact_index": 3,
+        "text": "奥特曼变身动作已成为日本特摄文化中极具辨识度的标志性姿势。",
+        "reason": "Supplementary detail, duplicate context, or broad meme commentary not needed for the bounded factual hint"
+      }
+    ],
+    "origin": "adapted_selection_of_public_facts",
+    "human_rating": null
+  },
+  "candidate-mb-1178": {
+    "source_id": 1178,
+    "source_record_sha256": "a36841afdb6ed48d213b5ffdc22bac349a8614a41ad8235f624edaf92ca22ff4",
+    "source_fact_indices": [
+      0,
+      1
+    ],
+    "text": "在日本漫画和动画《火影忍者》的世界观中，查克拉是一种由精神能量与身体能量结合形成的超自然能量。\n查克拉吸附是《火影忍者》中忍者通过将查克拉集中到足底或手掌，从而能够附着在树木、墙壁、天花板等表面上的技巧。",
+    "preparation_note": "AI-assisted reading of source knowledge and target relation: retain independent definitions, fictional settings or facts; no image-to-punchline mapping is added. Source language is retained. This is not a human acceptance record.",
+    "excluded_facts": [
+      {
+        "source_fact_index": 2,
+        "text": "通过精细控制查克拉的量与流动，《火影忍者》中的忍者可以实现在水面行走、倒立行走等常人无法完成的移动方式。",
+        "reason": "Supplementary detail, duplicate context, or broad meme commentary not needed for the bounded factual hint"
+      }
+    ],
+    "origin": "adapted_selection_of_public_facts",
+    "human_rating": null
+  },
+  "candidate-mb-1189": {
+    "source_id": 1189,
+    "source_record_sha256": "a30c1fecaed803c950083296e44f58348b121726df8616ccb77c62e48edd49db",
+    "source_fact_indices": [
+      0,
+      2
+    ],
+    "text": "In mainland China, the iPhone is commonly referred to as “苹果手机”, literally meaning “Apple phone”.\nThe iPhone 14 Pro, released in 2022, features a distinctive rear camera module with three lenses arranged on a square or rounded-square bump.",
+    "preparation_note": "AI-assisted reading of source knowledge and target relation: retain independent definitions, fictional settings or facts; no image-to-punchline mapping is added. Source language is retained. This is not a human acceptance record.",
+    "excluded_facts": [
+      {
+        "source_fact_index": 1,
+        "text": "Apple positions the iPhone as a premium consumer electronics product with relatively high retail prices compared to many Android smartphones.",
+        "reason": "Supplementary detail, duplicate context, or broad meme commentary not needed for the bounded factual hint"
+      },
+      {
+        "source_fact_index": 3,
+        "text": "Some inexpensive or counterfeit smartphones imitate the external design elements of iPhones, such as the camera layout or logo, in order to appear more high-end.",
+        "reason": "Supplementary detail, duplicate context, or broad meme commentary not needed for the bounded factual hint"
+      }
+    ],
+    "origin": "adapted_selection_of_public_facts",
+    "human_rating": null
+  },
+  "candidate-mb-1207": {
+    "source_id": 1207,
+    "source_record_sha256": "f53b6913e55eb6ca1423c3f22f13a247656a0f0568cae581acb66f010aa5ab8a",
+    "source_fact_indices": [
+      2
+    ],
+    "text": "在部分传世画像和民间印象中，朱元璋常被描绘为脸型细长、带有“苦相”的肖像。",
+    "preparation_note": "AI-assisted reading of source knowledge and target relation: retain independent definitions, fictional settings or facts; no image-to-punchline mapping is added. Source language is retained. This is not a human acceptance record.",
+    "excluded_facts": [
+      {
+        "source_fact_index": 0,
+        "text": "朱元璋出身贫寒，早年曾为贫苦农民和和尚，后参加红巾军起义并最终夺取天下。",
+        "reason": "Supplementary detail, duplicate context, or broad meme commentary not needed for the bounded factual hint"
+      },
+      {
+        "source_fact_index": 1,
+        "text": "朱元璋的原名为朱重八，“重八”一名与他出生于农历八月初八有关。",
+        "reason": "Birth-date etymology is unnecessary and uncertain for this shape-based image"
+      },
+      {
+        "source_fact_index": 3,
+        "text": "朱元璋在处理政治案件时，曾多次使用株连九族等严厉刑罚，因此在史书与后世评价中以严酷著称。",
+        "reason": "Supplementary detail, duplicate context, or broad meme commentary not needed for the bounded factual hint"
+      }
+    ],
+    "origin": "adapted_selection_of_public_facts",
+    "human_rating": null
+  },
+  "candidate-mb-1252": {
+    "source_id": 1252,
+    "source_record_sha256": "2867864ce638d4a58b98b74566aebfff036c7d38cfb1541c3ee76f57cd385c0c",
+    "source_fact_indices": [
+      3
+    ],
+    "text": "艾莲在立绘与建模中拥有明显夸张的鲨鱼尾部特征，尾巴长度和存在感在角色设计中非常突出。",
+    "preparation_note": "AI-assisted reading of source knowledge and target relation: retain independent definitions, fictional settings or facts; no image-to-punchline mapping is added. Source language is retained. This is not a human acceptance record.",
+    "excluded_facts": [
+      {
+        "source_fact_index": 0,
+        "text": "魈在游戏中的官方身高设定偏矮，因此在玩家社区中经常被拿来做身高相关的二次创作。",
+        "reason": "Combines contested official-height claim with explicit height meme framing"
+      },
+      {
+        "source_fact_index": 1,
+        "text": "中文网络语境中的“身高梗”是指围绕人物身高差异展开的玩笑和二次创作，包括用身高进行比较、夸张或拟人化等。",
+        "reason": "Names the target height-joke category"
+      },
+      {
+        "source_fact_index": 2,
+        "text": "在部分《原神》玩家圈层中，“不敬仙师”常被用来形容对魈这一仙人角色进行过度玩梗或调侃的行为。",
+        "reason": "Describes the fan teasing frame rather than independent character knowledge"
+      }
+    ],
+    "origin": "adapted_selection_of_public_facts",
+    "human_rating": null
+  },
+  "dev-mb-1001": {
+    "source_id": 1001,
+    "source_record_sha256": "d56f161a09c622a29f7ca2c920dfae089de0b63b409316e2285d24106337b4d2",
+    "source_fact_indices": [
+      1,
+      2
+    ],
+    "text": "In the myth, Zeus sent a giant eagle to eat Prometheus's liver every day, and the liver would regenerate each night, making the punishment eternal.\nThe English proverb 'The early bird catches the worm' encourages people to wake up early or act promptly in order to gain advantages or opportunities.",
+    "preparation_note": "AI-assisted reading of source knowledge and target relation: retain independent definitions, fictional settings or facts; no image-to-punchline mapping is added. Source language is retained. This is not a human acceptance record.",
+    "excluded_facts": [
+      {
+        "source_fact_index": 0,
+        "text": "In Greek mythology, Prometheus is a Titan who defied Zeus by stealing fire from the gods and giving it to humanity.",
+        "reason": "Supplementary detail, duplicate context, or broad meme commentary not needed for the bounded factual hint"
+      },
+      {
+        "source_fact_index": 3,
+        "text": "In Chinese, the proverb 'The early bird catches the worm' is commonly rendered as '早起的鸟儿有虫吃', and is used to praise diligence and proactiveness.",
+        "reason": "Supplementary detail, duplicate context, or broad meme commentary not needed for the bounded factual hint"
+      }
+    ],
+    "origin": "adapted_selection_of_public_facts",
+    "human_rating": null
+  }
+}

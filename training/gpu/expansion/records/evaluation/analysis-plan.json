@@ -1,0 +1,12 @@
+{
+  "primary": "strict JSON; all 96 planned cases and 32 triplets per arm",
+  "secondary": "remove a sole enclosing Markdown code fence, then replay the same scorer",
+  "analysis": [
+    "paired whole-triplet discordance",
+    "joint accuracy on shared valid responses",
+    "joint triplet accuracy on shared valid triplets",
+    "correct original-to-edit relations",
+    "sham preservation given a correct original"
+  ],
+  "supplement_code_sha256": "3b7afeb254163175d3fd23df7ded2296d3534713557cdfa2bf16653206f4faf4"
+}

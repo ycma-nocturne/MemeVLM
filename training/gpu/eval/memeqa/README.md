@@ -4,7 +4,7 @@ The probe samples 32 unique images from the authors' MemeQA **None− test split
 
 ## Prepare the inputs
 
-From the repository root, use Python 3.12 and Pillow 13.0.0 in a CPU environment. The SemEval archives supply the source images for research use.
+From the repository root, use Python 3.12 and Pillow 13.0.0 in a CPU environment. First [restore the project images](../../README.md#export-training-data) in the extracted project so the overlap check uses all 956 images. The SemEval archives supply the source images for research use.
 
 ~~~sh
 repo="$PWD"
@@ -34,7 +34,7 @@ SHA256
 "$work/prepare-env/bin/python" "$repo/training/gpu/eval/memeqa/prepare.py" "${PROJECT:-$repo}"
 ~~~
 
-The script writes the sample to `frozen/`. Set `PROJECT` to the absolute path of the team handoff's implementation directory to repeat the recorded overlap check against 956 project images and recreate the exact manifest. Keep generated images and answer keys in the working directory.
+The script writes the sample to `frozen/`. By default the overlap check uses the restored checkout. Set `PROJECT` only if your restored project is in a different directory. The manifest records exactly 956 checked project images. Keep generated images and answer keys in the working directory.
 
 ## Run the comparison
 

@@ -2,6 +2,8 @@
 
 The training comparison uses 770 records per epoch. The real-meme recipe replaces 64 complete authored families with 256 four-option questions on distinct images from the official MemeQA None− training split. Both recipes keep the same 98 Chinese examples and 193 training-validation records. The 96-question development set selects checkpoints and the peak learning rate.
 
+[Run the paired image controls](visual/README.md) · [Reproduce the three headline comparisons](../../../result-replay/README.md)
+
 ## Results
 
 | Comparison | Cohort | Three-seed mean accuracy | Paired difference |
@@ -20,9 +22,26 @@ We use the real-meme recipe with peak LR `1e-4`, effective batch 4, and LoRA ran
 
 ## Prepare inputs
 
-Use Python 3.12, Pillow 13.0.0 and NumPy 2.5.4 for data preparation. Put a copy of this repository under `$ROOT/project` and these scripts under `$WORK`, a new directory inside `$ROOT`. Supply the authorized original training files and `data/assets/` under `$ROOT/project`, the original paired freeze at `$ROOT/evaluation/freeze.json` and the frozen expanded protocol and native corpus under `$ROOT/final-expansion/`. The [expanded evaluation guide](../expansion/README.md) specifies these inputs.
+Use the Python 3.12 data-preparation environment with Pillow 13.0.0 and NumPy 2.5.4. Complete [Stage the workspace](../expansion/README.md#stage-the-workspace) through creation of `final-expansion/native`. That procedure populates `$ROOT/project`, `$ROOT/evaluation/freeze.json` and `$ROOT/final-expansion/protocol.json` from the submitted files. Set up a writable copy of these follow-up scripts (including the ablations and confirmation subdirectories), and fetch the two additional official annotation splits:
 
-Populate `$ANNOTATIONS` with `memeqa-train.json`, `memeqa-dev.json` and `memeqa-test.json` from the pinned `data/none_minus` revision below. Populate `$ARCHIVES` with `semeval-training.zip`, `semeval-dev.zip` and `semeval-test.zip` using the [pinned archive instructions](../eval/memeqa/README.md#prepare-the-inputs). The preparation scripts verify both sources and preserve the original question and option wording.
+```sh
+WORK="$ROOT/followup"
+src="$ROOT/project/training/gpu/followup"
+mkdir -p "$WORK" "$WORK/ablations" "$WORK/confirmation"
+cp "$src/"*.py "$src/"*.sbatch "$WORK/"
+for part in ablations confirmation; do
+  cp "$src/$part/"*.py "$src/$part/"*.sh "$src/$part/"*.sbatch "$WORK/$part/"
+done
+ANNOTATIONS="$ROOT/sources"
+ARCHIVES="$ROOT/sources"
+rev=e48b332a02f7b25e08459dd7dcf69f19b430c621
+for split in train dev; do
+  curl -fLsS --retry 2 "https://raw.githubusercontent.com/npnkhoi/memeqa/$rev/data/none_minus/$split.json" \
+    -o "$ANNOTATIONS/memeqa-$split.json"
+done
+```
+
+The preparation scripts verify both sources and preserve the original question and option wording.
 
 ```sh
 python -B "$WORK/prepare_data.py" --project "$ROOT/project" \
@@ -53,23 +72,29 @@ sbatch --nodes=1 --ntasks=3 --cpus-per-task=4 --mem=120G --gres=gpu:3 --time=01:
 sbatch --nodes=1 --ntasks=3 --cpus-per-task=4 --mem=120G --gres=gpu:3 --time=01:30:00 \
   --output="$WORK/logs/ablation-%j.log" "$WORK/ablations/run.sbatch" "$ROOT" "$WORK" 3
 sbatch --nodes=1 --ntasks=3 --cpus-per-task=4 --mem=120G --gres=gpu:3 --time=01:30:00 \
-  --output="$WORK/logs/confirmation-%j.log" "$WORK/confirmation/run.sbatch" "$ROOT" "$WORK"
+  --output="$WORK/logs/confirmation-%j.log" "$WORK/confirmation/run.sbatch" "$ROOT" "$WORK" select-current
 ```
 
-All stages pair seeds 42, 43 and 44 and execute one epoch. Batch 8 checkpoints are steps 25, 50, 75 and 97 under the 291-step schedule. Batch 4 checkpoints are steps 50, 100, 150 and 193 under the 579-step schedule. The smaller batch uses more updates at 770 presentations. Select by development accuracy and break ties toward earlier checkpoints. For the learning rate, ties retain `1e-4`. The confirmation stage reuses the selected rank-8 checkpoints.
+All stages pair seeds 42, 43 and 44 and execute one epoch. Batch 8 checkpoints are steps 25, 50, 75 and 97 under the 291-step schedule. Batch 4 checkpoints are steps 50, 100, 150 and 193 under the 579-step schedule. The smaller batch uses more updates at 770 presentations. Select by development accuracy and break ties toward earlier checkpoints. For the learning rate, ties retain `1e-4`. The confirmation stage reuses the selected rank-8 checkpoints. The confirmation command uses `select-current` to select from the newly produced development ledgers and receipts. Use `select` when replaying the original selection against the archived receipts. The primary training job writes its compact per-item bundle to `$WORK/results/compact-results.json.gz`.
 
 ## Score saved predictions
 
-Use the authorized predictions and labels in the paths above. The first command scores the native test. The other commands replay the saved compact analysis inputs with fresh output directories.
+After a fresh GPU run, score its native test predictions and labels:
 
 ```sh
 python -B "$WORK/score.py" --runs "$WORK/test-runs" --frozen "$ROOT/final-expansion" \
   --selection "$WORK/selection.json" --output "$WORK/recomputed-data.json"
-python -B "$WORK/ablations/collect.py" --bundle "$WORK/ablations/compact-results.json.gz" \
-  --previous "$WORK/results/compact-results.json.gz" --dev "$WORK/prepared/native-dev" \
+```
+
+To replay the published ablation and confirmation results on CPU, complete **Prepare inputs**, then use the submitted compact bundles below. To analyze a fresh GPU run instead, set `bundles="$WORK"`. Each output directory must be new.
+
+```sh
+bundles="$src"
+python -B "$WORK/ablations/collect.py" --bundle "$bundles/ablations/compact-results.json.gz" \
+  --previous "$bundles/results/compact-results.json.gz" --dev "$WORK/prepared/native-dev" \
   --frozen "$ROOT/final-expansion" --output "$WORK/recomputed-ablation"
 python -B "$WORK/confirmation/score_confirmation.py" \
-  --bundle "$WORK/confirmation/compact-results.json.gz" --holdout "$WORK/confirmation/prepared" \
-  --ablations "$WORK/ablations/compact-results.json.gz" --previous "$WORK/results/compact-results.json.gz" \
+  --bundle "$bundles/confirmation/compact-results.json.gz" --holdout "$WORK/confirmation/prepared" \
+  --ablations "$bundles/ablations/compact-results.json.gz" --previous "$bundles/results/compact-results.json.gz" \
   --dev "$WORK/prepared/native-dev" --output "$WORK/recomputed-confirmation"
 ```

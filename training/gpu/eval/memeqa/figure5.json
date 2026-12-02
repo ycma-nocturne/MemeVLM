@@ -1,0 +1,84 @@
+{
+  "seeds": [
+    42,
+    43,
+    44
+  ],
+  "image_sha256": "700f28ad631a0378e0d5bad16b00b1c9debbf3ee59f169f25af603848c5ad13e",
+  "arms": {
+    "baseline": "Mixed-corpus control, effective batch 8",
+    "real": "Native MemeQA mix, effective batch 8",
+    "batch4": "Native MemeQA mix, effective batch 4"
+  },
+  "published_adapter": {
+    "arm": "batch4",
+    "seed": 42,
+    "step": 193,
+    "files": {
+      "adapter_config.json": "0eb652d32096a60a65e72d9d45e4e9e5c50a95645818228830a7ce3de0b54b37",
+      "adapter_model.safetensors": "05b5d9173e9137a6c3b1e80b15f05477b26b76d85db92400e87e33385880b453"
+    }
+  },
+  "examples": [
+    {
+      "id": "mqa-0082",
+      "source_image": "727_image_batch_2.png",
+      "question": "Fill in the blank to complete a sentence that can be derived from the meme: The white wav driver's purchase of turkey implies he is attending a large gathering, which is treated as a criminal act ____ of a police chase",
+      "question_type": "Derivation Completion",
+      "options": [
+        "worthy",
+        "laughable",
+        "frivolous",
+        "absurd"
+      ],
+      "gold": "A",
+      "recorded_choices": {
+        "baseline": [
+          "A",
+          "D",
+          "D"
+        ],
+        "real": [
+          "A",
+          "A",
+          "A"
+        ],
+        "batch4": [
+          "A",
+          "A",
+          "A"
+        ]
+      }
+    },
+    {
+      "id": "mqa-0543",
+      "source_image": "727_image_batch_2.png",
+      "question": "Which of the following is the final intent of the meme?",
+      "question_type": "Intent Identification",
+      "options": [
+        "The meme is a clever play on the concept of \"overplanning\" and the dangers of being too prepared.",
+        "The meme is a humorous take on the challenges of grocery shopping for a large family.",
+        "mocks COVID regulations by claiming that they're ridiculously severe",
+        "The meme is a satirical commentary on the absurdity of modern advertising and the overemphasis on serving sizes."
+      ],
+      "gold": "C",
+      "recorded_choices": {
+        "baseline": [
+          "B",
+          "B",
+          "B"
+        ],
+        "real": [
+          "B",
+          "B",
+          "B"
+        ],
+        "batch4": [
+          "C",
+          "C",
+          "C"
+        ]
+      }
+    }
+  ]
+}

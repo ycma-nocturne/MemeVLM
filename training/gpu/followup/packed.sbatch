@@ -48,5 +48,4 @@ run_lanes lr train.sbatch 6 7 8
 "$python" -B "$work/select.py" --work "$work" --stage lr
 printf '%s\n' 'Starting fixed MemeQA test'
 run_lanes test test.sbatch 0 1 2 3 4 5
-"$python" -B "$work/score.py" --runs "$work/test-runs" --frozen "$root/final-expansion" \
-    --selection "$work/selection.json" --output "$work/scores.json"
+"$python" -B "$work/export_followup.py" --root "$root" --work "$work" --job "$job"

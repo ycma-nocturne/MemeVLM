@@ -1,0 +1,132 @@
+{
+  "confirmation": {
+    "Conditional Action Identification": {
+      "ranker_correct": 8,
+      "shortest_correct": 8,
+      "total": 32
+    },
+    "Derivation Completion": {
+      "ranker_correct": 85,
+      "shortest_correct": 83,
+      "total": 161
+    },
+    "Intent Completion": {
+      "ranker_correct": 153,
+      "shortest_correct": 128,
+      "total": 212
+    },
+    "Intent Identification": {
+      "ranker_correct": 23,
+      "shortest_correct": 14,
+      "total": 28
+    },
+    "all": {
+      "ranker_correct": 269,
+      "shortest_correct": 233,
+      "total": 433
+    }
+  },
+  "native_train": {
+    "Conditional Action Identification": {
+      "ranker_correct": 14,
+      "shortest_correct": 14,
+      "total": 46
+    },
+    "Derivation Completion": {
+      "ranker_correct": 43,
+      "shortest_correct": 43,
+      "total": 72
+    },
+    "Intent Completion": {
+      "ranker_correct": 58,
+      "shortest_correct": 51,
+      "total": 78
+    },
+    "Intent Identification": {
+      "ranker_correct": 44,
+      "shortest_correct": 37,
+      "total": 60
+    },
+    "all": {
+      "ranker_correct": 159,
+      "shortest_correct": 145,
+      "total": 256
+    }
+  },
+  "primary": {
+    "Conditional Action Identification": {
+      "ranker_correct": 7,
+      "shortest_correct": 7,
+      "total": 67
+    },
+    "Derivation Completion": {
+      "ranker_correct": 156,
+      "shortest_correct": 148,
+      "total": 263
+    },
+    "Intent Completion": {
+      "ranker_correct": 312,
+      "shortest_correct": 266,
+      "total": 448
+    },
+    "Intent Identification": {
+      "ranker_correct": 23,
+      "shortest_correct": 16,
+      "total": 38
+    },
+    "all": {
+      "ranker_correct": 498,
+      "shortest_correct": 437,
+      "total": 816
+    }
+  },
+  "primary_recipe_correct_counts_by_ranker_outcome": {
+    "ranker_correct": {
+      "baseline": 866,
+      "real": 1111,
+      "seed_questions": 1494
+    },
+    "ranker_incorrect": {
+      "baseline": 484,
+      "real": 663,
+      "seed_questions": 954
+    }
+  },
+  "selection_dev": {
+    "Conditional Action Identification": {
+      "ranker_correct": 6,
+      "shortest_correct": 6,
+      "total": 23
+    },
+    "Derivation Completion": {
+      "ranker_correct": 19,
+      "shortest_correct": 18,
+      "total": 25
+    },
+    "Intent Completion": {
+      "ranker_correct": 17,
+      "shortest_correct": 14,
+      "total": 24
+    },
+    "Intent Identification": {
+      "ranker_correct": 18,
+      "shortest_correct": 11,
+      "total": 24
+    },
+    "all": {
+      "ranker_correct": 60,
+      "shortest_correct": 49,
+      "total": 96
+    }
+  },
+  "weights": [
+    -0.6398700164878521,
+    -0.15829825723594054,
+    0.25364802494994965,
+    -0.6931147487663255,
+    -0.7870760891252154,
+    -0.5900935400383681,
+    0.17294604159821877,
+    -0.2574006177181273
+  ]
+}

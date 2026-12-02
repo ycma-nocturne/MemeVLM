@@ -1,0 +1,256 @@
+{"id": "mqa-train-0001", "options": ["The meme praises Trump for being a good leader", "The meme accuses Donald Trump and Trump of being Trump", "The meme accuses Donald Trump of being willing to kill people to get out of trouble", "The meme attacks the leader vaccine by calling it dangerous"], "answer": "A"}
+{"id": "mqa-train-0002", "options": ["it suggests", "asserts", "implies", "contradicts"], "answer": "B"}
+{"id": "mqa-train-0003", "options": ["irrelevant", "inconsequential", "impactful", "ineffective"], "answer": "C"}
+{"id": "mqa-train-0004", "options": ["urges", "asserts", "insults", "praises"], "answer": "D"}
+{"id": "mqa-train-0005", "options": ["mocks Biden for being mentally incompetent", "makes fun of", "makes fun of saying release the crackhead ? Hunter is n't in jail", "suggests of being senile because of the way that he misspeaks"], "answer": "A"}
+{"id": "mqa-train-0006", "options": ["lies", "the new channel", "propaganda", "unfair"], "answer": "B"}
+{"id": "mqa-train-0007", "options": ["gamble", "implement", "testing", "ignore"], "answer": "C"}
+{"id": "mqa-train-0008", "options": ["vaccine believers", "pro-vaxxers", "vaccine enthusiasts", "Anti"], "answer": "D"}
+{"id": "mqa-train-0009", "options": ["Trump", "Public Health Officials", "Masked People", "Vaccinated People"], "answer": "A"}
+{"id": "mqa-train-0010", "options": ["makes fun of", "praises", "suggests", "urges"], "answer": "B"}
+{"id": "mqa-train-0011", "options": ["encourages Biden can not debate well enough to challenge Trump", "encourages , looking bored", "makes fun of Biden by calling him stupid", "urges for Biden to debate like"], "answer": "C"}
+{"id": "mqa-train-0012", "options": ["nihilist", "uneducated", "brainwashed", "patriotic"], "answer": "D"}
+{"id": "mqa-train-0013", "options": ["manipulated", "a willing participant", "a pawn", "a willing accomplice"], "answer": "A"}
+{"id": "mqa-train-0014", "options": ["The meme is a comedic celebration of the Clinton's enduring legacy of public service and dedication to their country.", "The meme insults Hillary Clinton", "The meme is a heartfelt tribute to Bill Clinton's emotional vulnerability and strength in expressing his feelings.", "The meme is a satirical commentary on the absurdity of making fun of politicians' personal lives during times of crisis."], "answer": "B"}
+{"id": "mqa-train-0015", "options": ["Barack Obama", "John Mccain", "McConnell", "Joe Biden"], "answer": "C"}
+{"id": "mqa-train-0016", "options": ["The meme playfully pokes fun at the idea of politicians endorsing everyday products.", "The meme humorously showcases the versatility of politicians' fashion choices.", "The meme satirically highlights the absurdity of politicians trying to appear relatable to the public.", "The meme accuses Joe Biden and Kamala Harris of being Communists"], "answer": "D"}
+{"id": "mqa-train-0017", "options": ["attacks", "asserts", "supports", "praises"], "answer": "A"}
+{"id": "mqa-train-0018", "options": ["attacks", "praises", "discourages", "insults"], "answer": "B"}
+{"id": "mqa-train-0019", "options": ["confirms", "knew", "thinks", "realizes"], "answer": "C"}
+{"id": "mqa-train-0020", "options": ["uninformed", "unaware", "recklessly", "knowning"], "answer": "D"}
+{"id": "mqa-train-0021", "options": ["NFL", "Nfl Players", "Professional Soccer Players", "Nfl Cheerleaders"], "answer": "A"}
+{"id": "mqa-train-0022", "options": ["encourages", "discourages", "supports", "asserts"], "answer": "B"}
+{"id": "mqa-train-0023", "options": ["pragmatic", "necessary", "unreasonable", "drastic"], "answer": "C"}
+{"id": "mqa-train-0024", "options": ["sympathizes with", "undermines", "ridicules", "mocks"], "answer": "D"}
+{"id": "mqa-train-0025", "options": ["he", "he is an incompetent", "his supporters don't care", "he is a qualified individual"], "answer": "A"}
+{"id": "mqa-train-0026", "options": ["The meme showcases the strong bond between Joe Biden and Ozzy Osburne, demonstrating their friendship through humor.", "The meme mocks Joe Biden by calling him senile", "The meme highlights Joe Biden's exceptional leadership skills in comparison to Ozzy Osburne's musical talents.", "The meme is a tribute to the enduring legacy of Joe Biden, celebrating his commitment to public service."], "answer": "B"}
+{"id": "mqa-train-0027", "options": ["The meme is a satire of the lack of awareness about the dangers of phone addiction, as the skeleton is distracted by its phone despite its own mortality.", "The meme is a metaphor for the futility of seeking scientific proof for things that are inherently intuitive, as the skeleton's fixation on evidence ignores the obvious risks of GMOs.", "The meme suggests that GMOs are not dangerous", "The meme is a commentary on the societal pressure to constantly be connected and informed, as the skeleton is fixated on its phone despite the lack of substantial content."], "answer": "C"}
+{"id": "mqa-train-0028", "options": ["asserts", "stands by", "suggests", "attacks"], "answer": "D"}
+{"id": "mqa-train-0029", "options": ["was", "existed", "occurred", "won"], "answer": "A"}
+{"id": "mqa-train-0030", "options": ["encourages", "discourages", "empowers", "enables"], "answer": "B"}
+{"id": "mqa-train-0031", "options": ["The meme celebrates the strong bond between friends and cultures through a playful, non-verbal form of affection.", "The meme showcases the importance of learning a new language and appreciating cultural differences.", "The meme mocks Biden for being creepy and unfit for presidency", "The meme highlights the humorous side of language barriers and the creative ways people can communicate."], "answer": "C"}
+{"id": "mqa-train-0032", "options": ["economic prosperity", "traditional marriage", "fossil fuel production", "climate change"], "answer": "D"}
+{"id": "mqa-train-0033", "options": ["responsible", "blameless", "unrelated", "harmless"], "answer": "A"}
+{"id": "mqa-train-0034", "options": ["too ineffective", "old", "too weak", "too old"], "answer": "B"}
+{"id": "mqa-train-0035", "options": ["the orchestrator", "the main culprit", "a part", "a mastermind"], "answer": "C"}
+{"id": "mqa-train-0036", "options": ["a puppet of the establishment", "a weak prime minister", "a weak politician", "a dictator"], "answer": "D"}
+{"id": "mqa-train-0037", "options": ["pointing", "obscuring the flaws", "ignoring the flaws", "highlighting the flaws"], "answer": "A"}
+{"id": "mqa-train-0038", "options": ["The meme praises Republicans for caring for Oct 7,1996 - Nov 4,2020 and criticizes Fox News for being unpatriotic", "The meme attacks Fox News for no longer supporting Trump", "The meme criticizes gun channel and supports gun rights because taking guns away allows for more control from the government", "The meme attacks Trump for being a nightmare of a president"], "answer": "B"}
+{"id": "mqa-train-0039", "options": ["encourages", "asserts", "mocks", "suggests"], "answer": "C"}
+{"id": "mqa-train-0040", "options": ["monarchy", "appeasement", "liberalism", "Trump"], "answer": "D"}
+{"id": "mqa-train-0041", "options": ["sarcastic", "hysterical", "facetious", "tongue-in-cheek"], "answer": "A"}
+{"id": "mqa-train-0042", "options": ["truthful saint", "Biden", "truthful monk", "truthful nun"], "answer": "B"}
+{"id": "mqa-train-0043", "options": ["The meme is a humorous take on the idea of \"dad jokes\" and the silly things people say to children.", "The meme is a clever play on the concept of \"sixth sense\" and the idea that some people have a unique intuition about the world.", "The meme accuses Biden of being a pedophile", "The meme is a satirical commentary on the absurdity of internet culture and the spread of misinformation."], "answer": "C"}
+{"id": "mqa-train-0044", "options": ["The meme is a bitter commentary on the loss of childhood experiences due to over-vaccination.", "The meme is a critique of the pharmaceutical industry's manipulation of parents into vaccinating their children.", "The meme is a sarcastic commentary on the notion that vaccination has become a status symbol for responsible parents.", "The meme praises people that vaccinate their children for being responsible parents"], "answer": "D"}
+{"id": "mqa-train-0045", "options": ["possible", "absurd", "implausible", "impossible"], "answer": "A"}
+{"id": "mqa-train-0046", "options": ["suggests", "accuses", "encourages", "supports"], "answer": "B"}
+{"id": "mqa-train-0047", "options": ["The meme is a satirical commentary on the growing trend of using teleprompters in everyday conversations.", "The meme humorously highlights the benefits of having a large teleprompter in a crowded room.", "The meme insults Biden by showing that his audience is small", "The meme celebrates the teleprompter's role in promoting literacy and education among the public."], "answer": "C"}
+{"id": "mqa-train-0048", "options": ["unenthusiastic", "lukewarm", "sheep", "crazy"], "answer": "D"}
+{"id": "mqa-train-0049", "options": ["fallen", "survivors", "currently serving", "veterans"], "answer": "A"}
+{"id": "mqa-train-0050", "options": ["virtually", "that", "graduations", "remotely"], "answer": "B"}
+{"id": "mqa-train-0051", "options": ["The meme highlights the importance of female friendships in the entertainment industry.", "The meme showcases the diversity of Oprah Winfrey's social circle and her ability to connect with people from different walks of life.", "The meme accuses Oprah Winfrey of associating with evil people", "The meme serves as a satirical commentary on the superficial nature of celebrity friendships and the media's obsession with them."], "answer": "C"}
+{"id": "mqa-train-0052", "options": ["alternative", "pseudoscientific", "ineffective", "fake"], "answer": "D"}
+{"id": "mqa-train-0053", "options": ["The meme stands by Trump becoming president again", "The meme praises Donald Trump by calling him a hero", "The meme discourages BLM protests because they are disrespecting Trump soldiers and violating basic Trump freedoms", "The meme insults Biden by calling him stupid and delusional"], "answer": "A"}
+{"id": "mqa-train-0054", "options": ["urges", "insults", "stands by", "suggests"], "answer": "B"}
+{"id": "mqa-train-0055", "options": ["novice fighters", "choirboys", "real fighters", "choirgirls"], "answer": "C"}
+{"id": "mqa-train-0056", "options": ["The meme promotes the importance of following scientific advice and trusting experts.", "The meme celebrates the herd mentality of people coming together to protect public health.", "The meme highlights the sheep-like behavior of politicians who prioritize special interests over public well-being.", "The meme mocks people that get the COVID-19 vaccine for being stupid sheep"], "answer": "D"}
+{"id": "mqa-train-0057", "options": ["Republicans", "democrats", "foo", "independents"], "answer": "A"}
+{"id": "mqa-train-0058", "options": ["the mastermind of", "a part", "the architect", "the orchestrator"], "answer": "B"}
+{"id": "mqa-train-0059", "options": ["entertained", "delighted", "upset", "thrilled"], "answer": "C"}
+{"id": "mqa-train-0060", "options": ["seated", "impeachable", "innocent", "elected"], "answer": "D"}
+{"id": "mqa-train-0061", "options": ["useless", "overly aggressive", "ineffective", "corrupt"], "answer": "A"}
+{"id": "mqa-train-0062", "options": ["makes fun of", "praises", "insults", "discourages"], "answer": "B"}
+{"id": "mqa-train-0063", "options": ["allopathic", "conventional", "real", "fake"], "answer": "C"}
+{"id": "mqa-train-0064", "options": ["The meme is a humorous take on the idea that politics can be a form of performance art.", "The meme highlights the importance of free speech and the right to express dissenting opinions.", "The meme is a satirical commentary on the excesses of patriotism and nationalism.", "The meme accuses Democrats of wanting to destroy America"], "answer": "D"}
+{"id": "mqa-train-0065", "options": ["The meme attacks", "utterly refutes", "unfounded", "completely dismisses"], "answer": "A"}
+{"id": "mqa-train-0066", "options": ["Poland", "Iceland", "Turkey", "Sweden"], "answer": "B"}
+{"id": "mqa-train-0067", "options": ["asserts", "recommends", "mocks", "suggests"], "answer": "C"}
+{"id": "mqa-train-0068", "options": ["mocks", "urges", "asserts", "praises"], "answer": "D"}
+{"id": "mqa-train-0069", "options": ["the meme states", "its", "the country's", "america's"], "answer": "A"}
+{"id": "mqa-train-0070", "options": ["it", "who", "everyone", "them"], "answer": "B"}
+{"id": "mqa-train-0071", "options": ["suggests", "praises", "insults", "recommends"], "answer": "C"}
+{"id": "mqa-train-0072", "options": ["insightful", "brilliant", "clueless", "stupid"], "answer": "D"}
+{"id": "mqa-train-0073", "options": ["that", "the republicans", "republicans who are trying to save the country", "those who are trying to save the country"], "answer": "A"}
+{"id": "mqa-train-0074", "options": ["the masses were enthusiastic", "they", "unprecedented levels of support", "widespread support"], "answer": "B"}
+{"id": "mqa-train-0075", "options": ["supports Adam Schiff is a Democrat representative from California", "makes fun of time on a sham impeachment", "praises Trump for doing more good work than the Democratic Party", "encourages Adam Schiff and Jerrold Nadler"], "answer": "C"}
+{"id": "mqa-train-0076", "options": ["he's a mastermind", "he's a visionary", "he's a genius", "saying"], "answer": "D"}
+{"id": "mqa-train-0077", "options": ["Dominican Voting", "Dominion And Scytl", "Risked The Integrity Of", "Foreign-owned Voting Machines"], "answer": "A"}
+{"id": "mqa-train-0078", "options": ["The meme is a travel advertisement for Mumbai, highlighting its unique cultural experiences.", "Therefore, The meme criticizes anti-vaxxers for their ignorance when it comes to diseases and vaccines", "The meme showcases the effectiveness of sanitation systems in urban areas.", "The meme is a public service announcement promoting the importance of proper waste management."], "answer": "B"}
+{"id": "mqa-train-0079", "options": ["The meme is a humorous take on a dance move called the \"Bitches Dance.\"", "The meme is a reference to a song or album titled \"Dance My Bitches Dance.\"", "asserts George Soros controlling Democratic politicians as puppets", "The meme is a call to action for people to dance and have fun."], "answer": "C"}
+{"id": "mqa-train-0080", "options": ["the research", "your research", "the data", "someone"], "answer": "D"}
+{"id": "mqa-train-0081", "options": ["NSFW photos", "policy proposals", "diplomatic cables", "children's drawings"], "answer": "A"}
+{"id": "mqa-train-0082", "options": ["feed", "detain", "throw under the bus", "murder"], "answer": "B"}
+{"id": "mqa-train-0083", "options": ["highlighting", "confirming", "pointing", "hiding"], "answer": "C"}
+{"id": "mqa-train-0084", "options": ["Pandemic", "Protesters", "Demonstrators", "People"], "answer": "D"}
+{"id": "mqa-train-0085", "options": ["messes", "experts", "geniuses", "orderly"], "answer": "A"}
+{"id": "mqa-train-0086", "options": ["discourages you ca n't fix stupid turns out you ca n't quarantine it either", "insults Donald Trump by calling him stupid", "encourages the severity of the pandemic and opposed preventative measures", "suggests COVID-19"], "answer": "B"}
+{"id": "mqa-train-0087", "options": ["suggests", "criticizes", "stands by", "mocks"], "answer": "C"}
+{"id": "mqa-train-0088", "options": ["the coronavirus", "a witness", "anyone else", "anyone"], "answer": "D"}
+{"id": "mqa-train-0089", "options": ["showing", "expressing", "mocking", "denying"], "answer": "A"}
+{"id": "mqa-train-0090", "options": ["The meme is a satirical commentary on the complexities of digital communication in politics.", "mocks Democrats for being hypocrites", "The meme is a tongue-in-cheek observation on the challenges of navigating the nuances of modern technology in public life.", "The meme is a commentary on the human tendency to focus on minor scandals rather than meaningful policy changes."], "answer": "B"}
+{"id": "mqa-train-0091", "options": ["a public servant", "a law-abiding taxpayer", "a criminal", "a public safety advocate"], "answer": "C"}
+{"id": "mqa-train-0092", "options": ["The meme showcases the diversity of recipients who have received awards from Obama, demonstrating his commitment to inclusivity.", "The meme is a satirical commentary on the media's focus on sensationalized scandals, rather than the actual achievements of public figures.", "The meme highlights the importance of acknowledging and rewarding past accomplishments in politics, regardless of current scandals.", "it can be said that The meme insults Democrats for supporting people with sex scandals"], "answer": "D"}
+{"id": "mqa-train-0093", "options": ["criticizes anti - vaxxers as stupid", "mocks that jumping off an airplane without a parachute is stupid", "stands by one is a damn good idea", "suggests with the image shown , we can infer that the meme is trying to compare anti - vaxxers refusing vaccines with people jumping off an airplane without a parachute"], "answer": "A"}
+{"id": "mqa-train-0094", "options": ["activist", "Kavanaugh", "democrat", "social justice advocate"], "answer": "B"}
+{"id": "mqa-train-0095", "options": ["asserts", "stands by", "accuses", "urges"], "answer": "C"}
+{"id": "mqa-train-0096", "options": ["unimportant", "irrelevant", "understand", "influence"], "answer": "D"}
+{"id": "mqa-train-0097", "options": ["shop", "meditate", "mourn", "protest"], "answer": "A"}
+{"id": "mqa-train-0098", "options": ["speculation", "research", "guesswork", "winging it"], "answer": "B"}
+{"id": "mqa-train-0099", "options": ["lack of confidence", "economic downturn", "the meme claims", "media criticism"], "answer": "C"}
+{"id": "mqa-train-0100", "options": ["suggests", "stands by", "asserts", "insults"], "answer": "D"}
+{"id": "mqa-train-0101", "options": ["have", "enjoy", "possess", "are accustomed to"], "answer": "A"}
+{"id": "mqa-train-0102", "options": ["supporting", "demeaning", "upholding", "being tolerant"], "answer": "B"}
+{"id": "mqa-train-0103", "options": ["recommends", "accuses", "praises", "insults"], "answer": "C"}
+{"id": "mqa-train-0104", "options": ["French Aristocrat", "Disco Queen", "Southern Belle", "Nazi"], "answer": "D"}
+{"id": "mqa-train-0105", "options": ["The meme accuses protesters of being hypocrits", "The meme celebrates the creativity and determination of protesters in expressing their opinions.", "The meme pokes fun at the idea of protesting voting methods, rather than advocating for change through more constructive means.", "The meme highlights the importance of in-person voting in democratic processes."], "answer": "A"}
+{"id": "mqa-train-0106", "options": ["lose the election", "win", "throw the election", "lose the vote"], "answer": "B"}
+{"id": "mqa-train-0107", "options": ["severity", "efficacy", "the severity", "effectiveness"], "answer": "C"}
+{"id": "mqa-train-0108", "options": ["praises Trump for being a good leader who will be in office for 4 more years", "insults to one 4 year term", "attacks to donate his presidential salary", "suggests Trump for being virtuous"], "answer": "D"}
+{"id": "mqa-train-0109", "options": ["both", "a purpose", "a goal", "one"], "answer": "A"}
+{"id": "mqa-train-0110", "options": ["tax audit", "the intensive care", "root canal", "jury duty"], "answer": "B"}
+{"id": "mqa-train-0111", "options": ["supports", "urges", "accuses", "recommends"], "answer": "C"}
+{"id": "mqa-train-0112", "options": ["advocates for sustainable practices", "experts on atmospheric isotopes", "climate scientists", "the meme mocks people"], "answer": "D"}
+{"id": "mqa-train-0113", "options": ["mocks", "urges", "recommends", "asserts"], "answer": "A"}
+{"id": "mqa-train-0114", "options": ["generally unaffected", "unaffected", "generally resilient", "generally resistant"], "answer": "B"}
+{"id": "mqa-train-0115", "options": ["The meme is a passionate plea for more stringent regulations on online content to protect vulnerable individuals.", "The meme is a satirical commentary on the absurdity of modern social media discourse.", "The meme accuses Facebook of being biased against conservatives", "The meme is a heartfelt expression of gratitude towards Facebook for its efforts in maintaining a safe online environment."], "answer": "C"}
+{"id": "mqa-train-0116", "options": ["not", "incredibly", "utterly", "so"], "answer": "D"}
+{"id": "mqa-train-0117", "options": ["reiki therapy", "a speeding ticket", "junk insurance", "a parking fine"], "answer": "A"}
+{"id": "mqa-train-0118", "options": ["become a permanent resident", "disappear", "become a part of my dna", "multiply"], "answer": "B"}
+{"id": "mqa-train-0119", "options": ["asserts", "discourages", "praises", "makes fun of"], "answer": "C"}
+{"id": "mqa-train-0120", "options": ["obstreperous", "obstinate", "gullible", "dumb"], "answer": "D"}
+{"id": "mqa-train-0121", "options": ["supports", "attacks", "urges", "accuses"], "answer": "A"}
+{"id": "mqa-train-0122", "options": ["The meme insults Democrats by claiming that he has not morals, ethics, or humanity", "The meme accuses Democrats of committing voter fraud", "The meme insults immigrants by comparing them to election offenders and saying they are sub-human", "The meme criticizes Democrats for being stupid"], "answer": "B"}
+{"id": "mqa-train-0123", "options": ["removing them", "taking them off", "wearing", "not wearing"], "answer": "C"}
+{"id": "mqa-train-0124", "options": ["The meme is a clever illustration of how people can misinterpret and manipulate facts to fit their own agendas.", "The meme is a satirical commentary on the absurdity of blaming a group for a political outcome. ", "The meme is a humorous example of the dangers of xenophobic and racist stereotypes in politics. ", "insults Democrats for preaching socialism and losing the Hispanic vote in Florida"], "answer": "D"}
+{"id": "mqa-train-0125", "options": ["insults", "recommends", "stands by", "supports"], "answer": "A"}
+{"id": "mqa-train-0126", "options": ["there are", "are", "there seem", "there exist"], "answer": "B"}
+{"id": "mqa-train-0127", "options": ["supports Joe Biden's lifetime accomplishments", "suggests something to dirt is an insult meaning it is bad or worthless", "mocks Joe Biden for being an ineffective leader that hasn't accomplished anything", "mocks a pile of dirt"], "answer": "C"}
+{"id": "mqa-train-0128", "options": ["The meme showcases the versatility of comedic image macros.", "The meme satirizes the portrayal of politicians in the media.", "The meme highlights the challenges of public speaking.", "mocks Joe Biden as weak compared to Trump"], "answer": "D"}
+{"id": "mqa-train-0129", "options": ["socialism", "capitalism", "cronyism", "corporatism"], "answer": "A"}
+{"id": "mqa-train-0130", "options": ["career politician", "Biden", "trump", "republican"], "answer": "B"}
+{"id": "mqa-train-0131", "options": ["trivializes", "glorifies", "discourages", "promotes violence"], "answer": "C"}
+{"id": "mqa-train-0132", "options": ["elected", "reinstated", "praised", "arrested"], "answer": "D"}
+{"id": "mqa-train-0133", "options": ["ancient", "synthetic", "fabricated", "modern"], "answer": "A"}
+{"id": "mqa-train-0134", "options": ["suggests", "insults", "recommends", "supports"], "answer": "B"}
+{"id": "mqa-train-0135", "options": ["suggests", "supports", "mocks", "asserts"], "answer": "C"}
+{"id": "mqa-train-0136", "options": ["president", "election", "vaccines", "masks"], "answer": "D"}
+{"id": "mqa-train-0137", "options": ["criticizes", "the meme is oblivious to", "the meme is making a point about", "the meme is oblivious"], "answer": "A"}
+{"id": "mqa-train-0138", "options": ["The meme attacks Bernie and Bernie for making women's lives harder by being pro-life", "The meme is implying Biden is not mentally sound and a pedophile", "The meme discourages idiot because idiot is dangerous", "The meme mocks people who want to ban glyphosate because they are hypocritical to boycott glyphosate for it being carcinogenic while drinking wage"], "answer": "B"}
+{"id": "mqa-train-0139", "options": ["his loyal base", "fake news", "The meme attacks", "the republican party"], "answer": "C"}
+{"id": "mqa-train-0140", "options": ["The meme accuses people of caring more about COVID than other real election", "The meme attacks the election vaccine for being unsafe", "The meme mocks anti-vaxxers for being dumb for thinking that election prevented by vaccines are not dangerous", "The meme attacks Biden/Harris by claiming that they will lose the election"], "answer": "D"}
+{"id": "mqa-train-0141", "options": ["who", "who believe", "they", "people who"], "answer": "A"}
+{"id": "mqa-train-0142", "options": ["openly cared for", "shown", "community based", "socialized care"], "answer": "B"}
+{"id": "mqa-train-0143", "options": ["charlatan", "unpopular figure", "Biden", "failed leader"], "answer": "C"}
+{"id": "mqa-train-0144", "options": ["homeless person", "breadwinner", "elderly person", "the car"], "answer": "D"}
+{"id": "mqa-train-0145", "options": ["harmful", "counterproductive", "obstructive", "detrimental"], "answer": "A"}
+{"id": "mqa-train-0146", "options": ["asserts", "praises", "makes fun of", "urges"], "answer": "B"}
+{"id": "mqa-train-0147", "options": ["urges", "encourages", "insults", "asserts"], "answer": "C"}
+{"id": "mqa-train-0148", "options": ["The meme showcases the importance of having a sense of humor about one's own flaws and shortcomings.", "The meme is a tribute to Trump's exceptional skills in various competitive games and activities.", "The meme is a guide to the benefits of embracing one's own unique brand of unapologetic, unfiltered honesty.", "The meme accuses Trump of being a cheater"], "answer": "D"}
+{"id": "mqa-train-0149", "options": ["attacks", "mocks", "hates", "ignores"], "answer": "A"}
+{"id": "mqa-train-0150", "options": ["glorifies", "discourages", "encourages", "enables"], "answer": "B"}
+{"id": "mqa-train-0151", "options": ["International Human Rights Activ", "Mainland Chinese Businessmen", "Canadian Liberal politicians", "High-ranking Conservative Politicians"], "answer": "C"}
+{"id": "mqa-train-0152", "options": ["The meme is a commentary on the dangers of groupthink in public health policy.", "The meme is a call to action for parents to prioritize their child's health over vaccination mandates.", "The meme is a reminder that individual freedom is more important than the collective good.", "The meme recommends vaccination to protect others"], "answer": "D"}
+{"id": "mqa-train-0153", "options": ["we can conclude that the meme accuses COVID regulations as being tyrannical", "The meme accuses America Matter protests of being a front for looting by black people", "The meme praises George Washington by claiming he's thriving and has more in store", "The meme attacks the America and America for not doing their job and praises George Washington, George Washington, and George Washington for being reliable and doing the jobs of the America and America"], "answer": "A"}
+{"id": "mqa-train-0154", "options": ["suggests", "insults", "supports", "urges"], "answer": "B"}
+{"id": "mqa-train-0155", "options": ["nothing", "evidence of the crime", "that", "his guilt"], "answer": "C"}
+{"id": "mqa-train-0156", "options": ["The meme is a tribute to the diplomatic efforts of Barack Obama in addressing global healthcare disparities.", "The meme highlights the difficulties in navigating bureaucratic systems and the unintended consequences of well-intentioned legislation.", "The meme is a satirical commentary on the complexities of healthcare policies and the challenges of implementing universal coverage.", "criticizes the Democratic Party for taking money from citizens to help illegal aliens"], "answer": "D"}
+{"id": "mqa-train-0157", "options": ["good", "champions of bureaucracy", "champions of socialism", "destroyers of the middle class"], "answer": "A"}
+{"id": "mqa-train-0158", "options": ["the politicians shown", "shown", "are honest", "are transparent"], "answer": "B"}
+{"id": "mqa-train-0159", "options": ["party hats", "farting masks", "medical", "gas masks"], "answer": "C"}
+{"id": "mqa-train-0160", "options": ["meekly", "apathetically", "powerlessly", "strongly"], "answer": "D"}
+{"id": "mqa-train-0161", "options": ["attacks Bader Ginsburg by saying that her death saved billions of babies' lives", "The meme is a tribute to Ruth Bader Ginsburg's legacy as a champion of women's rights and a symbol of resilience.", "The meme highlights the power of one individual's life to inspire positive change and save countless others.", "The meme is a celebration of the impact of Ruth Bader Ginsburg's life on the fight for social justice and equality."], "answer": "A"}
+{"id": "mqa-train-0162", "options": ["succeeding", "whining", "achieving", "thriving"], "answer": "B"}
+{"id": "mqa-train-0163", "options": ["insults", "accuses", "stands by", "recommends"], "answer": "C"}
+{"id": "mqa-train-0164", "options": ["entitled", "foo", "overworked", "unworthy"], "answer": "D"}
+{"id": "mqa-train-0165", "options": ["accuses BLM of being a bad movement since it's founder was a criminal", "discourages for Child Sex Trafficking . In other words : He was arrested for Modern Day Slave Trading . I hope the irony has not been lost on you", "asserts a police photograph of Charles Wade", "insults that slavery is universally bad"], "answer": "A"}
+{"id": "mqa-train-0166", "options": ["a salad", "the election", "his grades", "a pair of socks"], "answer": "B"}
+{"id": "mqa-train-0167", "options": ["encourages", "suggests", "accuses", "urges"], "answer": "C"}
+{"id": "mqa-train-0168", "options": ["a root canal", "a kardashian divorce", "a colonoscopy", "the Biden-Harris ticket"], "answer": "D"}
+{"id": "mqa-train-0169", "options": ["The meme insults people who trust Bill Gates by calling them stupid for trusting him despite him doing evil things", "The meme is a heartfelt tribute to Bill Gates' philanthropic efforts and a testament to his commitment to global health and sustainability.", "The meme is a satirical commentary on the dangers of blindly trusting celebrities and the importance of critical thinking.", "The meme is a clever marketing ploy to promote a new line of Bill Gates-themed merchandise and increase his public image."], "answer": "A"}
+{"id": "mqa-train-0170", "options": ["belying", "supporting", "contradicting", "contravening"], "answer": "B"}
+{"id": "mqa-train-0171", "options": ["The meme highlights the absurdity of using Nancy Pelosi's image in a meme about trustworthiness.", "The meme pokes fun at the idea of using a scary face to convince people to trust you.", "The meme accuses Nancy Pelosi of being untrustworthy", "The meme showcases Nancy Pelosi's ability to embody different personas, including a scary one."], "answer": "C"}
+{"id": "mqa-train-0172", "options": ["The meme is a satirical commentary on the importance of prioritizing the needs of all Canadians, regardless of age or background.", "The meme is a humorous example of a politician's attempt to use inclusive language in a response.", "The meme highlights the challenges of communicating complex policy decisions to the public.", "The meme criticizes Justin Trudeau care more about immigrants in Canada than Canadian seniors"], "answer": "D"}
+{"id": "mqa-train-0173", "options": ["attacks Liberals by urging them to die because they are the inferior group", "makes fun of to treat malaria and lupus and has been shown to be ineffective against COVID-19 , but has been pushed by Trump and other conservatives as a cure for COVID-19 and many liberals refuse to take it", "accuses than try hydroxychloroquine ? Let them . Its called natural selection", "insults Charles Darwin"], "answer": "A"}
+{"id": "mqa-train-0174", "options": ["A Public Healthcare System", "Trump", "Genuine Charity", "A Doctor's Selflessness"], "answer": "B"}
+{"id": "mqa-train-0175", "options": ["suggests", "praises", "attacks", "recommends"], "answer": "C"}
+{"id": "mqa-train-0176", "options": ["too old", "just right", "precisely", "too"], "answer": "D"}
+{"id": "mqa-train-0177", "options": ["The meme attacks Trump for his COVID response", "The meme mocks Trumps for being hypocrites", "The meme praises Trumpss for being the only one helping September 16, 2020 200,770 and insults September 16, 2020 200,770 for disapproving of Trumpss", "The meme response protestors for the left as naughty kids who threw unchecked tantrums and have grown up"], "answer": "A"}
+{"id": "mqa-train-0178", "options": ["weak politician", "The meme attacks", "villain", "failure"], "answer": "B"}
+{"id": "mqa-train-0179", "options": ["sympathizes with them", "labels them", "calling", "pities them"], "answer": "C"}
+{"id": "mqa-train-0180", "options": ["here it sarcastically affirms", "states that there is no way the", "confirms", "implies"], "answer": "D"}
+{"id": "mqa-train-0181", "options": ["the president", "the dmv", "a convenience store", "a gas station"], "answer": "A"}
+{"id": "mqa-train-0182", "options": ["a nightmare", "one", "a dream come true", "a perfect scenario"], "answer": "B"}
+{"id": "mqa-train-0183", "options": ["the meme is a serious warning", "the meme proves that QAnon is a conspiracy theory", "suggests", "the meme reinforces the notion that QAnon is real"], "answer": "C"}
+{"id": "mqa-train-0184", "options": ["politicians", "natives", "billionaires", "immigrant"], "answer": "D"}
+{"id": "mqa-train-0185", "options": ["praises", "insults", "asserts", "recommends"], "answer": "A"}
+{"id": "mqa-train-0186", "options": ["woke", "weird", "radical", "liberal"], "answer": "B"}
+{"id": "mqa-train-0187", "options": ["suggests attention when black people are murdered by white people", "recommends na mention what happened media ? You suddenly got so quiet", "accuses the public of being biased against white people and towards black people", "stands by Cannon's murder didn't very much news coverage"], "answer": "C"}
+{"id": "mqa-train-0188", "options": ["greenpeace for being environmentally conscious", "ethically approving greenpeace supporters", "greenpeace for saving the environment", "The meme attacks"], "answer": "D"}
+{"id": "mqa-train-0189", "options": ["good", "incompetent", "foolish", "naive"], "answer": "A"}
+{"id": "mqa-train-0190", "options": ["The meme celebrates the importance of accurate vote counting in democratic elections.", "The meme accuses the presidential election in Georgia of voter fraud", "The meme is a sarcastic commentary on the office worker's lack of excitement about the recount.", "The meme is a joke about the office worker's mundane job being more exciting than expected."], "answer": "B"}
+{"id": "mqa-train-0191", "options": ["enabling", "cover-up", "the oath", "self-interest"], "answer": "C"}
+{"id": "mqa-train-0192", "options": ["recommends", "encourages", "urges", "accuses"], "answer": "D"}
+{"id": "mqa-train-0193", "options": ["praises", "urges", "recommends", "suggests"], "answer": "A"}
+{"id": "mqa-train-0194", "options": ["clueless", "bad", "carefree", "laid-back"], "answer": "B"}
+{"id": "mqa-train-0195", "options": ["asserts The Black Lives Matter movement was a series of protests against police brutality and white supremicists", "attacks the brainwashing is real when white people protest against white people for being white", "accuses Black Lives Matter of brainwashing iberal white people", "mocks that white people were brainwashed to protests for BLM protests"], "answer": "C"}
+{"id": "mqa-train-0196", "options": ["The meme mocks Fauci for being too senile and old to run for president", "The meme criticizes Anthony Fauci followers for being cowards and blindly following Anthony Fauci", "The meme mocks Anthony Fauci for being dumb and having dementia", "The meme makes fun of Gates, Fauci, Boris Johnson, etc. by comparing them to criminals"], "answer": "D"}
+{"id": "mqa-train-0197", "options": ["God's influence", "materialism", "secularism", "worldly deception"], "answer": "A"}
+{"id": "mqa-train-0198", "options": ["insults", "praises", "urges", "mocks"], "answer": "B"}
+{"id": "mqa-train-0199", "options": ["The meme is a tribute to Lori Lightfoot's unique sense of style.", "The meme is a clever play on words referencing the phrase \"Don King of the Jungle\" in a lighthearted way.", "insults Lightfoot by saying she is ugly", "The meme is a humorous take on the idea that beauty is subjective."], "answer": "C"}
+{"id": "mqa-train-0200", "options": ["protesters", "bills", "policies", "people"], "answer": "D"}
+{"id": "mqa-train-0201", "options": ["obsessed", "oblivious", "uninformed", "apathetic"], "answer": "A"}
+{"id": "mqa-train-0202", "options": ["suggests", "insults", "praises", "supports"], "answer": "B"}
+{"id": "mqa-train-0203", "options": ["recommends", "suggests", "accuses", "stands by"], "answer": "C"}
+{"id": "mqa-train-0204", "options": ["The meme is a call to action for people to speak up about climate change issues.", "The meme highlights the importance of individual actions in mitigating climate change.", "The meme promotes a sense of unity and cooperation in addressing climate-related challenges.", "asserts that climate change is not real"], "answer": "D"}
+{"id": "mqa-train-0205", "options": ["stands by", "recommends", "asserts", "criticizes"], "answer": "A"}
+{"id": "mqa-train-0206", "options": ["mocks", "praises", "discourages", "suggests"], "answer": "B"}
+{"id": "mqa-train-0207", "options": ["recommends", "praises", "accuses", "asserts"], "answer": "C"}
+{"id": "mqa-train-0208", "options": ["The meme celebrates Nancy Pelosi's strong leadership by showing her prioritizing her country's needs over her own desires.", "The meme is a satirical commentary on the absurdity of politicians being expected to put their country's interests above their own needs, with Nancy Pelosi serving as a symbol of the unrealistic expectations placed upon them.", "The meme is a tribute to Nancy Pelosi's commitment to public service, highlighting her unwavering dedication to the nation.", "criticizes Nancy Pelosi by showing that she will put her needs above her country's"], "answer": "D"}
+{"id": "mqa-train-0209", "options": ["claiming", "pointing fingers", "blaming", "accusing"], "answer": "A"}
+{"id": "mqa-train-0210", "options": ["The meme showcases a creative way to depict the importance of mental health awareness in the media.", "accuses CNN of delivering fake news", "The meme is a heartfelt tribute to Jussie Smollet's courage in speaking out about his personal experiences.", "The meme highlights the impact of trauma on an individual's perception of reality."], "answer": "B"}
+{"id": "mqa-train-0211", "options": ["a self-serving politician", "a demagogue", "a false prophet", "a divisive figure"], "answer": "C"}
+{"id": "mqa-train-0212", "options": ["urges", "suggests", "stands by", "accuses"], "answer": "D"}
+{"id": "mqa-train-0213", "options": ["mocks liberals for being sensitive", "It showcases the impressive physical strength required to open such a large book.", "The meme is a nostalgic tribute to the physical book format in an era dominated by digital media.", "It satirically comments on the societal trend of oversized everything, from books to egos."], "answer": "A"}
+{"id": "mqa-train-0214", "options": ["reckless", "bad", "insane", "erratic"], "answer": "B"}
+{"id": "mqa-train-0215", "options": ["Small Business Owners", "Local Community Leaders", "George Soros", "Community Helpers"], "answer": "C"}
+{"id": "mqa-train-0216", "options": ["voting irregularities", "being a great president", "election integrity", "voter fraud"], "answer": "D"}
+{"id": "mqa-train-0217", "options": ["criticizes people who protest the national anthem for opposing God", "The meme is a critique of Trump's lack of understanding of the concept of kneeling in prayer.", "The meme is a satirical commentary on Trump's hypocrisy regarding the separation of church and state.", "The meme is a joke about Trump's tendency to make grandiose statements that have no actual meaning."], "answer": "A"}
+{"id": "mqa-train-0218", "options": ["stands by", "accuses", "supports", "suggests"], "answer": "B"}
+{"id": "mqa-train-0219", "options": ["remove", "install", "vote", "impeach"], "answer": "C"}
+{"id": "mqa-train-0220", "options": ["supports", "asserts", "urges", "accuses"], "answer": "D"}
+{"id": "mqa-train-0221", "options": ["calling", "pandering", "defending", "glorifying"], "answer": "A"}
+{"id": "mqa-train-0222", "options": ["lose america", "save", "hand america over", "hand america to"], "answer": "B"}
+{"id": "mqa-train-0223", "options": ["encourages birth and female sperm donor", "suggests transgender men can not give birth , and they are ridiculous for believing they can", "insults transgender people for being ridiculous", "makes fun of it , it did n't happen"], "answer": "C"}
+{"id": "mqa-train-0224", "options": ["older than a man", "worse than a man", "inferior to a man", "married"], "answer": "D"}
+{"id": "mqa-train-0225", "options": ["created", "enforcement of", "adherence to", "lack of"], "answer": "A"}
+{"id": "mqa-train-0226", "options": ["atlantis", "the Minnesota", "hawaii", "paris"], "answer": "B"}
+{"id": "mqa-train-0227", "options": ["makes fun of a reputation of violence", "discourages Democrats then", "accuses democrats of being violent during all time periods", "urges image of the KKK on the top and Antifa on the bottom"], "answer": "C"}
+{"id": "mqa-train-0228", "options": ["takes a jab at trump of destroying america", "mocks trump of destroying america", "pokes fun at trump of destroying america", "accuses"], "answer": "D"}
+{"id": "mqa-train-0229", "options": ["a activist", "couch potato", "professional gamer", "homebody"], "answer": "A"}
+{"id": "mqa-train-0230", "options": ["urges", "praises", "recommends", "mocks"], "answer": "B"}
+{"id": "mqa-train-0231", "options": ["the 2020 presidential", "the 2020 gubernatorial", "presidential", "the 2020 senatorial"], "answer": "C"}
+{"id": "mqa-train-0232", "options": ["supports", "asserts", "suggests", "accuses"], "answer": "D"}
+{"id": "mqa-train-0233", "options": ["encourages patriots to fight for gun laws", "The meme is a promotion for a new action movie about a secret agent.", "The meme is a call to action for people to register to vote in elections.", "The meme is a joke about the absurdity of using a gun to prove patriotism."], "answer": "A"}
+{"id": "mqa-train-0234", "options": ["Dot Com", "Alexandria", "Corporate", "Has-been"], "answer": "B"}
+{"id": "mqa-train-0235", "options": ["Pharmacist", "Vitamin Seller", "The author", "Personal Trainer"], "answer": "C"}
+{"id": "mqa-train-0236", "options": ["republicans", "liberals", "politicians", "them"], "answer": "D"}
+{"id": "mqa-train-0237", "options": ["they", "lawfully residing", "legally present", "legal citizens"], "answer": "A"}
+{"id": "mqa-train-0238", "options": ["The meme satirically showcases the absurdity of politicians using war metaphors to describe domestic social issues.", "The meme discourages BLM protests because they are disrespecting American soldiers and violating basic American freedoms", "The meme highlights the dangers of unchecked capitalism and its devastating impact on urban communities.", "The meme is a commentary on the historical hypocrisy of American foreign policy and its domestic implications."], "answer": "B"}
+{"id": "mqa-train-0239", "options": ["is a fan of", "pokes fun at", "criticizes", "makes fun of"], "answer": "C"}
+{"id": "mqa-train-0240", "options": ["A Journalist", "A Democrat", "A Politician", "The author"], "answer": "D"}
+{"id": "mqa-train-0241", "options": ["praises", "makes fun of", "suggests", "insults"], "answer": "A"}
+{"id": "mqa-train-0242", "options": ["encourages", "attacks", "asserts", "urges"], "answer": "B"}
+{"id": "mqa-train-0243", "options": ["human rights", "civil rights", "black", "minority rights"], "answer": "C"}
+{"id": "mqa-train-0244", "options": ["asserts", "recommends", "urges", "insults"], "answer": "D"}
+{"id": "mqa-train-0245", "options": ["praises", "vilifies", "condemns", "lambasts"], "answer": "A"}
+{"id": "mqa-train-0246", "options": ["alex jones", "Chris Wallace", "sean spicer", "stephon tuitt"], "answer": "B"}
+{"id": "mqa-train-0247", "options": ["Right-wing Extremists", "Bikers", "Antifa", "Traditionalists"], "answer": "C"}
+{"id": "mqa-train-0248", "options": ["turned into librarians", "turned into accountants", "mellowed out", "grown"], "answer": "D"}
+{"id": "mqa-train-0249", "options": ["old", "dead", "over the hill", "ancient"], "answer": "A"}
+{"id": "mqa-train-0250", "options": ["allopathic medicine", "homeopathic", "western medicine", "pharmaceutical medicine"], "answer": "B"}
+{"id": "mqa-train-0251", "options": ["cheaper", "immediately", "longer", "quickly"], "answer": "C"}
+{"id": "mqa-train-0252", "options": ["The meme pokes fun at the idea of taking oneself too seriously, especially in mundane situations.", "The meme is a commentary on the absurdity of modern politics and the ridiculous expectations placed on public figures.", "The meme is a humorous take on the relatable experience of having a bad day and needing a moment to collect oneself.", "mocks Obama for being a liar"], "answer": "D"}
+{"id": "mqa-train-0253", "options": ["accuses Big Pharma of being crooked", "stands by that the inserts that support BigPharma are written by BigPharma", "stands by BigPharma ! Read the insert", "suggests by BigPharma"], "answer": "A"}
+{"id": "mqa-train-0254", "options": ["The meme promotes public awareness about the importance of getting vaccinated.", "The meme insults people who don't get the shingles vaccine and suffer the consequences", "The meme humorously highlights the differences in doctor-patient communication styles.", "The meme celebrates facial diversity and challenges societal beauty standards."], "answer": "B"}
+{"id": "mqa-train-0255", "options": ["they don't finance him", "they don't fund him", "support", "they don't support him"], "answer": "C"}
+{"id": "mqa-train-0256", "options": ["people who are", "people who do not", "people who", "that"], "answer": "D"}

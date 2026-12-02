@@ -4,47 +4,53 @@ The experiment compares the pinned Qwen3-VL-4B base with two LoRA profiles acros
 
 ## Stage the workspace
 
-Use the [4B CUDA environment](../README.md), pinned model snapshot, and both private team handoffs. Set `REPO` to this checkout and `WORK` to an absolute experiment directory outside the checkout. Put the repository code and private project inputs under `WORK/project`. The image overlap check uses `training/images/`, `training/bilingual/images/`, and `data/assets/` within that directory. Put the pinned Qwen snapshot under `WORK/model`. Use the original bilingual export at WORK/inputs/sft-bilingual. Copy the original English paired freeze, receipts, and ledgers to WORK/evaluation. Put the original English image release at WORK/evaluation/english-corpus and the original seed-42 bilingual adapter run at WORK/output/bilingual.
+Start with a fresh experiment directory (`ROOT`) containing the extracted `MemeVLM` folder renamed to `project`. Put the data-preparation environment on `PATH` and restore the images using the [three restoration commands](../README.md#export-training-data). Place the three SemEval archives and `memeqa-test.json` under `ROOT/sources` following the [pinned downloads](../eval/memeqa/README.md#prepare-the-inputs). The following commands start in `ROOT` and use the supplied pilot records:
 
-~~~sh
-exp="$WORK/final-expansion"
-mkdir -p "$exp"
+```sh
+ROOT="$PWD"
+REPO="$ROOT/project"
+exp="$ROOT/final-expansion"
+records="$REPO/training/gpu/expansion/records"
+mkdir -p "$exp/inputs" "$ROOT/inputs" "$ROOT/output" "$ROOT/sources"
 cp "$REPO/training/gpu/expansion/"*.py "$exp/"
 cp "$REPO/training/gpu/eval/memeqa/run_memeqa.py" "$exp/"
 cp "$REPO/training/gpu/eval/memeqa/prepare.py" "$exp/pilot_prepare.py"
-~~~
-
-Use the expanded handoff's protocol.json in final-expansion/. It binds the input manifests, prompt policy, and scoring code. Rebuild the native inputs from the pinned [MemeQA and SemEval files](../eval/memeqa/README.md). Set `NATIVE_INPUTS` to the absolute directory holding the downloaded archives and `memeqa-test.json`. Save the original pilot selection manifest there as `pilot-manifest.json`.
-
-~~~sh
-(cd "$NATIVE_INPUTS" && python "$exp/build_expanded.py" --project "$WORK/project" --output "$exp/native")
-python "$WORK/project/training/gpu/prepare_data.py" export --project "$WORK/project" \
+cp "$records/pilot-manifest.json" "$ROOT/sources/"
+cp "$records/protocol.json" "$exp/"
+cp -R "$records/evaluation" "$ROOT/evaluation"
+ln -s "$REPO/training/bilingual" "$ROOT/evaluation/english-corpus"
+cp -R "$records/bilingual-42" "$ROOT/output/bilingual"
+cp -R "$records/native-runs" "$exp/native-runs"
+(cd "$ROOT/sources" && python "$exp/build_expanded.py" --project "$REPO" --output "$exp/native")
+python "$REPO/training/gpu/prepare_data.py" export --project "$REPO" \
+  --profile bilingual --output "$ROOT/inputs/sft-bilingual"
+python "$REPO/training/gpu/prepare_data.py" export --project "$REPO" \
   --profile chinese --output "$exp/inputs/chinese-source"
-python "$exp/matched_controls.py" --project "$WORK/project" prepare \
-  --bilingual "$WORK/inputs/sft-bilingual" --chinese "$exp/inputs/chinese-source" \
+python "$exp/matched_controls.py" --project "$REPO" prepare \
+  --bilingual "$ROOT/inputs/sft-bilingual" --chinese "$exp/inputs/chinese-source" \
   --output "$exp/inputs/chinese-control"
-~~~
+```
 
-Use Pillow 13.0.0 to rebuild the native inputs. Use a separate pinned CUDA environment for training and inference.
+The native manifest contains 1,027 questions on 166 images, including 816 primary questions on 134 images. The original Qwen base and seed-42 mixed ledgers, selection receipt and freeze are bundled. Independently refitting seed 42 uses `training/gpu/launch.py train` in the [base training guide](../README.md), writing a new run in a separate directory.
 
 ## Train and evaluate
 
-Run each new training job on one allocated GPU. The bilingual seeds are 43 and 44. The Chinese seeds are 42, 43, and 44. For bilingual, use PROFILE=bilingual, ARM=bilingual and DATASET="$WORK/inputs/sft-bilingual". For Chinese, use PROFILE=chinese, ARM=chinese-replay and DATASET="$exp/inputs/chinese-control".
+Use the [4B CUDA environment](../README.md#prepare-a-gpu-host) and its pinned Qwen snapshot at `ROOT/model`. For the five remaining arms, run each `(PROFILE, SEED)` on one allocated GPU: `bilingual` for 43/44 and `chinese` for 42/43/44. For bilingual set `ARM=bilingual` and `DATASET="$ROOT/inputs/sft-bilingual"`; for Chinese set `ARM=chinese-replay` and `DATASET="$exp/inputs/chinese-control"`.
 
-~~~sh
+```sh
 run="$exp/train-runs/$PROFILE-$SEED"
-python "$exp/matched_controls.py" --project "$WORK/project" train \
-  --arm "$ARM" --seed "$SEED" --dataset "$DATASET" --model "$WORK/model" --output "$run"
-~~~
+python "$exp/matched_controls.py" --project "$REPO" train \
+  --arm "$ARM" --seed "$SEED" --dataset "$DATASET" --model "$ROOT/model" --output "$run"
+```
 
 For each new adapter, use the [paired English evaluator](../eval/README.md) to freeze and run the adapter arm. Write freeze.json and runs/ under final-expansion/synthetic-runs/PROFILE-SEED. The aggregate verifies the original base and bilingual seed-42 ledgers before reusing them.
 
-Use the expanded runner for each of base, bilingual-42, bilingual-43, bilingual-44, chinese-42, chinese-43, and chinese-44.
+Use the expanded runner for each newly trained arm. Then run the aggregator with all seven arms present.
 
 ~~~sh
-python -B "$exp/run_native.py" --root "$WORK" --arm "$RUN_NAME"
-python -B "$exp/aggregate.py" --root "$WORK"
+python -B "$exp/run_native.py" --root "$ROOT" --arm "$PROFILE-$SEED"
+python -B "$exp/aggregate.py" --root "$ROOT"
 ~~~
 
-The final aggregation runs once after all arms complete. It reports all eligible native questions and the primary subset outside the original pilot images. The team handoffs supply the frozen receipts, raw responses, and scoring keys for CPU replay.
+The final aggregation runs once after all arms complete. It reports all eligible native questions and the primary subset outside the original pilot images. The main reported effects can also be checked directly with `python result-replay/replay.py` from the extracted code, using the published per-question rows.
 

@@ -1,0 +1,41 @@
+{
+  "creator": "Yuming Zhao, Peiyi Zhang, and Oana Ignat (AIM-SCU)",
+  "work": "Beyond Translation: Cross-Cultural Meme Transcreation with Vision-Language Models",
+  "paper_url": "https://arxiv.org/abs/2602.02510",
+  "dataset_card_url": "https://huggingface.co/datasets/AIM-SCU/MemeXGen",
+  "dataset_license": "CC BY 4.0",
+  "dataset_license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "repository_revision": "f400b25681dfe0f3cbbf490a0cefb92adc62b396",
+  "image_origin": "Author-supplied FLUX-generated US-to-Chinese transcreation samples.",
+  "changes": "Images are byte-identical. MemeVLM adds Chinese prompts and explanations.",
+  "rights_scope": "The dataset card describes the authors’ compilation and samples. Underlying recognizable cartoon characters can involve separate rights.",
+  "items": [
+    {
+      "id": "memexgen-us2ch-pair1",
+      "image": "images/memexgen-us2ch-pair1.png",
+      "source_url": "https://github.com/AIM-SCU/MemeXGen/blob/f400b25681dfe0f3cbbf490a0cefb92adc62b396/data/US2CH/pair1/chinese_adaptation_2_flux.png",
+      "git_blob_sha1": "df2580b58876465916e0c490db6cd8de8ce16b25",
+      "sha256": "78787c44c01618574a0248ff3be89b1f9d60292f28e64a2e20e0591ecbb88368",
+      "rgb_pixel_sha256": "b64bf379851c2ca9ba273904d02f150bf9da0a88d2e3d4bf4b44862c938a762e",
+      "bytes": 730963
+    },
+    {
+      "id": "memexgen-us2ch-pair2",
+      "image": "images/memexgen-us2ch-pair2.png",
+      "source_url": "https://github.com/AIM-SCU/MemeXGen/blob/f400b25681dfe0f3cbbf490a0cefb92adc62b396/data/US2CH/pair2/chinese_adaptation_pair2_flux.png",
+      "git_blob_sha1": "e56bcab8062f872482954edca093c99e12cee427",
+      "sha256": "ef54ff1117d88059c4e905f23ef9045385f33c1ebff2d93736a3cc83c3418981",
+      "rgb_pixel_sha256": "f56a2e74430c23b4071cace0ab05a6b73fdd9f478f2a40f08998ad839a7a7904",
+      "bytes": 678791
+    },
+    {
+      "id": "memexgen-us2ch-pair3",
+      "image": "images/memexgen-us2ch-pair3.png",
+      "source_url": "https://github.com/AIM-SCU/MemeXGen/blob/f400b25681dfe0f3cbbf490a0cefb92adc62b396/data/US2CH/pair3/chinese_adaptation_2_flux.png",
+      "git_blob_sha1": "fd0956fe26c7567e459c8d84e7d9b818cce4e336",
+      "sha256": "f823d292f694e0aa67c96fd90684936c233d0dbe2c66c87296795fcf790df581",
+      "rgb_pixel_sha256": "0470e51f14468f280863064a89ba9145208fd0e21b534779ec4c6775ffdd775a",
+      "bytes": 1033887
+    }
+  ]
+}

@@ -1,0 +1,366 @@
+{
+  "analysis_plan_sha256": "46012d78ac094548e3b1bd03cfa4fb92da05a62d7ec59ee178e66610a1e9035d",
+  "freeze_sha256": "9ee3aaf7269cddcaa0261007860491e37bfca997a066328545e241fc4e2b3bfe",
+  "outer_fence_only": {
+    "adapter": {
+      "by_variant": {
+        "edited": {
+          "cue_correct": 32,
+          "execution_status": {
+            "ok": 32
+          },
+          "format_status": {
+            "ok": 32
+          },
+          "joint_correct": 32,
+          "planned": 32,
+          "relation_correct": 32,
+          "terminal": 32,
+          "valid": 32
+        },
+        "original": {
+          "cue_correct": 32,
+          "execution_status": {
+            "ok": 32
+          },
+          "format_status": {
+            "ok": 32
+          },
+          "joint_correct": 30,
+          "planned": 32,
+          "relation_correct": 30,
+          "terminal": 32,
+          "valid": 32
+        },
+        "sham": {
+          "cue_correct": 32,
+          "execution_status": {
+            "ok": 32
+          },
+          "format_status": {
+            "ok": 32
+          },
+          "joint_correct": 30,
+          "planned": 32,
+          "relation_correct": 30,
+          "terminal": 32,
+          "valid": 32
+        }
+      },
+      "correct_original_and_edit_relation": [
+        30,
+        32
+      ],
+      "cue_correct": 96,
+      "execution_status": {
+        "ok": 96
+      },
+      "format_status": {
+        "ok": 96
+      },
+      "joint_correct": 92,
+      "planned": 96,
+      "relation_correct": 92,
+      "sham_relation_preserved_given_correct_original": [
+        30,
+        30
+      ],
+      "strict_triple_success": 30,
+      "terminal": 96,
+      "triple_count": 32,
+      "valid": 96
+    },
+    "base": {
+      "by_variant": {
+        "edited": {
+          "cue_correct": 32,
+          "execution_status": {
+            "ok": 32
+          },
+          "format_status": {
+            "ok": 32
+          },
+          "joint_correct": 20,
+          "planned": 32,
+          "relation_correct": 20,
+          "terminal": 32,
+          "valid": 32
+        },
+        "original": {
+          "cue_correct": 32,
+          "execution_status": {
+            "ok": 32
+          },
+          "format_status": {
+            "ok": 32
+          },
+          "joint_correct": 21,
+          "planned": 32,
+          "relation_correct": 21,
+          "terminal": 32,
+          "valid": 32
+        },
+        "sham": {
+          "cue_correct": 32,
+          "execution_status": {
+            "ok": 32
+          },
+          "format_status": {
+            "ok": 32
+          },
+          "joint_correct": 22,
+          "planned": 32,
+          "relation_correct": 22,
+          "terminal": 32,
+          "valid": 32
+        }
+      },
+      "correct_original_and_edit_relation": [
+        12,
+        32
+      ],
+      "cue_correct": 96,
+      "execution_status": {
+        "ok": 96
+      },
+      "format_status": {
+        "ok": 96
+      },
+      "joint_correct": 63,
+      "planned": 96,
+      "relation_correct": 63,
+      "sham_relation_preserved_given_correct_original": [
+        21,
+        21
+      ],
+      "strict_triple_success": 12,
+      "terminal": 96,
+      "triple_count": 32,
+      "valid": 96
+    },
+    "complete": true,
+    "paired_triples": {
+      "adapter_only": 18,
+      "base_only": 0,
+      "both_correct": 12,
+      "both_incorrect": 2,
+      "delta_fraction": 0.5625,
+      "two_sided_exact_p": 7.62939453125e-06
+    },
+    "shared_valid_cases": {
+      "all": {
+        "adapter_joint_correct": 92,
+        "base_joint_correct": 63,
+        "denominator": 96
+      },
+      "edited": {
+        "adapter_joint_correct": 32,
+        "base_joint_correct": 20,
+        "denominator": 32
+      },
+      "original": {
+        "adapter_joint_correct": 30,
+        "base_joint_correct": 21,
+        "denominator": 32
+      },
+      "sham": {
+        "adapter_joint_correct": 30,
+        "base_joint_correct": 22,
+        "denominator": 32
+      }
+    },
+    "shared_valid_triples": {
+      "adapter_only": 18,
+      "base_only": 0,
+      "both_correct": 12,
+      "both_incorrect": 2,
+      "delta_fraction": 0.5625,
+      "denominator": 32
+    }
+  },
+  "outer_fences_removed": {
+    "adapter": 0,
+    "base": 0
+  },
+  "raw_events_sha256": {
+    "adapter": "04f7552213d0ed980019b44c1f05b432c3cbf1cf1019a2e2c0f048d4466ffb3a",
+    "base": "049e6c9e2e099c63230823b9b4a2fb4214522d9235719e523fdc6454c1572508"
+  },
+  "strict": {
+    "adapter": {
+      "by_variant": {
+        "edited": {
+          "cue_correct": 32,
+          "execution_status": {
+            "ok": 32
+          },
+          "format_status": {
+            "ok": 32
+          },
+          "joint_correct": 32,
+          "planned": 32,
+          "relation_correct": 32,
+          "terminal": 32,
+          "valid": 32
+        },
+        "original": {
+          "cue_correct": 32,
+          "execution_status": {
+            "ok": 32
+          },
+          "format_status": {
+            "ok": 32
+          },
+          "joint_correct": 30,
+          "planned": 32,
+          "relation_correct": 30,
+          "terminal": 32,
+          "valid": 32
+        },
+        "sham": {
+          "cue_correct": 32,
+          "execution_status": {
+            "ok": 32
+          },
+          "format_status": {
+            "ok": 32
+          },
+          "joint_correct": 30,
+          "planned": 32,
+          "relation_correct": 30,
+          "terminal": 32,
+          "valid": 32
+        }
+      },
+      "correct_original_and_edit_relation": [
+        30,
+        32
+      ],
+      "cue_correct": 96,
+      "execution_status": {
+        "ok": 96
+      },
+      "format_status": {
+        "ok": 96
+      },
+      "joint_correct": 92,
+      "planned": 96,
+      "relation_correct": 92,
+      "sham_relation_preserved_given_correct_original": [
+        30,
+        30
+      ],
+      "strict_triple_success": 30,
+      "terminal": 96,
+      "triple_count": 32,
+      "valid": 96
+    },
+    "base": {
+      "by_variant": {
+        "edited": {
+          "cue_correct": 32,
+          "execution_status": {
+            "ok": 32
+          },
+          "format_status": {
+            "ok": 32
+          },
+          "joint_correct": 20,
+          "planned": 32,
+          "relation_correct": 20,
+          "terminal": 32,
+          "valid": 32
+        },
+        "original": {
+          "cue_correct": 32,
+          "execution_status": {
+            "ok": 32
+          },
+          "format_status": {
+            "ok": 32
+          },
+          "joint_correct": 21,
+          "planned": 32,
+          "relation_correct": 21,
+          "terminal": 32,
+          "valid": 32
+        },
+        "sham": {
+          "cue_correct": 32,
+          "execution_status": {
+            "ok": 32
+          },
+          "format_status": {
+            "ok": 32
+          },
+          "joint_correct": 22,
+          "planned": 32,
+          "relation_correct": 22,
+          "terminal": 32,
+          "valid": 32
+        }
+      },
+      "correct_original_and_edit_relation": [
+        12,
+        32
+      ],
+      "cue_correct": 96,
+      "execution_status": {
+        "ok": 96
+      },
+      "format_status": {
+        "ok": 96
+      },
+      "joint_correct": 63,
+      "planned": 96,
+      "relation_correct": 63,
+      "sham_relation_preserved_given_correct_original": [
+        21,
+        21
+      ],
+      "strict_triple_success": 12,
+      "terminal": 96,
+      "triple_count": 32,
+      "valid": 96
+    },
+    "complete": true,
+    "paired_triples": {
+      "adapter_only": 18,
+      "base_only": 0,
+      "both_correct": 12,
+      "both_incorrect": 2,
+      "delta_fraction": 0.5625,
+      "two_sided_exact_p": 7.62939453125e-06
+    },
+    "shared_valid_cases": {
+      "all": {
+        "adapter_joint_correct": 92,
+        "base_joint_correct": 63,
+        "denominator": 96
+      },
+      "edited": {
+        "adapter_joint_correct": 32,
+        "base_joint_correct": 20,
+        "denominator": 32
+      },
+      "original": {
+        "adapter_joint_correct": 30,
+        "base_joint_correct": 21,
+        "denominator": 32
+      },
+      "sham": {
+        "adapter_joint_correct": 30,
+        "base_joint_correct": 22,
+        "denominator": 32
+      }
+    },
+    "shared_valid_triples": {
+      "adapter_only": 18,
+      "base_only": 0,
+      "both_correct": 12,
+      "both_incorrect": 2,
+      "delta_fraction": 0.5625,
+      "denominator": 32
+    }
+  }
+}
